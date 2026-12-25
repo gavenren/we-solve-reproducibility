@@ -1,0 +1,7 @@
+absorption arithmetic: coefficient 13/72, Psi <= 54c/13 + 5/(208D), R <= (984/13) sqrt(D) c + 15/(26 sqrt D): exact OK; 76-984/13 = 4/13
+variation lemma ||r(x)-r(y)||^2 <= 4 sum_J H^2: max ratio over 3000 random sparse games = 0.25
+MORM self-play N=2 K=3 D=2 T=3000: max regret over 3 random games = 70.167  (bound 76 sqrt(D)(2+log K) = 333.0); max Psi/c = 1.688 (proof gives <= 54/13+small = 4.15+)
+MORM self-play N=4 K=3 D=2 T=3000: max regret over 3 random games = 69.802  (bound 76 sqrt(D)(2+log K) = 333.0); max Psi/c = 1.688 (proof gives <= 54/13+small = 4.15+)
+MORM self-play N=6 K=4 D=3 T=2000: max regret over 3 random games = 106.671  (bound 76 sqrt(D)(2+log K) = 445.8); max Psi/c = 1.788 (proof gives <= 54/13+small = 4.15+)
+MORM self-play N=8 K=3 D=8 T=1500: max regret over 3 random games = 19.915  (bound 76 sqrt(D)(2+log K) = 666.1); max Psi/c = 1.688 (proof gives <= 54/13+small = 4.15+)
+separable rule: round-one regret / (1-1/m) max over 2000 draws = 0.9922
