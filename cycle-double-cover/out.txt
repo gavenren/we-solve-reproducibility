@@ -1,0 +1,5 @@
+Petersen: n=10 cycle double cover built and verified: True
+K4: n=4 cycle double cover built and verified: True
+theta (2 vertices, 3 parallel edges): n=2 cycle double cover built and verified: True
+52-vertex Petersen-uncolourable snark: n=52 cycle double cover built and verified: True
+random cubic 3-edge-connected graphs: 2000; construction failed: 0; control with random d_e inconsistent: 1921/2000
