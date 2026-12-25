@@ -1,0 +1,24 @@
+1. Hbar - |P|^2/2 = 0
+   U.dm - P.dy coefficients: [0, 0]
+2. ydot1 - (-P1+eta R1) = 0 ; ydot2 - (-P2+eta R2) = 0
+3. Pdot1 - eta D11 P1 = 0 ; Pdot2 - eta D22 P2 = 0
+4. Ito drift of y1 + eps K/y = 0
+4. Ito drift of y2 + eps K/y = 0
+5. energy identity residual: 0
+6. m* = [1/5, 3/10, 1/2]
+   R_h1/u = 2*h1 - h2/2  ; R_h2/(2u) = h1/8 + 3*h2/4
+   det(values->drift) = 5/4  vs 25u^2/8 = 5/4
+   h(0) = {h1: -8/25, h2: -7/25} (times 1/u); claimed -8/25, -7/25
+   M_h(y*)*u = Matrix([[-113/70, -1/35], [1/35, -113/70]])  claimed [[-113/70,-1/35],[1/35,-113/70]]
+   DR at delta=0: Matrix([[0, 0], [0, 0]])  D at delta=0: Matrix([[1, 0], [0, 1]])
+7. A^T J + J D - C - kJ = Matrix([[0, 0], [0, 0]])
+   C symmetric: True
+   dQ - eta k Q - claim = 0
+   dE - claim = 0
+8. action gap = -w1**2/2 - w2**2/2
+9. delta=0.05: h(delta)*u = [-0.30891038 -0.27905075]  residual Z = [-8.724439356719293e-20, -2.597611821212524e-18]
+   eta=0.04: |terminal shift| = 1.614e-05, ratio to eta^2 = 0.0101
+   eta=0.02: |terminal shift| = 3.980e-06, ratio to eta^2 = 0.0099
+   eta=0.01: |terminal shift| = 9.882e-07, ratio to eta^2 = 0.0099
+   eta=0.005: |terminal shift| = 2.462e-07, ratio to eta^2 = 0.0098
+10. C = [[0.002259, -0.00155], [-0.00155, 0.002259]]  delta/(35u) = 0.002259  eig(k/2 C - Sym(CA)) = [0.00031, 0.001669]
