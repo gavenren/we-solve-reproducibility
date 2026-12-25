@@ -1,0 +1,2 @@
+Third Borwein, n = 1..300: violations none; largest |coefficient| at n=300: about 10^205
+Cubic Borwein, n = 1..300: violations none; largest |coefficient| at n=300: about 10^425
