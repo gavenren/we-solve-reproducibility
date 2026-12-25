@@ -1,0 +1,8 @@
+(1) d Phi(w) = vol dB - q*vol dt with vol = phi(w)/sqrt(delta+t_k-t) >= 0: OK
+(2) 0<=h'(r)<=1 at sample points (and by the closed form): OK
+(3) normal bound on [0,1]: OK
+(4) N=2000: H_N=8.178, log u0=0.6587 >= bound 0.0436; max log(e+L_k)/(5k) = 0.197 <= 1
+(4) N=10000: H_N=9.788, log u0=0.7373 >= bound 0.0478; max log(e+L_k)/(5k) = 0.196 <= 1
+(4) N=100000: H_N=12.090, log u0=0.8384 >= bound 0.0531; max log(e+L_k)/(5k) = 0.188 <= 1
+(4) N=1000000: H_N=14.393, log u0=0.9295 >= bound 0.0579; max log(e+L_k)/(5k) = 0.185 <= 1
+all checks passed
