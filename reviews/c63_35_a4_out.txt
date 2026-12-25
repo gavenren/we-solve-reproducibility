@@ -1,0 +1,19 @@
+closed-form policy (5)-(6) vs brute-force maximization on 72 (R,s,a) cases: failures 0
+Theorem 2 certificate W1(nu,lambda) <= Psi_{r,L_nu}(eta+rho), and (18), on 3000 random candidates: violations 0
+formula (20) vs direct sum, max abs diff: 1.1102230246251565e-16
+r=0.4000: e, Delta_e, Delta_e/(Phi*/2), |mean-K_e|, Delta_e/reference-rate
+   1e-03 7.255e-04 0.999700 2.2e-16 0.9674
+   1e-05 7.476e-06 0.999996 0.0e+00 0.9969
+   1e-07 7.498e-08 1.000000 1.1e-16 0.9997
+   1e-09 7.500e-10 1.000000 0.0e+00 1.0000
+r=0.5455: e, Delta_e, Delta_e/(Phi*/2), |mean-K_e|, Delta_e/reference-rate
+   1e-03 3.013e-03 0.997805 1.1e-16 0.9695
+   1e-05 5.080e-05 0.999934 0.0e+00 0.9806
+   1e-07 7.154e-07 0.999999 0.0e+00 0.9864
+   1e-09 9.233e-09 1.000000 0.0e+00 0.9903
+r=0.8000: e, Delta_e, Delta_e/(Phi*/2), |mean-K_e|, Delta_e/reference-rate
+   1e-03 5.729e-02 0.970670 0.0e+00 0.7286
+   1e-05 1.082e-02 0.990962 0.0e+00 0.7496
+   1e-07 1.999e-03 0.996886 1.1e-16 0.7547
+   1e-09 3.696e-04 0.999395 1.1e-16 0.7603
+exact-household variant, r=0.7, e=1e-4: rho_e/e = 0.34762621924502796  bounds [rp/2, r] = [ 0.105 , 0.7 ]
