@@ -1,0 +1,24 @@
+== orig.py
+held out 78 all contained 4 present contained 35
+present ok, absent fail 31
+present fail, absent reads 40 present fail, no absent reads 3
+absent reads 1287 frac 0.09799% samples 71 retained 1313341
+median L1 raw 0.637088 corrected 0.125366 mean width 0.056162
+pairs 160 frac>3SE 0.54375 median abs err 0.22977
+(corrected L1 here uses no pseudocount; the submission's code uses pseudocount 0.5, giving 0.126136)
+== ext.py (held-out, at reported fits)
+mn n 78 contain 11 empty 33 mean width 0.021910 heldout logprob -9704.0761
+dm n 78 contain 74 empty 0 mean width 0.162501 heldout logprob -1543.6356
+training NLL without multinomial coefficient, fold 0: mn 588447.387710 (/64 = 9194.4904, reported mean 9194.490433); dm 583568.838200 (/64 = 9118.2631, reported 9118.263097); folds 1-4 agree likewise
+DM fold 0 own refits from 6 random starts: nll 583568.8467 .. 583568.8747 (eta 0.00323-0.00325, kappa 347-350); reported fit 583568.8382
+== misc.py
+tanh: max ratio over random cases 1.000000; extremal case ratio 1.000000000000
+L1 radius formula vs LP mismatches 0
+== sim.py (fold-0 DM parameters, depth 20000, 400 draws each)
+7 equal DM simultaneous coverage 400/400, multinomial-only 14/400
+3 equal DM simultaneous coverage 398/400, multinomial-only 1/400
+singleton DM simultaneous coverage 399/400, multinomial-only 0/400
+== env.py
+envelope contains 77 of 78 mean width 0.189249 misses s1-12 Atopobium_vaginae [0.106,0.469] nominal 0.5
+== folds
+test sizes [16,16,16,15,15], train [64,64,64,65,65]; 0 of 64 support groups split across folds; both controls in every training set; train/test disjoint
