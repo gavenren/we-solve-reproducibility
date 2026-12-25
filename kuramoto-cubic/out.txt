@@ -1,0 +1,63 @@
+## n=100
+graph 0: certified stable non-sync equilibrium on try 9: |grad|=1.1e-14 max|Delta|=1.7980 (below pi/2: False) lambda2=1.07e-01 Kantorovich h=1.1e-11 order param=0.291
+graph 1: certified stable non-sync equilibrium on try 10: |grad|=1.1e-14 max|Delta|=1.1043 (below pi/2: True) lambda2=1.61e-01 Kantorovich h=4.9e-12 order param=0.429
+graph 2: certified stable non-sync equilibrium on try 6: |grad|=9.0e-15 max|Delta|=1.2867 (below pi/2: True) lambda2=1.47e-01 Kantorovich h=5.0e-12 order param=0.271
+graph 3: certified stable non-sync equilibrium on try 8: |grad|=1.2e-14 max|Delta|=1.4429 (below pi/2: True) lambda2=1.24e-01 Kantorovich h=9.6e-12 order param=0.897
+graph 4: certified stable non-sync equilibrium on try 6: |grad|=1.0e-14 max|Delta|=1.5211 (below pi/2: True) lambda2=1.51e-01 Kantorovich h=5.3e-12 order param=0.473
+graph 5: none found in 10 tries
+graph 6: certified stable non-sync equilibrium on try 6: |grad|=8.7e-15 max|Delta|=1.4259 (below pi/2: True) lambda2=1.69e-01 Kantorovich h=3.7e-12 order param=0.881
+graph 7: none found in 10 tries
+graph 8: none found in 10 tries
+graph 9: certified stable non-sync equilibrium on try 5: |grad|=1.1e-14 max|Delta|=1.6132 (below pi/2: False) lambda2=3.30e-02 Kantorovich h=1.2e-10 order param=0.864
+graph 10: certified stable non-sync equilibrium on try 4: |grad|=9.6e-15 max|Delta|=1.6785 (below pi/2: False) lambda2=1.32e-01 Kantorovich h=6.6e-12 order param=0.140
+graph 11: certified stable non-sync equilibrium on try 2: |grad|=7.5e-15 max|Delta|=1.6428 (below pi/2: False) lambda2=3.20e-02 Kantorovich h=8.8e-11 order param=0.863
+graph 12: certified stable non-sync equilibrium on try 3: |grad|=1.1e-14 max|Delta|=1.3003 (below pi/2: True) lambda2=1.65e-01 Kantorovich h=4.8e-12 order param=0.847
+graph 13: none found in 10 tries
+graph 14: certified stable non-sync equilibrium on try 6: |grad|=8.6e-15 max|Delta|=1.7437 (below pi/2: False) lambda2=4.34e-02 Kantorovich h=5.5e-11 order param=0.795
+graph 15: none found in 10 tries
+graph 16: certified stable non-sync equilibrium on try 8: |grad|=9.9e-15 max|Delta|=1.6855 (below pi/2: False) lambda2=1.60e-01 Kantorovich h=4.6e-12 order param=0.703
+graph 17: certified stable non-sync equilibrium on try 5: |grad|=9.2e-15 max|Delta|=1.5031 (below pi/2: True) lambda2=9.58e-02 Kantorovich h=1.2e-11 order param=0.902
+graph 18: none found in 10 tries
+graph 19: certified stable non-sync equilibrium on try 9: |grad|=9.7e-15 max|Delta|=1.4587 (below pi/2: True) lambda2=1.27e-01 Kantorovich h=7.2e-12 order param=0.895
+## n=500
+graph 0: none found in 10 tries
+graph 1: certified stable non-sync equilibrium on try 3: |grad|=2.3e-14 max|Delta|=1.7417 (below pi/2: False) lambda2=1.36e-01 Kantorovich h=1.5e-11 order param=0.227
+graph 2: certified stable non-sync equilibrium on try 6: |grad|=2.3e-14 max|Delta|=1.8567 (below pi/2: False) lambda2=8.35e-02 Kantorovich h=3.9e-11 order param=0.193
+graph 3: none found in 10 tries
+graph 4: certified stable non-sync equilibrium on try 5: |grad|=1.8e-14 max|Delta|=1.4290 (below pi/2: True) lambda2=1.23e-01 Kantorovich h=1.4e-11 order param=0.979
+graph 5: certified stable non-sync equilibrium on try 5: |grad|=2.2e-14 max|Delta|=1.6786 (below pi/2: False) lambda2=1.43e-01 Kantorovich h=1.3e-11 order param=0.313
+graph 6: certified stable non-sync equilibrium on try 10: |grad|=2.3e-14 max|Delta|=1.8654 (below pi/2: False) lambda2=9.45e-02 Kantorovich h=3.1e-11 order param=0.151
+graph 7: none found in 10 tries
+graph 8: certified stable non-sync equilibrium on try 10: |grad|=2.4e-14 max|Delta|=1.7845 (below pi/2: False) lambda2=1.18e-01 Kantorovich h=2.1e-11 order param=0.333
+graph 9: certified stable non-sync equilibrium on try 5: |grad|=2.4e-14 max|Delta|=1.6843 (below pi/2: False) lambda2=1.36e-01 Kantorovich h=1.6e-11 order param=0.150
+graph 10: certified stable non-sync equilibrium on try 1: |grad|=2.4e-14 max|Delta|=1.9553 (below pi/2: False) lambda2=3.88e-02 Kantorovich h=1.9e-10 order param=0.192
+graph 11: none found in 10 tries
+graph 12: certified stable non-sync equilibrium on try 2: |grad|=2.5e-14 max|Delta|=1.8929 (below pi/2: False) lambda2=8.62e-02 Kantorovich h=4.0e-11 order param=0.283
+graph 13: none found in 10 tries
+graph 14: certified stable non-sync equilibrium on try 9: |grad|=2.1e-14 max|Delta|=1.4265 (below pi/2: True) lambda2=1.25e-01 Kantorovich h=1.6e-11 order param=0.978
+graph 15: certified stable non-sync equilibrium on try 4: |grad|=2.5e-14 max|Delta|=1.8449 (below pi/2: False) lambda2=1.15e-01 Kantorovich h=2.2e-11 order param=0.434
+graph 16: certified stable non-sync equilibrium on try 1: |grad|=2.1e-14 max|Delta|=1.8394 (below pi/2: False) lambda2=1.06e-01 Kantorovich h=2.2e-11 order param=0.585
+graph 17: none found in 10 tries
+graph 18: none found in 10 tries
+graph 19: certified stable non-sync equilibrium on try 5: |grad|=2.3e-14 max|Delta|=1.7763 (below pi/2: False) lambda2=8.66e-02 Kantorovich h=3.6e-11 order param=0.444
+## n=2000
+graph 0: certified stable non-sync equilibrium on try 2: |grad|=4.6e-14 max|Delta|=1.9787 (below pi/2: False) lambda2=2.72e-02 Kantorovich h=7.5e-10 order param=0.188
+graph 1: certified stable non-sync equilibrium on try 10: |grad|=5.5e-14 max|Delta|=1.4223 (below pi/2: True) lambda2=1.23e-01 Kantorovich h=4.3e-11 order param=0.995
+graph 2: certified stable non-sync equilibrium on try 1: |grad|=4.8e-14 max|Delta|=1.8838 (below pi/2: False) lambda2=1.01e-01 Kantorovich h=5.7e-11 order param=0.203
+graph 3: certified stable non-sync equilibrium on try 9: |grad|=4.1e-14 max|Delta|=1.4221 (below pi/2: True) lambda2=1.23e-01 Kantorovich h=3.2e-11 order param=0.995
+graph 4: certified stable non-sync equilibrium on try 2: |grad|=3.6e-14 max|Delta|=1.4177 (below pi/2: True) lambda2=1.25e-01 Kantorovich h=2.8e-11 order param=0.995
+graph 5: certified stable non-sync equilibrium on try 6: |grad|=5.0e-14 max|Delta|=1.8912 (below pi/2: False) lambda2=7.61e-02 Kantorovich h=1.0e-10 order param=0.310
+graph 6: certified stable non-sync equilibrium on try 2: |grad|=5.7e-14 max|Delta|=1.4195 (below pi/2: True) lambda2=1.24e-01 Kantorovich h=4.4e-11 order param=0.995
+graph 7: certified stable non-sync equilibrium on try 5: |grad|=5.3e-14 max|Delta|=1.4287 (below pi/2: True) lambda2=1.25e-01 Kantorovich h=4.0e-11 order param=0.995
+graph 8: certified stable non-sync equilibrium on try 4: |grad|=4.1e-14 max|Delta|=1.4364 (below pi/2: True) lambda2=1.27e-01 Kantorovich h=3.0e-11 order param=0.989
+graph 9: none found in 10 tries
+graph 10: certified stable non-sync equilibrium on try 1: |grad|=4.7e-14 max|Delta|=1.8639 (below pi/2: False) lambda2=1.03e-01 Kantorovich h=5.3e-11 order param=0.107
+graph 11: certified stable non-sync equilibrium on try 1: |grad|=4.4e-14 max|Delta|=1.4344 (below pi/2: True) lambda2=1.26e-01 Kantorovich h=3.3e-11 order param=0.994
+graph 12: certified stable non-sync equilibrium on try 3: |grad|=4.8e-14 max|Delta|=1.8118 (below pi/2: False) lambda2=1.18e-01 Kantorovich h=4.1e-11 order param=0.154
+graph 13: certified stable non-sync equilibrium on try 2: |grad|=4.7e-14 max|Delta|=1.8300 (below pi/2: False) lambda2=1.14e-01 Kantorovich h=4.4e-11 order param=0.067
+graph 14: none found in 10 tries
+graph 15: none found in 10 tries
+graph 16: certified stable non-sync equilibrium on try 3: |grad|=4.7e-14 max|Delta|=1.8487 (below pi/2: False) lambda2=1.13e-01 Kantorovich h=4.4e-11 order param=0.155
+graph 17: certified stable non-sync equilibrium on try 1: |grad|=4.7e-14 max|Delta|=1.8531 (below pi/2: False) lambda2=1.11e-01 Kantorovich h=4.6e-11 order param=0.263
+graph 18: certified stable non-sync equilibrium on try 3: |grad|=4.6e-14 max|Delta|=1.8789 (below pi/2: False) lambda2=8.63e-02 Kantorovich h=7.5e-11 order param=0.094
+graph 19: certified stable non-sync equilibrium on try 5: |grad|=4.6e-14 max|Delta|=1.8324 (below pi/2: False) lambda2=1.20e-01 Kantorovich h=3.8e-11 order param=0.080
