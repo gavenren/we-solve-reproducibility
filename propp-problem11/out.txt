@@ -1,0 +1,8 @@
+n=1..39: 819 cases with 0<=m<=n, failures of [T = 2^(n-m) * odd square]: 0; cases m in (n, n+2] all zero: 75
+mod-4 rule  sqrt(odd part) = 3 mod 4  iff  [m = 2 mod 4] xor [n = 2 mod 4]: True
+mod 4: residue of sqrt(odd part) a function of (n mod 4, m mod 4)? repeated pairs checked 803, conflicts 0
+mod 8: residue of sqrt(odd part) a function of (n mod 8, m mod 8)? repeated pairs checked 755, conflicts 0
+mod 16: residue of sqrt(odd part) a function of (n mod 16, m mod 16)? repeated pairs checked 563, conflicts 0
+mod 32: residue of sqrt(odd part) a function of (n mod 32, m mod 32)? repeated pairs checked 71, conflicts 0
+mod 64: residue of sqrt(odd part) a function of (n mod 64, m mod 64)? repeated pairs checked 0, conflicts 0
+m=0 counts agree with Kasteleyn product formula for n=1..20: True
