@@ -1,0 +1,11 @@
+states: 52
+gamma: 16
+moves incl. stays: 558
+alpha=15/3496  delta=3496/3501  (E1)-(E3) all states: True  C0 closed: True  min profit margin of undominated moves: 6977/32775
+alpha=1/1000  delta=3000/3001  (E1)-(E3) all states: True  C0 closed: True  min profit margin of undominated moves: 1999/9375
+alpha=1/1000000  delta=3000000/3000001  (E1)-(E3) all states: True  C0 closed: True  min profit margin of undominated moves: 6000393/28750000
+alpha=2/437  delta=1311/1313  (E1)-(E3) all states: True  C0 closed: True  min profit margin of undominated moves: 6976/32775
+alpha=1/50  delta=150/151  (E1)-(E3) all states: True  C0 closed: True  min profit margin of undominated moves: 132/625
+alpha=1/5  delta=15/16  (E1)-(E3) all states: True  C0 closed: True  min profit margin of undominated moves: -32/65
+eta = 24/115  B = 608/25  alpha0 = 15/3496  delta_min = 3496/3501
+L(empty) = [Fraction(32, 1), Fraction(32, 1), Fraction(376, 5), Fraction(424, 5)]   L({3,12,15}) = [Fraction(224, 23), Fraction(224, 23), Fraction(8776, 115), Fraction(9544, 115)]
