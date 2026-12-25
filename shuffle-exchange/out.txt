@@ -1,0 +1,4 @@
+k=3: paper permutation routable in 5 steps: False; in 6 steps: True
+k=4: paper permutation routable in 5 steps: False; in 6 steps: True
+k=2: permutations of A^3 not routable in 5 steps: 0 of 40320
+k=3: 200 random permutations: not routable in 6 steps: 0; not routable in 5 steps: 0
