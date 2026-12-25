@@ -1,0 +1,9 @@
+n=1: 1 admissible shapes, 6 randomized constructions each, mismatches: 0
+n=2: 3 admissible shapes, 6 randomized constructions each, mismatches: 0
+n=3: 10 admissible shapes, 6 randomized constructions each, mismatches: 0
+n=4: 40 admissible shapes, 6 randomized constructions each, mismatches: 0
+n=5: 170 admissible shapes, 6 randomized constructions each, mismatches: 0
+n=6: 785 admissible shapes, 6 randomized constructions each, mismatches: 0
+n=7: 3770 admissible shapes, 2 randomized constructions each, mismatches: 0
+shape counts: [1, 3, 10, 40, 170, 785, 3770] total 4779
+control (cycle removed): 203 of 223 shapes with n=2..5 now have extra blocks
