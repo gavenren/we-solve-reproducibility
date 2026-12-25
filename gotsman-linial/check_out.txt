@@ -1,0 +1,6 @@
+n= 5  roots of p*=[0, -2]  D[f*]=50  D[Chapman]=51  excess=1  ratio=1.020000
+n= 7  roots of p*=[0, -2]  D[f*]=245  D[Chapman]=250  excess=5  ratio=1.020408
+n= 9  roots of p*=[0, -2]  D[f*]=1134  D[Chapman]=1155  excess=21  ratio=1.018519
+n=11  roots of p*=[0, -2]  D[f*]=5082  D[Chapman]=5166  excess=84  ratio=1.016529
+n=13  roots of p*=[0, -2]  D[f*]=22308  D[Chapman]=22638  excess=330  ratio=1.014793
+n=15  roots of p*=[0, -2]  D[f*]=96525  D[Chapman]=97812  excess=1287  ratio=1.013333
