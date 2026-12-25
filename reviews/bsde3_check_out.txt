@@ -1,0 +1,3 @@
+generator: face identity (n<30, 41 values of beta), 0<=g<=z^2/2 and midpoint convexity on 3000 points: OK
+Ito bookkeeping, density identity, Y^c formula, Y0=-c, common terminal value, energy bound 2e^3: OK
+clock increment 3T/4 per interval: OK
