@@ -1,0 +1,20 @@
+Problem 2 vs Okada-Krattenthaler Thm 1 (a=b=c=n):
+  n=1: True
+  n=2: True
+  n=3: True
+  n=4: True
+  n=5: True
+  n=6: True
+  n=7: True
+Problem 3 vs Eisenkolbl Cor. 2 (math/9712261):
+  n=0: count=1 formula=1 equal=True
+  n=1: count=6272 formula=6272 equal=True
+  n=2: count=23763455716 formula=23763455716 equal=True
+  n=3: count=55031753041200000000 formula=55031753041200000000 equal=True
+Problem 4 (opposite case) vs Eisenkolbl Thms 1-2 (math/9810019), sides n,n,N=n:
+  n=1: count=1; theorem value equals count for vertex index s in [1]
+  n=2: count=4; theorem value equals count for vertex index s in [1]
+  n=3: count=336; theorem value equals count for vertex index s in [2]
+  n=4: count=54432; theorem value equals count for vertex index s in [2]
+  n=5: count=84092580; theorem value equals count for vertex index s in [3]
+  n=6: count=364941033600; theorem value equals count for vertex index s in [3]

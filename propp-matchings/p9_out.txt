@@ -1,0 +1,5 @@
+n=1: count=8 = 2^3; Ciucu (4.1) = 8; equal=True
+n=2: count=2304 = 2^8*3^2; Ciucu (4.1) = 2304; equal=True
+n=3: count=7372800 = 2^15*3^2*5^2; Ciucu (4.1) = 7372800; equal=True
+n=4: count=513802240000 = 2^24*5^4*7^2; Ciucu (4.1) = 513802240000; equal=True
+n=5: count=464049741496320000 = 2^35*3^2*5^4*7^4; Ciucu (4.1) = 464049741496320000; equal=True
