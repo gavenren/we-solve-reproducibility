@@ -1,0 +1,1 @@
+N=6000 distinct steps=16 identity(4) failures=0 collinear triples (counted per middle point)=0
