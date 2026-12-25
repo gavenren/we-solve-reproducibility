@@ -1,0 +1,2 @@
+120 random CNF instances, 122024 spanning trees enumerated: mismatches (directed or root-dependent optimum vs min #unsatisfied clauses) = 0
+Tseitin gate clauses correct: True
