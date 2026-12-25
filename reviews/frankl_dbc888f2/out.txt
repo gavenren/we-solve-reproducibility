@@ -1,0 +1,4 @@
+5973 random union-closed families: violations of d(x_k) >= beta+n-1: 0; of Theorem 2 (gamma=psi): 0; families in the Theorem 1 range: 2195, all with D>=m/2
+1/psi^2 = 6.854101966249687  (7+3sqrt5)/2 = 6.854101966249685  (psi+1/4)/(1+psi) = 0.45729490168751574  2/(1-psi) = 3.2360679774997894  1+sqrt5 = 3.23606797749979
+new bound exceeds Massberg closed form for all n >= 16 (checked to 199)
+(1+sqrt5)(n-1) > 8n/3+16 from n = 34
