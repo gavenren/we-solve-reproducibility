@@ -1,0 +1,9 @@
+2x2: perfect equilibria tested 3253 (400 random degenerate games, grid 1/20); clamp-section failures 0
+2x3: beta ['1/400', '1/200', '1/400'] row diff 1/400 -> p(U) 199/200 expected 199/200 True
+2x3: beta ['1/400', '1/400', '1/200'] row diff -1/400 -> p(U) 1/200 expected 1/200 True
+2x3: rank M_A 1 rank [M_A N_A] 2
+T+ payoffs row [0.5 0. ] col [-0.75 -0.75] ; T- payoffs row [-0.5  0. ] col [-0.75 -0.75]
+dominant column: min (Bbar_t - B_ij)/gamma over 2000 random games = 0.5 (claim >= 1/2)
+calibrated extension: (B_i0 - Bbar_it)/gamma in [0.3750, 0.6250] (claim [0.375, 0.625])
+d=3 probe column payoffs: [['-9/16', '-7/16', '-7/16'], ['-11/24', '-7/12', '-11/24'], ['-23/48', '-23/48', '-29/48']]
+d=3: grid points p != r admitting a continuation satisfying both conditions: 0
