@@ -1,0 +1,13 @@
+paths: {'t1': [('s', 't1'), ('s', 'u', 'v', 't1')], 't2': [('s', 't2'), ('s', 'u', 'v', 'w', 't2')], 't3': [('s', 'u', 'v', 'w', 't3'), ('s', 'u', 't3')]}
+x = {('s', 't1'): 10, ('s', 't2'): 6, ('s', 'u'): 24, ('u', 'v'): 14, ('u', 't3'): 10, ('v', 't1'): 5, ('v', 'w'): 9, ('w', 't2'): 4, ('w', 't3'): 5}
+capacities ok: True  no-bottleneck: True
+c(x) = 58
+[2, 2, 5] cost 60 within x+dmax
+[2, 2, 3] cost 90 within x+dmax
+[2, 5, 5] cost 30 violates
+[2, 5, 3] cost 60 within x+dmax
+[4, 2, 5] cost 30 violates
+[4, 2, 3] cost 60 within x+dmax
+[4, 5, 5] cost 0 violates
+[4, 5, 3] cost 30 violates
+min cost of admissible unsplittable flows: 60 > c(x)? True
