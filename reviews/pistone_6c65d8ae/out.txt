@@ -1,0 +1,8 @@
+evaluation matrix rank: 4
+x^2 == x*y    y^2 == x*y - x + y
+f1 = x*(x - y)   f2 = -(x - y)*(y - 1)
+solve f1=f2=0: [{y: x}, {x: 0, y: 1}]
+f1,f2 at (3,3): 0 0
+groebner(f1,f2) = [x**2 - x - y**2 + y, x*y - x - y**2 + y] (both share the factor x-y, so V is positive-dimensional)
+h on D: [0, 0, 0, 0]
+V(f1,f2,h): [{x: 0, y: 0}, {x: 0, y: 1}, {x: 1, y: 1}, {x: 2, y: 2}]
