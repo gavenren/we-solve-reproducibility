@@ -1,0 +1,3 @@
+primitive-word counts match the necklace formula for N<=3, length<=6
+random coefficient cases checked (Z and F_2,F_3,F_5): 429
+manuscript examples (E12+E21, three-cycle) and the displayed degree-four formula: OK
