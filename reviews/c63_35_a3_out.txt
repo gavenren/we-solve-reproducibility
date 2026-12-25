@@ -1,0 +1,16 @@
+max over 125-point box grid: C_q = 324/19 (claimed 324/19)  L_qC_q = 477/5 (477/5)  L_y = 21/10 (21/10)  beta/((1+beta)B) = 18/7 (18/7)  max b = 47/10 (47/10)
+constant max(2C_q, 2+2L_qC_q) = 964/5 (claimed 964/5)
+Theorem 2 on 400 random rational laws (clearing, bracket, (9), (10) with a coupling): failures 0
+Theorem 4, 300 random laws and bin counts: max residual/(2.1/n) = 0.5274375  max price error/(18/(7n)) = 0.22742105263157894  (both must be <= 1)
+Section 6 prices: delta_2 -> 2/3 ; (d1+d3)/2 -> 3/4
+(27) switch path at 39 rational t: exact match True
+Prop 5: 2000 random mean-2 laws, price range [ 2/3 , 3/4 ] within [2/3,3/4]: True
+Section 8: q* = 1/2
+   e=1/2: b(1)=1/3, b(3)=7/3, int b - B = 1/2, W1(nu_e,nu*) = 1/2, nu_e({0}) = 0 vs 3/4
+   e=1/10: b(1)=1/15, b(3)=23/15, int b - B = 1/10, W1(nu_e,nu*) = 1/10, nu_e({0}) = 0 vs 3/4
+   e=1/1000: b(1)=1/1500, b(3)=2003/1500, int b - B = 1/1000, W1(nu_e,nu*) = 1/1000, nu_e({0}) = 0 vs 3/4
+binomial witnesses (41): (moments match below n, gap == formula) for n=2..20 even: True
+Fejer witnesses m=1..15: moment match to 1e-9 and hinge gap >= 1/(4 pi (2m-1)): failures 0
+Appendix C: max |hinge - degree-m Chebyshev truncation| vs eta_m: [(1, np.float64(0.31831), 0.47746), (2, np.float64(0.13783), 0.26526), (4, np.float64(0.07567), 0.14324), (8, np.float64(0.03915), 0.07516), (16, np.float64(0.01975), 0.03862)]
+Theorem 7: greedy code m=8: 16 words >= exp(kappa m) = 2.85
+(40) W1(mu_b,mu_c) = d_H/(2m^2) exactly on 66 pairs: True ; all means 1/2: True
