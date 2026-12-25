@@ -1,0 +1,5 @@
+sanity: Petersen graph colourable: True
+sanity: K4 colourable: True
+sanity: 3-cube colourable: True
+pairing=straight: n=52 m=78 cubic=True bridges=0 edge-connectivity=3 girth=5 -> Petersen colourable: False
+pairing=crossed: n=52 m=78 cubic=True bridges=0 edge-connectivity=3 girth=5 -> Petersen colourable: False
