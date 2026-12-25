@@ -1,0 +1,2 @@
+capping at 2^e preserved the winner in 1500/1500 random positions
+control: cap 2^(e-1) changed the winner in 188 positions; cap e+1 changed it in 0
