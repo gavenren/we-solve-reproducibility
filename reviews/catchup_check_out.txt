@@ -1,0 +1,35 @@
+1. Fibonacci prefixes S_n, value of the initial position
+  n= 1 sum even=False V=1
+  n= 2 sum even=False V=1
+  n= 3 sum even=True V=0
+  n= 4 sum even=False V=1
+  n= 5 sum even=False V=1
+  n= 6 sum even=True V=0
+  n= 7 sum even=False V=1
+  n= 8 sum even=False V=1
+  n= 9 sum even=True V=0
+  n=10 sum even=False V=1
+  n=11 sum even=False V=1
+  n=12 sum even=True V=0
+  n=13 sum even=False V=1
+  n=14 sum even=False V=1
+  n=15 sum even=True V=0
+2. clean blocks U_{j,k}: draw, no-jump, optimal first picks in T_j, crumb tail-touch loses
+  U_{1,1} (3 numbers): all checks pass
+  U_{1,2} (6 numbers): all checks pass
+  U_{1,3} (9 numbers): all checks pass
+  U_{1,4} (12 numbers): all checks pass
+  U_{2,2} (3 numbers): all checks pass
+  U_{2,3} (6 numbers): all checks pass
+  U_{2,4} (9 numbers): all checks pass
+  U_{2,5} (12 numbers): all checks pass
+  U_{3,3} (3 numbers): all checks pass
+  U_{3,4} (6 numbers): all checks pass
+  U_{3,5} (9 numbers): all checks pass
+  U_{3,6} (12 numbers): all checks pass
+  U_{4,4} (3 numbers): all checks pass
+  U_{4,5} (6 numbers): all checks pass
+  U_{4,6} (9 numbers): all checks pass
+  U_{4,7} (12 numbers): all checks pass
+blocks checked: 16
+Separate run of the same recursion (not in this script, ~3 min, memory-heavy): n=16 V=1, n=17 V=1, n=18 V=0.
