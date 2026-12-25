@@ -1,0 +1,11 @@
+A3: s=1/2, v(s,x) closed form vs RK4, and v >= s^2:
+   x=0.1: closed 0.3975850, rk4 0.3975850, >= 0.25: True; at -x: -0.3975850
+   x=0.01: closed 0.2738441, rk4 0.2738440, >= 0.25: True; at -x: -0.2738441
+   x=0.001: closed 0.2534698, rk4 0.2534696, >= 0.25: True; at -x: -0.2534698
+   x=1e-06: closed 0.2500069, rk4 0.2500009, >= 0.25: True; at -x: -0.2500069
+A1: s=1/2, v(s,x) = +-(sqrt|tanh x| + s/2)^2 vs RK4:
+   x=0.1: formula 0.3200192, rk4 0.3200192
+   x=0.001: formula 0.0793114, rk4 0.0793114
+   x=-0.001: formula -0.0793114, rk4 -0.0793114
+   x=-0.1: formula -0.3200192, rk4 -0.3200192
+growth inequalities on grid: A3 (k=2,alpha=2,p=1): True ; A1 (k=1): True
