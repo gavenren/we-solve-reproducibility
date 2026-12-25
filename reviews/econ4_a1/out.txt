@@ -1,0 +1,6 @@
+polymatrix: candidate equilibria tested 14547 ; NE outside ker A: 0
+cyclic example affine section exact checks pass: True
+H0 (T,B;L,R) : unique constrained equilibrium = (1-eta1(row1), 1-eta2(col1)) at 200 interior perturbations: True
+G0 (U,D;L,R) : unique constrained equilibrium = (1-eta1(row1), 1-eta2(col1)) at 200 interior perturbations: True
+(U,L,M,R) example: grid Nash points have (p,q(L)) in [(np.float64(0.0), np.float64(0.0)), (np.float64(1.0), np.float64(1.0))]
+Hopf: max | ||F|| - |z|^2 | = 2.220446049250313e-16
