@@ -1,0 +1,25 @@
+p=3 K=3 n=1: surveys 6, fibers 6, largest fiber 1, disconnected fibers 0
+p=3 K=3 n=2: surveys 21, fibers 21, largest fiber 1, disconnected fibers 0
+p=3 K=3 n=3: surveys 56, fibers 55, largest fiber 2, disconnected fibers 0
+p=3 K=3 n=4: surveys 126, fibers 120, largest fiber 2, disconnected fibers 0
+p=3 K=3 n=5: surveys 252, fibers 231, largest fiber 2, disconnected fibers 0
+p=3 K=3 n=6: surveys 462, fibers 406, largest fiber 3, disconnected fibers 0
+p=3 K=3 n=7: surveys 792, fibers 666, largest fiber 3, disconnected fibers 0
+p=3 K=2 n=1: surveys 6, fibers 6, largest fiber 1, disconnected fibers 0
+p=3 K=2 n=2: surveys 21, fibers 21, largest fiber 1, disconnected fibers 0
+p=3 K=2 n=3: surveys 56, fibers 55, largest fiber 2, disconnected fibers 1
+p=3 K=2 n=4: surveys 126, fibers 120, largest fiber 2, disconnected fibers 6
+p=3 K=2 n=5: surveys 252, fibers 231, largest fiber 2, disconnected fibers 21
+p=3 K=2 n=6: surveys 462, fibers 406, largest fiber 3, disconnected fibers 55
+p=3 K=2 n=7: surveys 792, fibers 666, largest fiber 3, disconnected fibers 120
+p=4 K=4 n=1: surveys 24, fibers 24, largest fiber 1, disconnected fibers 0
+p=4 K=4 n=2: surveys 300, fibers 282, largest fiber 2, disconnected fibers 0
+p=4 K=4 n=3: surveys 2600, fibers 2008, largest fiber 4, disconnected fibers 0
+p=4 K=4 n=4: surveys 17550, fibers 10147, largest fiber 24, disconnected fibers 0
+p=4 K=4 n=5: surveys 98280, fibers 40176, largest fiber 31, disconnected fibers 0
+p=4 K=3 n=1: surveys 24, fibers 24, largest fiber 1, disconnected fibers 0
+p=4 K=3 n=2: surveys 300, fibers 282, largest fiber 2, disconnected fibers 0
+p=4 K=3 n=3: surveys 2600, fibers 2008, largest fiber 4, disconnected fibers 0
+p=4 K=3 n=4: surveys 17550, fibers 10147, largest fiber 24, disconnected fibers 0
+p=4 K=3 n=5: surveys 98280, fibers 40176, largest fiber 31, disconnected fibers 0
+p=3 surveys of 3 voters with all-ones summary: [[(0, 1, 2), (1, 2, 0), (2, 0, 1)], [(0, 2, 1), (1, 0, 2), (2, 1, 0)]]
