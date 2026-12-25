@@ -1,0 +1,6 @@
+1. 20 random games (n=3..5): max |protocol limit - weighted Nash maximizer| = 5.149214388211476e-13
+   all proposals accepted: True ; F nondecreasing: True
+2. affine rescaling of gains: max history difference over 50 rounds = 4.440892098500626e-16
+3. linear gains eps=0.2: |x^10 - x^0|_inf=0.2371 (bound 10*eps*theta_max*X=8); long-run limit [0.571429 0.285714 0.142857] vs X*omega [0.571429 0.285714 0.142857]
+3. linear gains eps=0.02: |x^10 - x^0|_inf=0.1406 (bound 10*eps*theta_max*X=0.8); long-run limit [0.571429 0.285714 0.142857] vs X*omega [0.571429 0.285714 0.142857]
+3. linear gains eps=0.002: |x^10 - x^0|_inf=0.01736 (bound 10*eps*theta_max*X=0.08); long-run limit [0.571429 0.285714 0.142857] vs X*omega [0.571429 0.285714 0.142857]
