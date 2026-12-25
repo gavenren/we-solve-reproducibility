@@ -1,0 +1,3 @@
+matching: UC uniform average [Fraction(0, 1), Fraction(0, 1)] <=0: True  LC uniform average [Fraction(0, 1), Fraction(0, 1)] <=0: True  cost 0
+fair-coin doubling arrays A_N: supermartingale, [0,1]-valued, value 1 on all-zero path after N steps: True ; root costs 2^-N ->0
+unrestricted zero-cost certificate: column 1 at every node satisfies UC: True ; cost 0
