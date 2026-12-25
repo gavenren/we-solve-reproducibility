@@ -1,0 +1,4 @@
+deg f^n: [8, 54, 352, 2290, 14876, 96858]
+deg h^j (line method, j<=6): [4, 11, 24, 48, 82, 234]
+lambda from BDJ equation (d_j exact for j<399): 6.507637
+ratios deg f^{n+1}/deg f^n: ['6.7500', '6.5185', '6.5057', '6.4961', '6.5110']
