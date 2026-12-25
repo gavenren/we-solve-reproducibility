@@ -1,0 +1,9 @@
+1. lambda = (1/2)log2(2pi/e) = 0.604401 ; sqrt(e/2pi) = 0.657745 ; in (0.604,0.605): True
+   Kabatiansky-Levenshtein exponent for comparison: 0.5990
+2. n=1 barycenter=0:True interior lattice points=[(0,)] volume=2
+2. n=2 barycenter=0:True interior lattice points=[(0, 0)] volume=9/2
+2. n=3 barycenter=0:True interior lattice points=[(0, 0, 0)] volume=32/3
+2. n=4 barycenter=0:True interior lattice points=[(0, 0, 0, 0)] volume=625/24
+2. n=5 barycenter=0:True interior lattice points=[(0, 0, 0, 0, 0)] volume=324/5
+2. n=6 barycenter=0:True interior lattice points=[(0, 0, 0, 0, 0, 0)] volume=117649/720
+ALL CHECKS PASSED
