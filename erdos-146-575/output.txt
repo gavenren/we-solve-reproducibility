@@ -1,0 +1,5 @@
+q=2 points=15 lines=15 edges=45 girth=8 edges/n^(4/3)=0.4827 ok
+q=3 points=40 lines=40 edges=160 girth=8 edges/n^(4/3)=0.4642 ok
+q=5 points=156 lines=156 edges=936 girth=8 edges/n^(4/3)=0.4423 ok
+q=7 points=400 lines=400 edges=3200 girth=8 edges/n^(4/3)=0.4309 ok
+ALL CHECKS PASSED
