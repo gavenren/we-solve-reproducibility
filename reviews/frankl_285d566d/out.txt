@@ -1,0 +1,12 @@
+(5.1) rearrangement exact: True
+Step 2 identity: True
+Step 3 identity: True
+Gamma+2r0-1 = r0(r0+1)/2: True
+2n r0 - (r0+1)(n-1+r0) = (r0-1)(n-1-r0): True
+lambda(r) = r-nu+nu^2/(nu+r): True
+Step 5: cases with omega*lambda'(r0) < 1 (n<300): 0
+n=6: min g on [n/2,n] = 5.0213
+n=7: min g on [n/2,n] = 12.9595
+n=5: g(25/7) = 540/343  g'(25/7) = 6.836734693877551
+n>=8: g(n/2)>0 and g'(n/2)>0 checked for 8<=n<60
+random families by height: {1: 528, 2: 971, 3: 898, 4: 885, 5: 553} | Lemma 1.2 violations: 0 | Lemma 4.1 violations: 0 | Theorem 1 (strict majority) failures: 0
