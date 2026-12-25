@@ -1,0 +1,2 @@
+a=b=c=2: [2, 10] [2, 10]
+checked 4096 mismatches 0
