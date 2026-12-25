@@ -1,0 +1,7 @@
+det Hess(y^2/sqrt x) = y**2/(2*x**3)  diag: [3*y**2/(4*x**(5/2)), 2/sqrt(x)]
+h(tx,ty) - t h(x,y) = (t**(3/2)*y**2 + t**2*x**(5/2) + t**2*sqrt(x)*y**2 - t*x**(5/2) - t*sqrt(x)*y**2 - t*y**2)/sqrt(x) (<=0 for 0<=t<=1)
+ray quotient h(th a, th b)/th = a**2*theta + b**2*theta + b**2*sqrt(theta)/sqrt(a)  -> limit 0
+h(r^4,r) = r**8 + r**2 + r**2/sqrt(r**4)
+gradient rep at (1/16,1/4): [-15/8, 5/2] ; score with v=(7/8,-7/2,0): [-1, -1, 0]
+max over grid of -x-y-h: -1.000000001e-09  (vertex value 0 since h(0,0)=0)
+second step argmax ~ (np.float64(0.4375), np.float64(0.0)) claimed (7/16,0) = 0.4375
