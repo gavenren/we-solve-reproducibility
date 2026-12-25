@@ -1,0 +1,12 @@
+transport lemma (3): random menus/types/eta, all maximizers b: 20000 tests, violations 0
+m (grid side), eta, finite value V_h, continuum profit of transformed menu (401^2 type grid), E(h,eta):
+  m= 3 eta=0.577  V_h=0.32487  Pi_out=0.17763  F-E=-1.31787
+  m= 3 eta=0.050  V_h=0.32487  Pi_out=0.20848  F-E=-12.44180
+  m= 5 eta=0.447  V_h=0.28343  Pi_out=0.17788  F-E=-1.10543
+  m= 5 eta=0.050  V_h=0.28343  Pi_out=0.22824  F-E=-7.41657
+  m= 8 eta=0.354  V_h=0.26250  Pi_out=0.19510  F-E=-0.90171
+  m= 8 eta=0.050  V_h=0.26250  Pi_out=0.22601  F-E=-4.58750
+  m=12 eta=0.289  V_h=0.25180  Pi_out=0.20998  F-E=-0.73623
+  m=12 eta=0.050  V_h=0.25180  Pi_out=0.22682  F-E=-3.01486
+two-sided bound consistency: all |V_h(m)-V_h(m')| <= E(m)+E(m') (optimal eta): True
+largest transformed-menu profit seen (type-grid evaluation, illustrative only): 0.22824080696015567
