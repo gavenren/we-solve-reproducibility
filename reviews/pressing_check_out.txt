@@ -1,0 +1,3 @@
+legal prefixes explored: 19
+successful words: ['432651', '512643']
+432651 512643 distance 8
