@@ -1,0 +1,27 @@
+w=4: leftmost const 1, power 2, deg_u M=1 (pred 1), all 26 points fit: True, extra checks 24, lead matches prediction: True
+w=6: leftmost const 2, power 4, deg_u M=1 (pred 1), all 26 points fit: True, extra checks 24, lead matches prediction: True
+w=8: leftmost const 1, power 2, deg_u M=4 (pred 4), all 26 points fit: True, extra checks 21, lead matches prediction: True
+w=10: leftmost const 1/2, power 4, deg_u M=3 (pred 3), all 26 points fit: True, extra checks 22, lead matches prediction: True
+w=12: leftmost const 1, power 2, deg_u M=9 (pred 9), all 27 points fit: True, extra checks 17, lead matches prediction: True
+w=14: leftmost const 2, power 4, deg_u M=6 (pred 6), all 27 points fit: True, extra checks 20, lead matches prediction: True
+w=16: leftmost const 1, power 2, deg_u M=16 (pred 16), all 28 points fit: True, extra checks 11, lead matches prediction: True
+w=18: leftmost const 1/2, power 4, deg_u M=10 (pred 10), all 24 points fit: True, extra checks 13, lead matches prediction: True
+w=20: leftmost const 1, power 2, deg_u M=25 (pred 25), all 36 points fit: True, extra checks 10, lead matches prediction: True
+w=22: leftmost const 2, power 4, deg_u M=15 (pred 15), all 30 points fit: True, extra checks 14, lead matches prediction: True
+w=24: leftmost const 1, power 2, deg_u M=36 (pred 36), all 52 points fit: True, extra checks 15, lead matches prediction: True
+w=26: leftmost const 1/2, power 4, deg_u M=21 (pred 21), all 36 points fit: True, extra checks 14, lead matches prediction: True
+w=4: deg_u 1, irreducible over Q: True, functional decomposition pieces: 1
+w=6: deg_u 1, irreducible over Q: True, functional decomposition pieces: 1
+w=8: deg_u 4, irreducible over Q: True, functional decomposition pieces: 1
+w=10: deg_u 3, irreducible over Q: True, functional decomposition pieces: 1
+w=12: deg_u 9, irreducible over Q: True, functional decomposition pieces: 1
+w=14: deg_u 6, irreducible over Q: True, functional decomposition pieces: 1
+w=16: deg_u 16, irreducible over Q: True, functional decomposition pieces: 1
+w=18: deg_u 10, irreducible over Q: True, functional decomposition pieces: 1
+w=20: deg_u 25, irreducible over Q: True, functional decomposition pieces: 1
+w=22: deg_u 15, irreducible over Q: True, functional decomposition pieces: 1
+w=24: deg_u 36, irreducible over Q: True, functional decomposition pieces: 1
+w=26: deg_u 21, irreducible over Q: True, functional decomposition pieces: 1
+DP vs Kasteleyn: 82 windows (1<=w<=10), mismatches: 0
+Aztec diamonds n=1..30 match 2^(n(n+1)/2): True
+Ciucu AD18\AD3: True
