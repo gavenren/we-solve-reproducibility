@@ -1,0 +1,4 @@
+200 random instances: max relative excess of formula distortion over SLSQP optimum 8.23e-09 (negative = formula better); max policy gap 1.42e-07
+example: H 150.0 revenues [16.  8.] D 3.000000000000001 EV -27.0
+EV by quadrature -12.0750000000 vs formula -12.0750000000
+max revenue at k=1/2: 37.5 37.5

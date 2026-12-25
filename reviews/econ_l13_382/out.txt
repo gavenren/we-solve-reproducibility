@@ -1,0 +1,9 @@
+q1 = (a - c)/(b*(lambda + 3))  P = (a*lambda + a + 2*c)/(lambda + 3)
+P - claimed: 0
+dP/dlambda - claimed: 0   dP/dc - claimed: 0
+determinant: -(lambda - 1)*(lambda + 3)
+lambda=0 c=4: q=2 P=6
+lambda=1 c=2: q=2 P=6
+observational supports equal: True  do-effect on lambda A: 0.5  B: 0.0
+controlled-mean bound validity/attainment failures in 300 finite-population cases: 0
+NIE truth 0.4051 formula 0.4036 | NDE truth 0.7129 formula 0.7137
