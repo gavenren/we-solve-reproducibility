@@ -1,0 +1,4 @@
+example: max|u-p(1-p)| = 5.551115123125783e-17  max|L-min(p,1-p)| = 0.0  cav u = u: True  at p=1/2: L= 0.5  cav u= 0.25
+60 random one-shot games (|I|,|J|<=3): universal bound L>=cav u violated at 0 grid points; L=cav u everywhere in 42; max l1-Lipschitz ratio of u,L,cav u = 0.4306 (claimed <=1)
+coupling transport: max of sum_r lam_r|q'_r-q_r|_1 - |p-p'|_1 = 4.44e-16 (claimed <= 0)
+Caratheodory support reduction: 500 random splittings reduced to <= |K| atoms, barycenter kept, objective not decreased
