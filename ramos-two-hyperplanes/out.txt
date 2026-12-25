@@ -1,0 +1,6 @@
+n=2: m=6 forms on R^4; min eigenvalue over forms=0.3596 (bound 1/4); min over sphere of sigma_min[A_i u]=0.0488
+   -> 6 Gaussians in R^9; Ramos predicts every 6 masses equipartitionable in dim ceil(3m/2)=9
+n=3: m=10 forms on R^6; min eigenvalue over forms=0.3227 (bound 1/4); min over sphere of sigma_min[A_i u]=0.0147
+   -> 10 Gaussians in R^15; Ramos predicts every 10 masses equipartitionable in dim ceil(3m/2)=15
+n=4: m=14 forms on R^8; min eigenvalue over forms=0.3227 (bound 1/4); min over sphere of sigma_min[A_i u]=0.0010
+   -> 14 Gaussians in R^21; Ramos predicts every 14 masses equipartitionable in dim ceil(3m/2)=21
