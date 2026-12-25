@@ -1,0 +1,4 @@
+x'(n) formula vs finite difference: max rel err 5.65e-06
+dS/dn formula vs finite difference: max rel err 1.12e-08; negative in 3000/3000
+HHI before 0.44 after 0.58
+share bounds: violations or non-attainment in 2000 random cases: 0

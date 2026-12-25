@@ -1,0 +1,6 @@
+no audit (np.int64(0), np.float64(1.0))  d1=0.2 (np.int64(1), np.float64(3.0))  d=(.4,.3) (None, 0.0)
+switch robust to 1% perturbations: True
+deterrence: grid-feasible but formula-infeasible cases: 0
+detected rates 0.08000000000000002 0.16000000000000003
+incidence bounds: 3000 cases, validity or attainment failures: 0
+x_T formula err 2.2e-15, x_inf err 4.4e-07

@@ -1,0 +1,5 @@
+admissible |eps| < 3709 for this bump
+eps=-1.85e+03 demands 1.000000 2.000000 EV 0.892198 formula 0.892198
+eps=+0 demands 1.000000 2.000000 EV 0.896362 formula 0.896362
+eps=+1.85e+03 demands 1.000000 2.000000 EV 0.900525 formula 0.900525
+ODE EV 2.31144413 vs closed form 2.31144413
