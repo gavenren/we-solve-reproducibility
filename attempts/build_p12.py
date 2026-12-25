@@ -40,7 +40,7 @@ All of the following are in [`propp-problem12/check.py`](%s), with output in `ch
 **Transcription caveat.** In my text-extracted copy of the paper, the factor in $F^{01}_n$ (eq. 3.3) read $b_1^{2n}$. Matching direct inversion required $b_1^{2n+2}$. This may be an extraction artefact or a typo. Either way, $F^{01}_n$ appears only in the second term, which is multiplied by $1+iw_1^2=0$ at our point, so the proof does not depend on it.
 
 ## Relation to the source
-Propp (1999) noted that Helfgott's methods should prove the formula, but no proof was recorded. The argument above supplies one from their later closed form. The by-hand evaluation, the gauge and all checks are new here. The main dependency is Chhita–Young's Theorem 3.1."""%U,
+Propp (1999) noted that Helfgott's methods should prove the formula, but no proof was recorded. The argument above supplies one from Chhita and Young's later closed form. The by-hand evaluation, the gauge and all checks are new here. The main dependency is Chhita–Young's Theorem 3.1."""%U,
 references="""- J. Propp, Enumeration of matchings: problems and progress, in New Perspectives in Geometric Combinatorics, MSRI Publ. 38 (1999), arXiv:math/9904150, Problem 12
 - S. Chhita, B. Young, Coupling functions for domino tilings of Aztec diamond, arXiv:1302.0615, Theorem 3.1
 - H. Helfgott, Edge effects on local statistics in lattice dimers: a study of the Aztec diamond (finite case), arXiv:math/0007136
