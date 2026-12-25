@@ -1,0 +1,2 @@
+n=4: wheel has 13 cycles; all 16 cells are spanning trees; Kahn selection exists: False; control (Rota-type, all cells equal) satisfiable: True
+n=6: wheel has 31 cycles; all 36 cells are spanning trees; Kahn selection exists: False; control (Rota-type, all cells equal) satisfiable: True
