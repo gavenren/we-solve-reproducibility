@@ -1,0 +1,35 @@
+1. exact sums
+  colouring 0 n= 1 sum=1
+  colouring 0 n= 2 sum=5/2
+  colouring 0 n= 3 sum=4
+  colouring 0 n= 4 sum=9/2
+  colouring 0 n= 5 sum=2
+  colouring 0 n= 6 sum=-15/2
+  colouring 0 n= 7 sum=-32
+  colouring 0 n= 8 sum=-175/2
+  colouring 0 n= 9 sum=-206
+  colouring 0 n=10 sum=-903/2
+  colouring 0 n=11 sum=-952
+  colouring 0 n=12 sum=-3927/2
+  colouring 1 n= 1 sum=1
+  colouring 1 n= 2 sum=5/2
+  colouring 1 n= 3 sum=4
+  colouring 1 n= 4 sum=9/2
+  colouring 1 n= 5 sum=2
+  colouring 1 n= 6 sum=-15/2
+  colouring 1 n= 7 sum=-32
+  colouring 1 n= 8 sum=-175/2
+  colouring 1 n= 9 sum=-206
+  colouring 1 n=10 sum=-903/2
+  colouring 1 n=11 sum=-952
+  colouring 1 n=12 sum=-3927/2
+2. gauge identity
+  K_P = D1 K_CY D2 holds for n<=8 (black cells -> (even,odd) sites)
+3. generating function vs direct inversion
+  n=1: identical
+  n=2: identical
+  n=3: identical
+  n=4: identical
+4. -i*G_n at (w1,w2,b1,b2)=(z,-z,1/z,-1/z), z=exp(i*pi/4)
+  matches (n+1)^2/2 - 2^(n-1) for n<=12
+all checks passed
