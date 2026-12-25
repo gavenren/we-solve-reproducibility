@@ -1,0 +1,6 @@
+G: n = 12 edges = 22
+contains induced claw: False
+negative Schur coefficients: {(3, 3, 3, 3): -64}
+check sum a_lambda f^lambda = 12! : True
+a_(3,3,3,3) = -64
+Jacobi-Trudi check a_(3,3,3,3) = -64
