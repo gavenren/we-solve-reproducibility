@@ -1,0 +1,1 @@
+max ratio mu*eta*sqrt(log eta)/C over point masses = 0.347998474313064
