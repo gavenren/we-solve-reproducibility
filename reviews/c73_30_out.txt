@@ -1,0 +1,13 @@
+A. d=3,4,5: ansatz (u,0,..,0) reduces the master equation exactly to u_s+q d_p(p u^2)=0, passive equations vanish, r=const along the flow
+B. V_s+VV_y - q y (u_s+q(pu^2)_p) = 0
+C. dG/dm2 (m_d compensating) at p=1/4,r=0: 4*alpha*k/q (claimed 4 alpha k/q); d(g2-gd)/dm1 = 0
+D. q*G_k in [1,34] and v0 in [0,3] on admissible (p,chi) combinations: True
+E1. moment formulas vs finite differences: {'wx': (np.float64(-0.10216), np.float64(-0.10216)), 'wnu': (np.float64(-0.44118), np.float64(-0.44118)), 'wl': (np.float64(1.0185), np.float64(1.0185)), 'wxx': (np.float64(-1.97702), np.float64(-1.97713))}
+E2. viscous Burgers residual at (s,x)=(0.25,0.3), nu=0.02: 1.10e-06
+E3. shock at x=2s for s>1/k: w(s,2s) = 2.0 (symmetric front, value 2)
+E4. scaled derivatives / (1+Q), max over x in [2s-0.05,2s+0.05], lam in {0.5,1}:
+   nu=0.01: nu*wxx=0.661, nu*wnu=0.0344, nu*wxl=0.0361, nu*wll=0.00368, wl=0.349
+   nu=0.003: nu*wxx=0.802, nu*wnu=0.0131, nu*wxl=0.017, nu*wll=0.00136, wl=0.773
+   nu=0.001: nu*wxx=0.839, nu*wnu=0.00508, nu*wxl=0.00896, nu*wll=0.000563, wl=0.801
+   nu=0.0003: nu*wxx=0.0556, nu*wnu=0.00203, nu*wxl=0.00461, nu*wll=0.000208, wl=0.81
+F. collar bound: max |E z - z*|/(16k^2 nu s^2) = 0.094 (claimed <= 1)
