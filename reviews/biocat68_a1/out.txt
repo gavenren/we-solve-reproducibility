@@ -1,0 +1,9 @@
+spanning-tree identification failures 0 /2000
+max l1 / min(2,e^{2d}-1) = 0.902749
+max l1 / 2tanh(d/2)      = 1.000000
+delta 0.05 claimed 0.1052 sharp 2tanh(d/2) 0.0500
+delta 0.1 claimed 0.2214 sharp 2tanh(d/2) 0.0999
+delta 0.25 claimed 0.6487 sharp 2tanh(d/2) 0.2487
+delta 0.5 claimed 1.7183 sharp 2tanh(d/2) 0.4898
+delta 1 claimed 2.0000 sharp 2tanh(d/2) 0.9242
+delta 2 claimed 2.0000 sharp 2tanh(d/2) 1.5232
