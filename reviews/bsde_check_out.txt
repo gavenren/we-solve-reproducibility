@@ -1,0 +1,4 @@
+Ito: d(1/R)=-R^-2 dB, d(R^2)=2R dB+3dt, dL=-(L/2R) dB  OK
+secant: root exists, monotone, bound a<=1/(s0 r)+3pi, |g(a+q/2)-g(a-q/2)+q/r| max 1.05e-10
+u: |u_h - u_rr/2| max 1.54e-11 ; -1<=u_r<=0 and 0<u<=sqrt(T)/4 at test points
+all checks passed
