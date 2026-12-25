@@ -1,0 +1,7 @@
+1. HJB relative residual max over 200 random games: 2.31590161514765e-09
+   k = 1.0
+2. value iteration iters 1788 ; max |V_VI - V| = 0.015451935607992517 ; max V = 2.2706638763440097
+3. max over 200 runs of simulated error / bound: 0.9988045861812572
+refinement grid 401 dt 0.008 : max |V_VI - V| = 0.030947791326227936
+refinement grid 801 dt 0.004 : max |V_VI - V| = 0.015451935607992517
+refinement grid 1601 dt 0.002 : max |V_VI - V| = 0.007741011596542169
