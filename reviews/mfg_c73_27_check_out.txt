@@ -1,0 +1,37 @@
+psi=0 on [-.2,.4]: 0.0  psi=1 on [.6,1.2]: 0.0
+psi monotone: True  L = sup psi' ~ 50.0
+grad G on simplex: [0, Derivative(psi(m1), m1), Derivative(psi(m1), m1)]
+N=2: max |Nash system - manuscript| at t=0 = 0.00e+00;  min w = 0.00e+00, max w = 0.0000 (L=50.0000); w_k(0) data = [0.0, 0.0]
+N=3: max |Nash system - manuscript| at t=0 = 0.00e+00;  min w = 0.00e+00, max w = 50.0000 (L=50.0000); w_k(0) data = [0.0, 50.0, 0.0]
+N=4: max |Nash system - manuscript| at t=0 = 0.00e+00;  min w = 0.00e+00, max w = 0.0000 (L=50.0000); w_k(0) data = [0.0, 0.0, 0.0, 0.0]
+N=5: max |Nash system - manuscript| at t=0 = 0.00e+00;  min w = 0.00e+00, max w = 50.0000 (L=50.0000); w_k(0) data = [0.0, 0.0, 50.0, 0.0, 0.0]
+N=6: max |Nash system - manuscript| at t=0 = 0.00e+00;  min w = 0.00e+00, max w = 0.0000 (L=50.0000); w_k(0) data = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+N=7: max |Nash system - manuscript| at t=0 = 0.00e+00;  min w = 0.00e+00, max w = 50.0000 (L=50.0000); w_k(0) data = [0.0, 0.0, 0.0, 50.0, 0.0, 0.0, 0.0]
+N=8: max |Nash system - manuscript| at t=0 = 0.00e+00;  min w = 0.00e+00, max w = 0.0000 (L=50.0000); w_k(0) data = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+N=9: max |Nash system - manuscript| at t=0 = 0.00e+00;  min w = 0.00e+00, max w = 50.0000 (L=50.0000); w_k(0) data = [0.0, 0.0, 0.0, 0.0, 50.0, 0.0, 0.0, 0.0, 0.0]
+generic data N=2 trial 0: max diff 0.00e+00, 0<=w<=max h: True
+generic data N=2 trial 1: max diff 1.11e-16, 0<=w<=max h: True
+generic data N=2 trial 2: max diff 0.00e+00, 0<=w<=max h: True
+generic data N=3 trial 0: max diff 0.00e+00, 0<=w<=max h: True
+generic data N=3 trial 1: max diff 1.11e-16, 0<=w<=max h: True
+generic data N=3 trial 2: max diff 0.00e+00, 0<=w<=max h: True
+generic data N=4 trial 0: max diff 1.11e-16, 0<=w<=max h: True
+generic data N=4 trial 1: max diff 1.11e-16, 0<=w<=max h: True
+generic data N=4 trial 2: max diff 2.22e-16, 0<=w<=max h: True
+generic data N=5 trial 0: max diff 1.11e-16, 0<=w<=max h: True
+generic data N=5 trial 1: max diff 0.00e+00, 0<=w<=max h: True
+generic data N=5 trial 2: max diff 0.00e+00, 0<=w<=max h: True
+generic data N=6 trial 0: max diff 0.00e+00, 0<=w<=max h: True
+generic data N=6 trial 1: max diff 1.11e-16, 0<=w<=max h: True
+generic data N=6 trial 2: max diff 2.22e-16, 0<=w<=max h: True
+generic data N=7 trial 0: max diff 2.22e-16, 0<=w<=max h: True
+generic data N=7 trial 1: max diff 1.11e-16, 0<=w<=max h: True
+generic data N=7 trial 2: max diff 2.22e-16, 0<=w<=max h: True
+N=12: P(A_N^c) = 3.685e-01 <= 200/N = 16.667: True
+N=20: P(A_N^c) = 3.385e-01 <= 200/N = 10.000: True
+N=50: P(A_N^c) = 1.964e-01 <= 200/N = 4.000: True
+N=100: P(A_N^c) = 9.662e-02 <= 200/N = 2.000: True
+N=1000: P(A_N^c) = 5.988e-06 <= 200/N = 0.200: True
+E||mu0-m0||^2 = 2/(3*N)
+threshold - mean >= N/30 iff N>=12: [12]
+terminal m1 = 0.6666666666666667  psi(m1T) = 1.0  energy = 0.11552453009343984  log2/6 = 0.11552453009332421  action = -0.8844754699065601
