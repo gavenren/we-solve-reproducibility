@@ -1,0 +1,5 @@
+1. gauss: max empirical tail / e^-x = 0.192
+1. rademacher: max empirical tail / e^-x = 0.135
+2. excitation interval: coverage 1.0000 (target >= 0.9), median half-width 7.63
+3. known-span interval (rho = 0 up to rounding): coverage 1.0000 (target >= 0.9)
+4. ellipsoid bound at vertices: violation frequency 0.000135 <= delta1 = 0.1
