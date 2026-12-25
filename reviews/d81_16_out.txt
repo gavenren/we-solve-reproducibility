@@ -1,0 +1,6 @@
+Thm1 log-odds identity max err 9.0e-16 (300 random models, zero priors included); Thm2 design with m+r-2 log odds recovers (p,u), max err 1.8e-15
+example: pu=3/16, p+u=1 -> [np.float64(0.25), np.float64(0.75)]
+nonattained example: feasible p in (0.501, 1.000]  (claimed (1/2,1])
+Thm4 interval: 0 violations in 400 instances x 6 compatible sets; upper endpoint attained by face-maximizer hull, max err 1.1e-16
+Thm4 joint system (L=2): 0 failures (true values feasible; witness hull reproduces observations and policy values)
+Prop (vertex criterion): 396 non-identified instances, alternative compatible hull omitting the unforced vertex built in all but 0
