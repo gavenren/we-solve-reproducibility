@@ -1,0 +1,32 @@
+== m=1, psi=U1 (the OpenAI fourfold)
+ Lemma 3.2  XY - Z(Z+1) = P^2 (H + P U1): True
+ Lemma 3.4  inverse linear change: True ; det = 1
+ Delta kills X, Y, Z: True True True ; Delta H = P^3: True
+ Delta^n(g)=0 with n = {'P': 1, 'S': 4, 'F': 7, 'J': 4, 'U1': 2}
+ Phi(H) = H + P^3 w: True
+ (2.9) H(L) = L - P U1 + P^2 Q(L) + P^4 F(L)^3: True
+ (2.11) H(L*) = P^3((U1-PC)Q1(L*) + P F(L*)^3): True
+ H(L)+P^3 w = L - P h: True
+ (2.13) P^3 e0 - (L-L*) = (P^2 Q1 - 1)(H(L)+P^3 w): True
+ W(Z) = -H(L*+P^3 Z)/P^3 is a polynomial: True
+ kappa(H + P^3 w) = 0: True
+ kappa(theta(M)) = M: True ; kappa(theta(E)) = E: True
+ theta(kappa(F,J,w)) = (F,J,w) in T: [True, True, True]
+ total size of kappa(w) (terms): 381
+== m=2, psi=U1*U2 (Chitayat Example 7.3)
+ Lemma 3.2  XY - Z(Z+1) = P^2 (H + P U1): True
+ Lemma 3.4  inverse linear change: True ; det = 1
+ Delta kills X, Y, Z: True True True ; Delta H = P^3: True
+ Delta^n(g)=0 with n = {'P': 1, 'S': 4, 'F': 7, 'J': 4, 'U1': 2, 'U2': 1}
+ Phi(H) = H + P^3 w: True
+ (2.9) H(L) = L - P U1 + P^2 Q(L) + P^4 F(L)^3: True
+ (2.11) H(L*) = P^3((U1-PC)Q1(L*) + P F(L*)^3): True
+ H(L)+P^3 w = L - P h: True
+ (2.13) P^3 e0 - (L-L*) = (P^2 Q1 - 1)(H(L)+P^3 w): True
+ W(Z) = -H(L*+P^3 Z)/P^3 is a polynomial: True
+ kappa(H + P^3 w) = 0: True
+ kappa(theta(M)) = M: True ; kappa(theta(E)) = E: True
+ theta(kappa(F,J,w)) = (F,J,w) in T: [True, True, True]
+ total size of kappa(w) (terms): 381
+
+[exited with code 0]

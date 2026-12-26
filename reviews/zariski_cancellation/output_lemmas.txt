@@ -1,0 +1,15 @@
+== psi=U1
+ H = (XY-Z(Z+1))/P^2 - P U1: True
+ H2 mod P = X0^2 F - (1+2 S X0) J: True
+ (1+2 S X0) - 1 is divisible by X0: True
+ v = a^3 b - a^2 psi^3 - d^2: True
+ Lemma 5.7 (i): True  (ii): True  (iii): True  (iv): True
+== psi=U1*U2
+ H = (XY-Z(Z+1))/P^2 - P U1: True
+ H2 mod P = X0^2 F - (1+2 S X0) J: True
+ (1+2 S X0) - 1 is divisible by X0: True
+ v = a^3 b - a^2 psi^3 - d^2: True
+ Lemma 5.7 (i): True  (ii): True  (iii): True  (iv): True
+ Lemma 5.4 gamma1(AC-BD-1)*a' = z a' - x d': True
+ a-degrees: a^3 b -> -3 , a^2 psi^3 -> 6 , d^2 -> 6 (top = -N, as claimed)
+ a*omega - E(b) = (ac-bd-1) E(b): True ; d*omega - E(c) = (ac-bd-1)E(c): True
