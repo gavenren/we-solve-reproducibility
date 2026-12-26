@@ -1,0 +1,16 @@
+n=1: dim Lie_n=2  dim grt1(F_2)_n=0  dim grt1(F_p)_n=0 (p=2147483629)  d_n=0
+n=2: dim Lie_n=1  dim grt1(F_2)_n=0  dim grt1(F_p)_n=0 (p=2147483629)  d_n=0
+n=3: dim Lie_n=2  dim grt1(F_2)_n=1  dim grt1(F_p)_n=1 (p=2147483629)  d_n=1
+n=4: dim Lie_n=3  dim grt1(F_2)_n=0  dim grt1(F_p)_n=0 (p=2147483629)  d_n=0
+n=5: dim Lie_n=6  dim grt1(F_2)_n=1  dim grt1(F_p)_n=1 (p=2147483629)  d_n=1
+n=6: dim Lie_n=9  dim grt1(F_2)_n=0  dim grt1(F_p)_n=0 (p=2147483629)  d_n=0
+n=7: dim Lie_n=18  dim grt1(F_2)_n=1  dim grt1(F_p)_n=1 (p=2147483629)  d_n=1
+n=8: dim Lie_n=30  dim grt1(F_2)_n=1  dim grt1(F_p)_n=1 (p=2147483629)  d_n=1
+[no pentagon] n=1: dim Lie_n=2  dim grt1(F_2)_n=1  dim grt1(F_p)_n=1 (p=2147483629)  d_n=0
+[no pentagon] n=2: dim Lie_n=1  dim grt1(F_2)_n=0  dim grt1(F_p)_n=0 (p=2147483629)  d_n=0
+[no pentagon] n=3: dim Lie_n=2  dim grt1(F_2)_n=1  dim grt1(F_p)_n=1 (p=2147483629)  d_n=1
+[no pentagon] n=4: dim Lie_n=3  dim grt1(F_2)_n=0  dim grt1(F_p)_n=0 (p=2147483629)  d_n=0
+[no pentagon] n=5: dim Lie_n=6  dim grt1(F_2)_n=1  dim grt1(F_p)_n=1 (p=2147483629)  d_n=1
+[no pentagon] n=6: dim Lie_n=9  dim grt1(F_2)_n=0  dim grt1(F_p)_n=0 (p=2147483629)  d_n=0
+[no pentagon] n=7: dim Lie_n=18  dim grt1(F_2)_n=2  dim grt1(F_p)_n=2 (p=2147483629)  d_n=1
+[no pentagon] n=8: dim Lie_n=30  dim grt1(F_2)_n=1  dim grt1(F_p)_n=1 (p=2147483629)  d_n=1

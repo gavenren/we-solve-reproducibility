@@ -1,0 +1,6 @@
+sigma3: nonzero, 4 terms, satisfies antisymmetry, hexagon, cabling, pentagon over F_2
+sigma5: nonzero, 12 terms, satisfies antisymmetry, hexagon, cabling, pentagon over F_2
+sigma7: nonzero, 32 terms, satisfies antisymmetry, hexagon, cabling, pentagon over F_2
+sigma3: Phi(sigma3) = P(0,B,C) is nonzero and lies in Lie(C,[B,C])
+sigma5: Phi(sigma5) = P(0,B,C) is nonzero and lies in Lie(C,[B,C])
+sigma7: Phi(sigma7) = P(0,B,C) is nonzero and lies in Lie(C,[B,C])
