@@ -1,0 +1,27 @@
+|G| = 163680
+subgroup classes of index 496: 1 with structures [ "C3 : (C11 : C10)" ]
+point action transitive of degree 496
+    H=C2 x C2 x C2 orbit lengths<=4: [ [ 4, 28 ] ] candidate 4-sets: 28
+#I  You are calculating `Orbits' with a large set of seeds.
+#I  If you gave a domain and not seeds consider `OrbitsDomain' instead.
+  LINEAR SPACE: 2-(496,4,1) design, 20460 lines, line stabiliser C2 x C2 x C2,\
+ G line-transitive and point-transitive; number of PSL(2,32)-orbits on lines: 
+5
+#I  You are calculating `Orbits' with a large set of seeds.
+#I  If you gave a domain and not seeds consider `OrbitsDomain' instead.
+  LINEAR SPACE: 2-(496,4,1) design, 20460 lines, line stabiliser C2 x C2 x C2,\
+ G line-transitive and point-transitive; number of PSL(2,32)-orbits on lines: 
+5
+#I  You are calculating `Orbits' with a large set of seeds.
+#I  If you gave a domain and not seeds consider `OrbitsDomain' instead.
+  LINEAR SPACE: 2-(496,4,1) design, 20460 lines, line stabiliser C2 x C2 x C2,\
+ G line-transitive and point-transitive; number of PSL(2,32)-orbits on lines: 
+5
+#I  You are calculating `Orbits' with a large set of seeds.
+#I  If you gave a domain and not seeds consider `OrbitsDomain' instead.
+  LINEAR SPACE: 2-(496,4,1) design, 20460 lines, line stabiliser C2 x C2 x C2,\
+ G line-transitive and point-transitive; number of PSL(2,32)-orbits on lines: 
+5
+designs found (up to the choices above): 4
+
+[exited with code 0]
