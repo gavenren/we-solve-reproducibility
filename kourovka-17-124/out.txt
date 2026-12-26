@@ -1,0 +1,27 @@
+files: 80, lines: 10023
+checksums: 87 OK of 87
+holes/escapes (sorry, admit, axiom, native_decide, implemented_by, extern, unsafe, opaque, skipKernelTC, ofReduceBool):
+  none
+main statements:
+40:theorem metabelian_iff_certificate (p : ℕ) :
+41-    DefinesMetabelian p ↔ ∃ c : ℕ, certificateCheck p c = true :=
+42-  EpimorphismEnumeration.check_correct p
+--
+45:theorem metabelian_presentations_re : REPred DefinesMetabelian :=
+46-  EpimorphismEnumeration.kourovka_17_124_via_epimorphisms
+47-
+23:def WellFormed (p : PresentationCode) : Prop :=
+24-  ∀ w ∈ p.2, ∀ letter ∈ w, letter.1 < p.1
+25-
+--
+38:def GroupOf (p : PresentationCode) := PresentedGroup (relations p)
+39-
+40-instance (p : PresentationCode) : Group (GroupOf p) :=
+--
+47:def Metabelian (G : Type*) [Group G] : Prop :=
+48-  ∀ a b c d : G, Commute ⁅a, b⁆ ⁅c, d⁆
+49-
+--
+68:def DefinesMetabelian (n : ℕ) : Prop :=
+69-  WellFormed (decodePresentation n) ∧ Metabelian (GroupOf (decodePresentation n))
+70-
