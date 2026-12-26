@@ -1,4 +1,4 @@
 (a) SNC holds on all 59809 labelled oriented graphs with n <= 5 and on 65000 random ones with n = 6..9
 (b) n <= 4: all 759 oriented graphs G, all 15755 extensions H: R+ is an extension, Lemma 2 holds for every tournament H, Theorem 1 holds for all 10955 saturated H
 (b) random G with n = 5, 6: 360 graphs, 94426 extensions: R+ is an extension, Lemma 2 holds; Theorem 1 holds for all 9446 saturated H (checked when at most 6 resp. 5 pairs are free)
-(c) control: for n <= 4, Phi(R) > Phi(H) occurs for 21229 non-saturated extensions, so the saturation hypothesis of Theorem 1 cannot be dropped
+(c) control: for n <= 4, Phi(R) > Phi(H) occurs for 2082 non-saturated extensions, so the saturation hypothesis of Theorem 1 cannot be dropped

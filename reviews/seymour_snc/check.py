@@ -86,11 +86,11 @@ def check_graph(n, arcs, full):
         data.append((frozenset(H), Hs, phi(Hs, Gout), phi(R, Gout)))
     sat = 0
     global VIOL
-    VIOL += sum(1 for (A, Hs, pH, pR) in data if pR > pH)
     if full:   # Theorem 1 on saturated extensions
         for (A, Hs, pH, pR) in data:
             if all(pH2 >= pH for (A2, _, pH2, _) in data if A <= A2):
                 assert pR <= pH, (n, arcs, sorted(A)); sat += 1
+            elif pR > pH and n <= 4: VIOL += 1
     return len(exts), sat
 
 VIOL = 0
