@@ -1,0 +1,58 @@
+   exact Var/(8 tr S^2) for this A: 1.000000
+exp      n= 1: Var/(8 tr S^2) = 1.0000   Var/(lambda_max E|X|^2) = 7.9221
+   exact Var/(8 tr S^2) for this A: 1.000000
+exp      n= 1: Var/(8 tr S^2) = 1.0000   Var/(lambda_max E|X|^2) = 8.0421
+   exact Var/(8 tr S^2) for this A: 1.000000
+exp      n= 1: Var/(8 tr S^2) = 1.0000   Var/(lambda_max E|X|^2) = 7.9937
+   exact Var/(8 tr S^2) for this A: 0.989503
+exp      n= 2: Var/(8 tr S^2) = 0.9895   Var/(lambda_max E|X|^2) = 8.0446
+   exact Var/(8 tr S^2) for this A: 0.998807
+exp      n= 2: Var/(8 tr S^2) = 0.9988   Var/(lambda_max E|X|^2) = 8.0911
+   exact Var/(8 tr S^2) for this A: 0.999996
+exp      n= 2: Var/(8 tr S^2) = 1.0000   Var/(lambda_max E|X|^2) = 8.0228
+   exact Var/(8 tr S^2) for this A: 0.987942
+exp      n= 5: Var/(8 tr S^2) = 0.9879   Var/(lambda_max E|X|^2) = 7.7016
+   exact Var/(8 tr S^2) for this A: 0.988326
+exp      n= 5: Var/(8 tr S^2) = 0.9883   Var/(lambda_max E|X|^2) = 7.8147
+   exact Var/(8 tr S^2) for this A: 0.656702
+exp      n= 5: Var/(8 tr S^2) = 0.6567   Var/(lambda_max E|X|^2) = 4.4738
+   exact Var/(8 tr S^2) for this A: 0.903080
+exp      n=20: Var/(8 tr S^2) = 0.9031   Var/(lambda_max E|X|^2) = 4.6862
+   exact Var/(8 tr S^2) for this A: 0.747402
+exp      n=20: Var/(8 tr S^2) = 0.7474   Var/(lambda_max E|X|^2) = 3.7002
+   exact Var/(8 tr S^2) for this A: 0.947890
+exp      n=20: Var/(8 tr S^2) = 0.9479   Var/(lambda_max E|X|^2) = 5.2639
+unif     n= 1: Var/(8 tr S^2) = 0.1000   Var/(lambda_max E|X|^2) = 0.8002
+unif     n= 1: Var/(8 tr S^2) = 0.1000   Var/(lambda_max E|X|^2) = 0.8001
+unif     n= 1: Var/(8 tr S^2) = 0.1001   Var/(lambda_max E|X|^2) = 0.8012
+unif     n= 2: Var/(8 tr S^2) = 0.1023   Var/(lambda_max E|X|^2) = 0.7214
+unif     n= 2: Var/(8 tr S^2) = 0.1332   Var/(lambda_max E|X|^2) = 1.0387
+unif     n= 2: Var/(8 tr S^2) = 0.1000   Var/(lambda_max E|X|^2) = 0.7999
+unif     n= 5: Var/(8 tr S^2) = 0.1057   Var/(lambda_max E|X|^2) = 0.7277
+unif     n= 5: Var/(8 tr S^2) = 0.1205   Var/(lambda_max E|X|^2) = 0.8357
+unif     n= 5: Var/(8 tr S^2) = 0.1159   Var/(lambda_max E|X|^2) = 0.7766
+unif     n=20: Var/(8 tr S^2) = 0.1036   Var/(lambda_max E|X|^2) = 0.6919
+unif     n=20: Var/(8 tr S^2) = 0.1017   Var/(lambda_max E|X|^2) = 0.6844
+unif     n=20: Var/(8 tr S^2) = 0.1038   Var/(lambda_max E|X|^2) = 0.6020
+laplace  n= 1: Var/(8 tr S^2) = 0.6240   Var/(lambda_max E|X|^2) = 4.9921
+laplace  n= 1: Var/(8 tr S^2) = 0.6205   Var/(lambda_max E|X|^2) = 4.9642
+laplace  n= 1: Var/(8 tr S^2) = 0.6286   Var/(lambda_max E|X|^2) = 5.0287
+laplace  n= 2: Var/(8 tr S^2) = 0.6204   Var/(lambda_max E|X|^2) = 4.9414
+laplace  n= 2: Var/(8 tr S^2) = 0.6228   Var/(lambda_max E|X|^2) = 4.9809
+laplace  n= 2: Var/(8 tr S^2) = 0.5985   Var/(lambda_max E|X|^2) = 3.9999
+laplace  n= 5: Var/(8 tr S^2) = 0.6265   Var/(lambda_max E|X|^2) = 4.6689
+laplace  n= 5: Var/(8 tr S^2) = 0.5630   Var/(lambda_max E|X|^2) = 4.0661
+laplace  n= 5: Var/(8 tr S^2) = 0.5317   Var/(lambda_max E|X|^2) = 3.3727
+laplace  n=20: Var/(8 tr S^2) = 0.6050   Var/(lambda_max E|X|^2) = 3.7236
+laplace  n=20: Var/(8 tr S^2) = 0.5516   Var/(lambda_max E|X|^2) = 2.8472
+laplace  n=20: Var/(8 tr S^2) = 0.5685   Var/(lambda_max E|X|^2) = 2.8543
+polytope n=2: Var/(8 tr S^2) = 0.1061   Var/(lambda_max E|X|^2) = 0.8461
+polytope n=2: Var/(8 tr S^2) = 0.1746   Var/(lambda_max E|X|^2) = 1.3932
+polytope n=2: Var/(8 tr S^2) = 0.1463   Var/(lambda_max E|X|^2) = 1.1621
+polytope n=3: Var/(8 tr S^2) = 0.2321   Var/(lambda_max E|X|^2) = 1.7754
+polytope n=3: Var/(8 tr S^2) = 0.1900   Var/(lambda_max E|X|^2) = 1.5040
+polytope n=3: Var/(8 tr S^2) = 0.1806   Var/(lambda_max E|X|^2) = 1.4447
+polytope n=4: Var/(8 tr S^2) = 0.1834   Var/(lambda_max E|X|^2) = 1.2861
+polytope n=4: Var/(8 tr S^2) = 0.1642   Var/(lambda_max E|X|^2) = 1.0640
+polytope n=4: Var/(8 tr S^2) = 0.2121   Var/(lambda_max E|X|^2) = 1.6503
+worst Var/(8 tr S^2) (exact for exp cases, Monte Carlo otherwise): 1.0 (<= 1 predicted; =1 only for products of exponentials up to rotation)
