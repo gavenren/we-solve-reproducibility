@@ -1,0 +1,5 @@
+Lemma seed: C_p Sidon of size p in [0,2p^2) for all odd primes p < 400
+Lemma lift + criterion (necessity and sufficiency): OK on 15892 triples (p<60)
+Ruler: Sidon on [0,r), r < step < 3r, carry identity: OK for primes r < 120
+Lemma union: Sidon for 300 random admissible toy alphabets and random labels
+Prop lower bound: OK on random greedy maximal Sidon sets (maximality verified for N<=200)
