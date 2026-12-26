@@ -1,0 +1,10 @@
+(a) control: Petersen with negative edges [(0, 1), (1, 2), (2, 3), (3, 4), (4, 0)] is flow-admissible, has no nowhere-zero 5-flow, and has a nowhere-zero 6-flow
+(b) random connected signed cubic multigraphs: every flow-admissible one has a nowhere-zero 6-flow:
+    n =  2: 1140 sampled, 300 flow-admissible, all have a 6-flow
+    n =  4: 3163 sampled, 1000 flow-admissible, all have a 6-flow
+    n =  6: 1976 sampled, 800 flow-admissible, all have a 6-flow
+    n =  8: 835 sampled, 400 flow-admissible, all have a 6-flow
+    n = 10: 323 sampled, 150 flow-admissible, all have a 6-flow
+    n = 12: 103 sampled, 60 flow-admissible, all have a 6-flow
+    (every graph the criterion calls admissible has an explicit flow with |a| <= 11; for n <= 4 the
+    criterion also agreed on every non-admissible one)
