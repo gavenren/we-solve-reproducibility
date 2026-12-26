@@ -1,0 +1,3 @@
+n=1 |G(L)|=2^5 (paper 2^5) |G(N)|=2^2 |G(M)|=2^3 G(N)∩G(M)=1: true |G(N)||G(M)|=|G(L)|: true G(N) abelian: true class G(M)=1 derived length G(L)=1
+n=2 |G(L)|=2^15 (paper 2^15) |G(N)|=2^6 |G(M)|=2^9 G(N)∩G(M)=1: true |G(N)||G(M)|=|G(L)|: true G(N) abelian: true class G(M)=2 derived length G(L)=2
+n=2 brace identity on 300 random triples: true; split exists for 300 random g: true; (A,*) = B x C class 2
