@@ -1,0 +1,8 @@
+deg R <= 0: 1 unknowns, rank 1, kernel dim 0
+deg R <= 1: 4 unknowns, rank 4, kernel dim 0
+deg R <= 2: 10 unknowns, rank 10, kernel dim 0
+deg R <= 3: 20 unknowns, rank 20, kernel dim 0
+deg R <= 4: 35 unknowns, rank 35, kernel dim 0
+deg R <= 5: 56 unknowns, rank 56, kernel dim 0
+deg R <= 6: 84 unknowns, rank 84, kernel dim 0
+deg R <= 7: 120 unknowns, rank 120, kernel dim 0
