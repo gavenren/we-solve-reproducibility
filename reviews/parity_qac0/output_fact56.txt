@@ -1,0 +1,10 @@
+eps=1e-03 h=  25: min K=  16  K/sqrt(h ln(1/eps))=1.218  Chebyshev-only degree/sqrt(h ln(1/eps))=1.446
+eps=1e-03 h=  50: min K=  22  K/sqrt(h ln(1/eps))=1.184  Chebyshev-only degree/sqrt(h ln(1/eps))=1.446
+eps=1e-03 h= 100: min K=  32  K/sqrt(h ln(1/eps))=1.218  Chebyshev-only degree/sqrt(h ln(1/eps))=1.446
+eps=1e-03 h= 200: min K=  45  K/sqrt(h ln(1/eps))=1.211  Chebyshev-only degree/sqrt(h ln(1/eps))=1.446
+eps=1e-03 h= 400: min K=  64  K/sqrt(h ln(1/eps))=1.218  Chebyshev-only degree/sqrt(h ln(1/eps))=1.446
+eps=1e-06 h=  25: min K=  22  K/sqrt(h ln(1/eps))=1.184  Chebyshev-only degree/sqrt(h ln(1/eps))=1.952
+eps=1e-06 h=  50: min K=  33  K/sqrt(h ln(1/eps))=1.256  Chebyshev-only degree/sqrt(h ln(1/eps))=1.952
+eps=1e-06 h= 100: min K=  48  K/sqrt(h ln(1/eps))=1.291  Chebyshev-only degree/sqrt(h ln(1/eps))=1.952
+eps=1e-06 h= 200: min K=  68  K/sqrt(h ln(1/eps))=1.294  Chebyshev-only degree/sqrt(h ln(1/eps))=1.952
+eps=1e-06 h= 400: min K=  96  K/sqrt(h ln(1/eps))=1.291  Chebyshev-only degree/sqrt(h ln(1/eps))=1.952

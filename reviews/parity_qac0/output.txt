@@ -1,0 +1,10 @@
+1. Toffoli = I - 2|1^n><1^n| (x) |-><-|  : OK for n=1,2,3
+2. Lemma 5.1: max ||.||^2 * 2^r over 200 random families (n<=6) = 0.4991 (<= 1 expected)
+3. h=   10 eps=3e-01: K=   3 (<h: True), p(0)=1.000, max|p(j)|,1<=j<h = 2.46e-01, K/sqrt(h log(1/eps)) = 0.905
+3. h=  100 eps=1e-03: K=  38 (<h: True), p(0)=1.000, max|p(j)|,1<=j<h = 9.39e-04, K/sqrt(h log(1/eps)) = 1.446
+3. h= 1000 eps=1e-06: K= 230 (<h: True), p(0)=1.000, max|p(j)|,1<=j<h = 9.51e-07, K/sqrt(h log(1/eps)) = 1.957
+3. h=10000 eps=1e-09: K=1071 (<h: True), p(0)=1.000, max|p(j)|,1<=j<h = 9.95e-10, K/sqrt(h log(1/eps)) = 2.353
+4. Lemma 5.7: binom(A,k) = sum_{|T|=k} Pi_T exact for N<=6; coefficient bounds hold
+5. (5.10) expansion with the non-intersecting reflection cancelled: True
+6. identity (7.5) with D = C Hn (H first): max error 6.94e-17
+6. identity (7.5) with D = Hn C (H last): max error 2.07e-01
