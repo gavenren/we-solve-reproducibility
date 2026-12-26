@@ -1,0 +1,98 @@
+PSL(2,4)=A5 |G|=60: proper nontrivial G-permutable classes (orders) 
+[ 2 
+ ]; predicted exists=true, observed exists=true; hereditarily G-permutable amo\
+ng them: [  ]
+PSL(2,7) |G|=168: proper nontrivial G-permutable classes (orders) 
+[  
+ ]; predicted exists=false, observed exists=false; hereditarily G-permutable a\
+mong them: [  ]
+PSL(2,9)=A6 |G|=360: proper nontrivial G-permutable classes (orders) 
+[ 2 
+ ]; predicted exists=true, observed exists=true; hereditarily G-permutable amo\
+ng them: [  ]
+PSL(2,8) |G|=504: proper nontrivial G-permutable classes (orders) 
+[ 2 
+ ]; predicted exists=true, observed exists=true; hereditarily G-permutable amo\
+ng them: [  ]
+PSL(2,11) |G|=660: proper nontrivial G-permutable classes (orders) 
+[  
+ ]; predicted exists=false, observed exists=false; hereditarily G-permutable a\
+mong them: [  ]
+PSL(2,13) |G|=1092: proper nontrivial G-permutable classes (orders) 
+[ 2 
+ ]; predicted exists=true, observed exists=true; hereditarily G-permutable amo\
+ng them: [  ]
+PSL(2,17) |G|=2448: proper nontrivial G-permutable classes (orders) 
+[ 2 
+ ]; predicted exists=true, observed exists=true; hereditarily G-permutable amo\
+ng them: [  ]
+A7 |G|=2520: proper nontrivial G-permutable classes (orders) 
+[  
+ ]; predicted exists=false, observed exists=false; hereditarily G-permutable a\
+mong them: [  ]
+PSL(2,19) |G|=3420: proper nontrivial G-permutable classes (orders) 
+[  
+ ]; predicted exists=false, observed exists=false; hereditarily G-permutable a\
+mong them: [  ]
+PSL(2,16) |G|=4080: proper nontrivial G-permutable classes (orders) 
+[ 2 
+ ]; predicted exists=true, observed exists=true; hereditarily G-permutable amo\
+ng them: [  ]
+PSL(3,3) |G|=5616: proper nontrivial G-permutable classes (orders) 
+[  
+ ]; predicted exists=false, observed exists=false; hereditarily G-permutable a\
+mong them: [  ]
+PSU(3,3) |G|=6048: proper nontrivial G-permutable classes (orders) 
+[  
+ ]; predicted exists=false, observed exists=false; hereditarily G-permutable a\
+mong them: [  ]
+PSL(2,23) |G|=6072: proper nontrivial G-permutable classes (orders) 
+[  
+ ]; predicted exists=false, observed exists=false; hereditarily G-permutable a\
+mong them: [  ]
+PSL(2,25) |G|=7800: proper nontrivial G-permutable classes (orders) 
+[ 2 
+ ]; predicted exists=true, observed exists=true; hereditarily G-permutable amo\
+ng them: [  ]
+M11 |G|=7920: proper nontrivial G-permutable classes (orders) 
+[  
+ ]; predicted exists=false, observed exists=false; hereditarily G-permutable a\
+mong them: [  ]
+PSL(2,27) |G|=9828: proper nontrivial G-permutable classes (orders) 
+[  
+ ]; predicted exists=false, observed exists=false; hereditarily G-permutable a\
+mong them: [  ]
+PSL(2,29) |G|=12180: proper nontrivial G-permutable classes (orders) 
+[ 2 
+ ]; predicted exists=true, observed exists=true; hereditarily G-permutable amo\
+ng them: [  ]
+PSL(2,31) |G|=14880: proper nontrivial G-permutable classes (orders) 
+[  
+ ]; predicted exists=false, observed exists=false; hereditarily G-permutable a\
+mong them: [  ]
+A8 |G|=20160: proper nontrivial G-permutable classes (orders) 
+[  
+ ]; predicted exists=false, observed exists=false; hereditarily G-permutable a\
+mong them: [  ]
+PSL(3,4) |G|=20160: proper nontrivial G-permutable classes (orders) 
+[  
+ ]; predicted exists=false, observed exists=false; hereditarily G-permutable a\
+mong them: [  ]
+PSL(2,37) |G|=25308: proper nontrivial G-permutable classes (orders) 
+[ 2 
+ ]; predicted exists=true, observed exists=true; hereditarily G-permutable amo\
+ng them: [  ]
+PSU(4,2) |G|=25920: proper nontrivial G-permutable classes (orders) 
+[  
+ ]; predicted exists=false, observed exists=false; hereditarily G-permutable a\
+mong them: [  ]
+Sz(8) |G|=29120: proper nontrivial G-permutable classes (orders) 
+[ 2 
+ ]; predicted exists=true, observed exists=true; hereditarily G-permutable amo\
+ng them: [  ]
+PSL(2,32) |G|=32736: proper nontrivial G-permutable classes (orders) 
+[ 2 
+ ]; predicted exists=true, observed exists=true; hereditarily G-permutable amo\
+ng them: [  ]
+
+[exited with code 0]
