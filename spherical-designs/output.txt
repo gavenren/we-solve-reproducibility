@@ -1,0 +1,10 @@
+t= 1 N=  4 max moment residual=5.27e-16 min distance=1.5185
+t= 2 N=  9 max moment residual=3.19e-16 min distance=0.9245
+t= 3 N= 16 max moment residual=1.75e-15 min distance=0.7082
+t= 4 N= 25 max moment residual=9.44e-16 min distance=0.5655
+t= 5 N= 36 max moment residual=3.39e-15 min distance=0.4658
+t= 6 N= 49 max moment residual=3.33e-15 min distance=0.3607
+t= 7 N= 64 max moment residual=5.61e-15 min distance=0.3096
+t= 8 N= 81 max moment residual=7.22e-15 min distance=0.2444
+t= 9 N=100 max moment residual=7.10e-15 min distance=0.2345
+t=10 N=121 max moment residual=1.02e-14 min distance=0.1144
