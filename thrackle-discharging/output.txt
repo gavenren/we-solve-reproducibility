@@ -1,0 +1,42 @@
+d=14 max L=     2 (config k6,k8,k10,h,o,t=(0, 0, 2, 0, 0, 10))  d-12=2  OK
+d=16 max L=     4 (config k6,k8,k10,h,o,t=(0, 2, 0, 0, 8, 0))  d-12=4  OK
+d=18 max L=     6 (config k6,k8,k10,h,o,t=(2, 0, 0, 6, 0, 0))  d-12=6  OK
+d=20 max L=     8 (config k6,k8,k10,h,o,t=(1, 1, 0, 6, 4, 0))  d-12=8  OK
+d=22 max L=    10 (config k6,k8,k10,h,o,t=(2, 0, 0, 10, 0, 0))  d-12=10  OK
+d=24 max L=    12 (config k6,k8,k10,h,o,t=(2, 0, 0, 12, 0, 0))  d-12=12  OK
+d=26 max L=    12 (config k6,k8,k10,h,o,t=(2, 0, 0, 12, 0, 0))  d-12=14  OK
+d=28 max L=  62/5 (config k6,k8,k10,h,o,t=(2, 0, 1, 12, 0, 2))  d-12=16  OK
+d=30 max L=    13 (config k6,k8,k10,h,o,t=(2, 1, 0, 12, 2, 0))  d-12=18  OK
+d=32 max L=    14 (config k6,k8,k10,h,o,t=(2, 1, 0, 12, 4, 0))  d-12=20  OK
+d=34 max L=    16 (config k6,k8,k10,h,o,t=(3, 0, 0, 16, 0, 0))  d-12=22  OK
+d=36 max L=    18 (config k6,k8,k10,h,o,t=(3, 0, 0, 18, 0, 0))  d-12=24  OK
+d=38 max L=    18 (config k6,k8,k10,h,o,t=(3, 0, 0, 18, 0, 0))  d-12=26  OK
+d=40 max L=  92/5 (config k6,k8,k10,h,o,t=(3, 0, 1, 18, 0, 2))  d-12=28  OK
+d=42 max L=    19 (config k6,k8,k10,h,o,t=(3, 1, 0, 18, 2, 0))  d-12=30  OK
+d=44 max L=    20 (config k6,k8,k10,h,o,t=(3, 1, 0, 18, 4, 0))  d-12=32  OK
+d=46 max L=    22 (config k6,k8,k10,h,o,t=(4, 0, 0, 22, 0, 0))  d-12=34  OK
+d=48 max L=    24 (config k6,k8,k10,h,o,t=(4, 0, 0, 24, 0, 0))  d-12=36  OK
+d=50 max L=    24 (config k6,k8,k10,h,o,t=(4, 0, 0, 24, 0, 0))  d-12=38  OK
+d=52 max L= 122/5 (config k6,k8,k10,h,o,t=(4, 0, 1, 24, 0, 2))  d-12=40  OK
+d=54 max L=    25 (config k6,k8,k10,h,o,t=(4, 1, 0, 24, 2, 0))  d-12=42  OK
+d=56 max L=    26 (config k6,k8,k10,h,o,t=(4, 1, 0, 24, 4, 0))  d-12=44  OK
+d=58 max L=    28 (config k6,k8,k10,h,o,t=(5, 0, 0, 28, 0, 0))  d-12=46  OK
+d=60 max L=    30 (config k6,k8,k10,h,o,t=(5, 0, 0, 30, 0, 0))  d-12=48  OK
+d=62 max L=    30 (config k6,k8,k10,h,o,t=(5, 0, 0, 30, 0, 0))  d-12=50  OK
+d=64 max L= 152/5 (config k6,k8,k10,h,o,t=(5, 0, 1, 30, 0, 2))  d-12=52  OK
+d=66 max L=    31 (config k6,k8,k10,h,o,t=(5, 1, 0, 30, 2, 0))  d-12=54  OK
+d=68 max L=    32 (config k6,k8,k10,h,o,t=(5, 1, 0, 30, 4, 0))  d-12=56  OK
+d=70 max L=    34 (config k6,k8,k10,h,o,t=(6, 0, 0, 34, 0, 0))  d-12=58  OK
+d=72 max L=    36 (config k6,k8,k10,h,o,t=(6, 0, 0, 36, 0, 0))  d-12=60  OK
+d=74 max L=    36 (config k6,k8,k10,h,o,t=(6, 0, 0, 36, 0, 0))  d-12=62  OK
+d=76 max L= 182/5 (config k6,k8,k10,h,o,t=(6, 0, 1, 36, 0, 2))  d-12=64  OK
+d=78 max L=    37 (config k6,k8,k10,h,o,t=(6, 1, 0, 36, 2, 0))  d-12=66  OK
+d=80 max L=    38 (config k6,k8,k10,h,o,t=(6, 1, 0, 36, 4, 0))  d-12=68  OK
+k=2: n=35 m=38 f=5 m/n=1.0857
+k=3: n=68 m=76 f=10 m/n=1.1176
+k=4: n=111 m=126 f=17 m/n=1.1351
+k=5: n=164 m=188 f=26 m/n=1.1463
+k=6: n=227 m=262 f=37 m/n=1.1542
+k=7: n=300 m=348 f=50 m/n=1.1600
+k=8: n=383 m=446 f=65 m/n=1.1645
+all checks passed
