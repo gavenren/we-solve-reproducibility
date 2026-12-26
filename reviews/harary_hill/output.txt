@@ -1,0 +1,3 @@
+(1) Lemma 2 (and its failure at degree n-1), Lemma 3 for both spaces (s = 2..5), and Lemma 4 (s = 2..5, random orders) hold in exact arithmetic
+(2) random straight-line drawings of K_n, n = 5..8 (16 drawings): J_D is antisymmetric, J_D(z, z') = 0 for all 320 pairs of random cycles (Lemma 5), and identity (3) holds for random H (Lemma 6)
+(3) for odd n the set {alpha : a_alpha > 0} has exactly cr(D) elements, as used in the proof
