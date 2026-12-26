@@ -1,0 +1,6 @@
+classes of order 432: 2
+[ 1, 1, 1, 1 ] regular: true
+[ 1, 1, 1, 2 ] regular: true
+[ 1, 1, 2, 2 ] regular: false
+[ 1, 2, 2, 2 ] regular: true
+[ 2, 2, 2, 2 ] regular: true

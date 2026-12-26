@@ -1,0 +1,84 @@
+A5 |G|=60 maximal solvable classes: 
+[ 6, 10, 12 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+S5 |G|=120 maximal solvable classes: 
+[ 12, 20, 24 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+PSL(2,7) |G|=168 maximal solvable classes: 
+[ 21, 24, 24 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+PGL(2,7) |G|=336 maximal solvable classes: [ 12, 16, 24, 42 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+A6 |G|=360 maximal solvable classes: [ 10, 24, 24, 36 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+S6 |G|=720 maximal solvable classes: [ 20, 48, 48, 72 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+PSL(2,8) |G|=504 maximal solvable classes: 
+[ 14, 18, 56 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+PGammaL(2,8) |G|=1512 maximal solvable classes: 
+[ 42, 54, 168 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+PSL(2,11) |G|=660 maximal solvable classes: [ 10, 12, 12, 55 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+PGL(2,11) |G|=1320 maximal solvable classes: [ 20, 24, 24, 110 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+PSL(2,13) |G|=1092 maximal solvable classes: [ 12, 12, 14, 78 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+PGL(2,13) |G|=2184 maximal solvable classes: [ 24, 24, 28, 156 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+PSL(2,17) |G|=2448 maximal solvable classes: [ 16, 18, 24, 24, 136 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+A7 |G|=2520 maximal solvable classes: [ 20, 21, 24, 36, 72 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+S7 |G|=5040 maximal solvable classes: [ 40, 42, 48, 72, 144 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+PSL(2,19) |G|=3420 maximal solvable classes: [ 12, 18, 20, 171 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+PSL(2,16) |G|=4080 maximal solvable classes: 
+[ 30, 34, 240 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+PSL(3,3) |G|=5616 maximal solvable classes: [ 24, 39, 432, 432 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [ [ 432, 432, 432, 432 ] ]
+PSU(3,3) |G|=6048 maximal solvable classes: [ 21, 96, 96, 216 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+PSL(2,23) |G|=6072 maximal solvable classes: [ 22, 24, 24, 24, 253 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+PSL(2,25) |G|=7800 maximal solvable classes: [ 24, 24, 24, 26, 300 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+M11 |G|=7920 maximal solvable classes: [ 20, 24, 48, 55, 144 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+PSL(2,27) |G|=9828 maximal solvable classes: [ 12, 26, 28, 351 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+A8 |G|=20160 maximal solvable classes: [ 60, 72, 168, 168, 192, 576 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
+S8 |G|=40320 maximal solvable classes: [ 42, 120, 144, 168, 384, 1152 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [ [ 1152, 1152, 1152, 1152 ] ]
+PSL(3,4) |G|=20160 maximal solvable classes: [ 21, 72, 96, 96, 160, 160, 192 
+ ]  all 5-tuples regular (g_i in socle): true  4-tuples with no regular orbit \
+found: [  ]
