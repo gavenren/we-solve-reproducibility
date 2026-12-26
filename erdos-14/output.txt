@@ -1,0 +1,2 @@
+Lemma 3.1 identity and |T_n| = 2K-g: OK on 2219 clean targets
+Sections 4-6 inequalities: OK (exact, T in {1e6, 1e6+1, 2e6, 1e7, 1e9})
