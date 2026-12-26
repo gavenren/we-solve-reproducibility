@@ -1,0 +1,9 @@
+4.1: worked example reproduced; span bound holds on four trees
+4.2/4.3 (q=1/2, M=3, d=2, g=11): labels as claimed for 3000 random (x, t); unstable fraction 0.043 <= bound 0.094
+4.2/4.3 (q=2/3, M=2, d=2, g=18): labels as claimed for 3000 random (x, t); unstable fraction 0.064 <= bound 0.130
+5.2: 25294 successful local tests, all points in B (q=1/2, M=3)
+5.2: 26172 successful local tests, all points in B (q=2/3, M=2)
+6.1: q=1/2, M=3, first default at height 1: P(all fail) ~ 0.7348 vs (1-p/2)^((M-1)r) = 0.7225 (n=6000, se=0.0058)
+6.1: q=1/2, M=2, first default at height 2: P(all fail) ~ 0.0300 vs (1-p/2)^((M-1)r) = 0.0280 (n=6000, se=0.0021)
+6.1: q=2/3, M=2, first default at height 1: P(all fail) ~ 0.7443 vs (1-p/2)^((M-1)r) = 0.7500 (n=6000, se=0.0056)
+7.3: on 300 stable base points whose first default vertex has height 1, local tests at 1500 random dilations equal those at the representative; #representatives <= D_(M,q)(r) (max ratio 0.133)
