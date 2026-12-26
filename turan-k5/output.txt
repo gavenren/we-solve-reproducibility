@@ -1,0 +1,6 @@
+(a) Lemma 2.1: 400 random instances (5..17 vertices, random free pairs), 928978 five-sets checked: no K_5^(3) in G and no induced C5 in R
+(b) eps = 1e-04: p(U) = 1/2 for all U != S; exact density - 3/4 = -5.596e-07 (<= 0)
+(b) eps = 1e-06: p(U) = 1/2 for all U != S; exact density - 3/4 = -5.085e-15 (<= 0)
+(b) eps = 1e-08: p(U) = 1/2 for all U != S; exact density - 3/4 = 1.096e-22 (> 0)
+(b) eps = 3e-09: p(U) = 1/2 for all U != S; exact density - 3/4 = 3.949e-24 (> 0)
+(c) control: with all pairs random, the brute force does find a K_5^(3)
