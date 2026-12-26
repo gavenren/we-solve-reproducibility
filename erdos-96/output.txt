@@ -1,0 +1,2 @@
+d=2 q=2 eps=0.0001: |P|=384 (v q^m=384) min pair distance=6.0025e-11 max <x,y-x>=-1.8015e-21 unit pairs=192 (Lemma 2.1 >= 192) min degree=0
+ALL CHECKS PASSED
