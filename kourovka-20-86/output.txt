@@ -1,0 +1,6 @@
+|PSU(5,4)| = 53443952640000 = |SU|/5 ? true
+|P| (in PSU) = 625, n_5 = 21377581056, |G_5| = 91791130625
+f = 146865809, k = 4275516211, l = 36716452
+Frobenius integrality f in Z: true, l in Z: true
+Schmid  l^p >= k^(p-1): false
+Gheri   f^p >= n_p^(p-1): false
