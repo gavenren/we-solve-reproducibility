@@ -1,0 +1,8 @@
+1. c_e = 1.07044 (paper 1.07044); even case L_K <= e^-c_e = 0.3429; central section >= e^c_e/sqrt12 = 0.8420
+   c_a' = 0.60026 (paper 0.60026); general L_K <= e^-c_a' = 0.5487; max affine section >= 0.5261
+2. min ||f||_inf * sd over 20000 random step densities = 0.28868 >= 1/sqrt(12) = 0.28868
+3. cube (L=1/sqrt12=0.2887 <= 0.3429): min central section over random directions: n=3: 1.0264, n=5: 1.0466, n=10: 1.2236, n=20: 1.2698 (bound 0.8420)
+4. exp(-x^4)               : E(log tau)'^2 = 0.1312 (<=1), 3E tau'^2 = 0.3651 <= E tau^2 = 1.0441, v = 0.0441 (<=0.2)
+4. exp(-|x|^1.5 - x^2/2)   : E(log tau)'^2 = 0.0162 (<=1), 3E tau'^2 = 0.0469 <= E tau^2 = 1.0051, v = 0.0051 (<=0.2)
+4. sech^2 (logistic)       : E(log tau)'^2 = 0.0389 (<=1), 3E tau'^2 = 0.1488 <= E tau^2 = 1.0247, v = 0.0247 (<=0.2)
+4. exp(-x^6/6 - x^2)       : E(log tau)'^2 = 0.0443 (<=1), 3E tau'^2 = 0.1024 <= E tau^2 = 1.0162, v = 0.0162 (<=0.2)
