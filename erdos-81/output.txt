@@ -1,0 +1,12 @@
+n=1 chordal graphs=1 max cp=0 floor(n(n+1)/6)=0 ok extremal example edges=[]
+n=2 chordal graphs=2 max cp=1 floor(n(n+1)/6)=1 ok extremal example edges=[(0, 1)]
+n=3 chordal graphs=4 max cp=2 floor(n(n+1)/6)=2 ok extremal example edges=[(0, 1), (0, 2)]
+n=4 chordal graphs=10 max cp=3 floor(n(n+1)/6)=3 ok extremal example edges=[(0, 3), (1, 3), (2, 3)]
+n=5 chordal graphs=27 max cp=5 floor(n(n+1)/6)=5 ok extremal example edges=[(0, 3), (0, 4), (1, 3), (1, 4), (2, 3), (2, 4), (3, 4)]
+n=6 chordal graphs=94 max cp=7 floor(n(n+1)/6)=7 ok extremal example edges=[(0, 4), (0, 5), (1, 4), (1, 5), (2, 4), (2, 5), (3, 4), (3, 5), (4, 5)]
+n=7 chordal graphs=393 max cp=9 floor(n(n+1)/6)=9 ok extremal example edges=[(0, 5), (0, 6), (1, 5), (1, 6), (2, 5), (2, 6), (3, 5), (3, 6), (4, 5), (4, 6), (5, 6)]
+ALL n<=7 WITHIN BOUND
+/usr/local/lib/python3.13/site-packages/networkx/algorithms/graph_hashing.py:211: UserWarning: The hashes produced for graphs without node or edge attributes changed in v3.5 due to a bugfix (see documentation).
+  node_labels = _init_node_labels(G, edge_attr, node_attr)
+n=8 chordal graphs=2119 max cp=12 floor(n(n+1)/6)=12 ok
+n=9 chordal graphs=14524 max cp=15 floor(n(n+1)/6)=15 ok
