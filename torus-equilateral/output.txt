@@ -1,0 +1,4 @@
+dimension n = 36 ; 2n+1 = 73
+points: 81
+distinct d1 distances: {Fraction(9, 1)}  expected n/4 = 9
+distinct d2^2 distances: {Fraction(3, 1)}  expected n/12 = 3
