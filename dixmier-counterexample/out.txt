@@ -1,0 +1,5 @@
+det J = -2
+B polynomial entries: True
+D_i(f_k) = delta_ik: True
+[D_i, D_l] = 0: True
+max total degree of B entries: 11
