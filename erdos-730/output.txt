@@ -1,0 +1,7 @@
+cross-check with direct factorisation, n <= 3000: ok
+X=      100 count=     1 count/sqrt(X)=0.100
+X=     1000 count=     6 count/sqrt(X)=0.190
+X=    10000 count=    80 count/sqrt(X)=0.800
+X=   100000 count=   899 count/sqrt(X)=2.843
+X=  1000000 count=  9885 count/sqrt(X)=9.885
+first n: [87, 199, 237, 467, 607, 967, 1127, 1319, 1483, 1903, 1943, 2012, 2047, 2287, 2348, 2359, 2464, 2479, 2495, 2507, 2623, 2645, 2719, 3349, 3467]
