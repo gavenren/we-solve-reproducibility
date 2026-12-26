@@ -1,0 +1,6 @@
+min d_n (n<=400) = 7.187978748556864e-05  all >= 0: True  sum d_n = 0.7560790107377225 (-> 1 slowly)
+min eigenvalue of F over 300 random families: 0.023550575413297622 (>= -1e-12 expected)
+max n_+ of reciprocal G_gamma matrices: 1 (<= 1 expected)
+1/G vs 2pi(c-F): 12.67732555536659 12.677325555366592
+Lemma 4.4: max n_+ after column update over 2000 trials: 1 (<= 1 expected)
+control: random symmetric positive additive update breaks n_+<=1 in 1971 of 2000
