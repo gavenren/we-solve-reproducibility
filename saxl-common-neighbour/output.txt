@@ -1,0 +1,7 @@
+distinct maps: 1152
+closed under composition (300 random products): ok
+number of regular orbits: 2 sizes: [1152, 1152]
+O1+O1 = U0: True ; |U0 \ (O2+O2)| = 32
+1 in O1+O1: True  1 in O2+O2: False  1 in O1+O2: False
+stabiliser order of 1: 72 (regular iff 1)
+minimum rank of the span of a nonzero orbit: 9 (9 means irreducible)
