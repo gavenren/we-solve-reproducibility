@@ -1,0 +1,6 @@
+R(C_3,K_3) = 6  (formula (m-1)(n-1)+1 = 5, exception)  [0.0s]
+R(C_4,K_3) = 7  (formula (m-1)(n-1)+1 = 7)  [0.0s]
+R(C_5,K_3) = 9  (formula (m-1)(n-1)+1 = 9)  [0.0s]
+R(C_6,K_3) = 11  (formula (m-1)(n-1)+1 = 11)  [0.2s]
+R(C_7,K_3) = 13  (formula (m-1)(n-1)+1 = 13)  [31.3s]
+R(C_4,K_4) = 10  (formula (m-1)(n-1)+1 = 10)  [9.9s]
