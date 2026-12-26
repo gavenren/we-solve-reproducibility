@@ -1,0 +1,20 @@
+1. g(v^2(v+1), v(v+1)) = 0
+   tangent cone x^2+xy = x*(x + y) (factors x and x+y are distinct lines in every characteristic)
+2. area(Q_t)=H/2 and compression chain Q_t -> P_t -> Delta(w,H/w) exact on 300 random rational cases: True
+3a. Sigma_r (r=10): k, s_r(M(k Sigma_r)), s/k
+     k=1: s=0, s/k=0.000
+     k=2: s=1, s/k=0.500
+     k=3: s=2, s/k=0.667
+     k=4: s=3, s/k=0.750
+     k=5: s=4, s/k=0.800
+     k=6: s=5, s/k=0.833
+3b. P^2, 10 points: k, s_10(O(k)), s/k  (1/sqrt(10) = 0.3162)
+     k=3: s=0, s/k=0.0000
+     k=6: s=0, s/k=0.0000
+     k=9: s=1, s/k=0.1111
+     k=12: s=2, s/k=0.1667
+     k=16: s=4, s/k=0.2500
+     k=19: s=5, s/k=0.2632
+     k=22: s=5, s/k=0.2273
+     k=25: s=6, s/k=0.2400
+     k=28: s=7, s/k=0.2500
