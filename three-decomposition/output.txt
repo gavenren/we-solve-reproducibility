@@ -1,0 +1,8 @@
+n =  4: all 1 connected cubic graphs have a 3-decomposition (max local-search steps 2, exhaustive fallback 0)
+n =  6: all 2 connected cubic graphs have a 3-decomposition (max local-search steps 1, exhaustive fallback 0)
+n =  8: all 5 connected cubic graphs have a 3-decomposition (max local-search steps 50, exhaustive fallback 0)
+n = 10: all 19 connected cubic graphs have a 3-decomposition (max local-search steps 128, exhaustive fallback 0)
+n = 12: all 85 connected cubic graphs have a 3-decomposition (max local-search steps 277, exhaustive fallback 0)
+n = 14: all 509 connected cubic graphs have a 3-decomposition (max local-search steps 544, exhaustive fallback 0)
+n = 16: all 4060 connected cubic graphs have a 3-decomposition (max local-search steps 2950, exhaustive fallback 0)
+n = 18: all 41301 connected cubic graphs have a 3-decomposition (max local-search steps 4855, exhaustive fallback 0)
