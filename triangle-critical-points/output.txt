@@ -1,0 +1,8 @@
+mu = 17.54596338 =16pi^2/9? True #k 3
+invariant dim 2 smallest sv [3.17543782e+01 2.86924524e-14 2.26621612e-14]
+Neumann condition holds on all sides for both basis functions
+non-vertex critical point counts over 720 directions: {1: 720} max 1
+u vanishing at vertex 0: vertex values [ 0.  1. -1.], non-vertex critical points [], |grad|=[]
+u vanishing at vertex 1: vertex values [ 1.  0. -1.], non-vertex critical points [], |grad|=[]
+u vanishing at vertex 2: vertex values [-1.  1.  0.], non-vertex critical points [], |grad|=[]
+fine sweep (1440 further directions, offset half a step): {1: 1440}
