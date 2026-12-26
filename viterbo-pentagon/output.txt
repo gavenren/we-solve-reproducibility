@@ -1,0 +1,5 @@
+closed form c_EHZ        = 3.440954801177934
+Sys = c^2/(2 area^2)     = 1.0472135954999582  (sqrt5+3)/5 = 1.047213595499958
+min over closed 2-gons   = 3.4409548011779316
+min over closed 3-gons   = 3.4409548011778988
+diagonal 2-bounce length  = 3.4409548011779343
