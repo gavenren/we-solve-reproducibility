@@ -1,0 +1,12 @@
+T = C4:
+  |T|=4 dl(T)=1 exp(T)=4  |B|=2^36 d(B)=2 dl(B)=2 exp(B')=
+4  t normalises B: true  t^8=1: true  |alpha|=
+8  (g t)^8=1 for 3000 random g in B: true
+T = Q8 x C4:
+  |T|=32 dl(T)=2 exp(T)=4  |B|=2^47 d(B)=2 dl(B)=3 exp(B')=
+4  t normalises B: true  t^8=1: true  |alpha|=
+8  (g t)^8=1 for 3000 random g in B: true
+T = SmallGroup(64,?) of exponent 4, derived length 2, as a further case:
+  |T|=32 dl(T)=2 exp(T)=4  |B|=2^51 d(B)=2 dl(B)=3 exp(B')=
+4  t normalises B: true  t^8=1: true  |alpha|=
+8  (g t)^8=1 for 3000 random g in B: true

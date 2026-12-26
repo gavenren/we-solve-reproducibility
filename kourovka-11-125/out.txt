@@ -1,0 +1,2 @@
+m=2: (4.1) True; involutions True; families commute True; T_a conjugation formulas True; [h,z2..zm] = x1y1..xmym e1: True; T_a0 fixes no basis vector (diag(w,w^2)): True
+m=3: (4.1) True; involutions True; families commute True; T_a conjugation formulas True; [h,z2..zm] = x1y1..xmym e1: True; T_a0 fixes no basis vector (diag(w,w^2)): True
