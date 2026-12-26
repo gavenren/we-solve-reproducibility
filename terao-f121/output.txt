@@ -1,0 +1,8 @@
+(1) 27 distinct lines in each arrangement: OK
+(2) lattices equal under the identity bijection: True | points: 111 | multiple points (size>2) multiplicities: [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 7, 7, 7, 7, 7, 7]
+    characteristic polynomial t^3 - 27t^2 + 195 t - 169 = (t-1)(t-13)^2
+dim D(A_p1)_d for d=11,12,13: 67, 81, 97   (S_(d-1)*Euler alone: 66, 78, 91)
+(4) A_p1 is defined over F_11; D(A_p1)_11 is strictly larger than S_10*Euler, so A_p1 is not free with exponents (1,13,13), hence not free
+dim D(A_p2)_d for d=11,12,13: 66, 78, 93   (S_(d-1)*Euler alone: 66, 78, 91)
+(3) A_p2 free with exponents (1,13,13): Saito determinant nonzero at a point; dim D_13 = S_12*Euler + 2
+Conclusion: same intersection lattice, A_p2 free, A_p1 not free -> Terao's conjecture fails over F_121
