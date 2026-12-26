@@ -1,0 +1,18 @@
+n= 3 min_deg>=1: 1 triangle-free graphs, max chromatic number 2
+n= 4 min_deg>=2: 1 triangle-free graphs, max chromatic number 2
+n= 5 min_deg>=2: 2 triangle-free graphs, max chromatic number 3
+n= 6 min_deg>=2: 6 triangle-free graphs, max chromatic number 3
+n= 7 min_deg>=3: 1 triangle-free graphs, max chromatic number 2
+n= 8 min_deg>=3: 8 triangle-free graphs, max chromatic number 3
+n= 9 min_deg>=3: 23 triangle-free graphs, max chromatic number 3
+n=10 min_deg>=4: 8 triangle-free graphs, max chromatic number 3
+n=11 min_deg>=4: 24 triangle-free graphs, max chromatic number 3
+n=12 min_deg>=4: 292 triangle-free graphs, max chromatic number 4
+n=13 min_deg>=5: 21 triangle-free graphs, max chromatic number 3
+n=14 min_deg>=5: 346 triangle-free graphs, max chromatic number 3
+n=15 min_deg>=5: 5962 triangle-free graphs, max chromatic number 4
+n=16 min_deg>=6: 584 triangle-free graphs, max chromatic number 3
+n=17 min_deg>=6: 14143 triangle-free graphs, max chromatic number 3
+K?BD@g]Qvo^? edges 25 degrees [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5] 
+K?`FAo]]DgSg edges 24 degrees [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4] regular
+K?`FAo]]DgSg isomorphic to networkx chvatal_graph(): True
