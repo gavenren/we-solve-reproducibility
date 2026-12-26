@@ -1,0 +1,6 @@
+subset stabilizer counts (|S(H)|): [(1, 32), (2, 8), (2, 8), (2, 8), (4, 8)]
+S_alpha, S_beta: 93 elements, associative
+class sizes alpha: [2, 2, 8]  beta: [4, 4, 4]
+Phi(Y.Z)=Phi(Y).Phi(Z) and Phi^-1 round trip: 60000 random pairs OK (empty set included)
+exhaustive over all 4096 pairs (A(Y),B(Y)) with Z=P∪Q: OK
+number of (g,M,N) where tau is a nontrivial transposition: 11160
