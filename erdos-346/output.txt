@@ -1,0 +1,12 @@
+stage 1: N_j=6, a_N=12, certificates for tails m<=j: {1: (0, 29)}
+stage 2: N_j=10, a_N=80, certificates for tails m<=j: {1: (0, 208), 2: (25, 157)}
+stage 3: N_j=11, a_N=148, certificates for tails m<=j: {1: (0, 356), 2: (25, 305), 3: (28, 297)}
+stage 4: N_j=24, a_N=73125, certificates for tails m<=j: {1: (0, 191441), 2: (25, 191390), 3: (28, 191382), 4: (22894, 145647)}
+prefix a_1..a_28: [1, 2, 3, 5, 6, 12, 20, 30, 49, 80, 148, 245, 356, 602, 957, 1560, 2516, 4077, 6592, 10670, 17261, 27932, 45192, 73125, 136597, 191442, 328038, 519481]
+(a) a_{n+1}/a_n >= 6/5 on the prefix: OK; min ratio 6/5
+(b) every certified interval keeps extending as Lemma 'lock' says: OK for 4 tails
+(c) deleting 3 terms with indices < 16 leaves a_{i3+1}-1 unrepresentable: OK, 455 cases
+(d) N=6: a_N/a_(N-1) = 2.00000, a_(N+1)/a_N = 1.66667  (φ = 1.61803, φ+1/4 = 1.86803)
+(d) N=10: a_N/a_(N-1) = 1.63265, a_(N+1)/a_N = 1.85000  (φ = 1.61803, φ+1/4 = 1.86803)
+(d) N=11: a_N/a_(N-1) = 1.85000, a_(N+1)/a_N = 1.65541  (φ = 1.61803, φ+1/4 = 1.86803)
+(d) N=24: a_N/a_(N-1) = 1.61810, a_(N+1)/a_N = 1.86799  (φ = 1.61803, φ+1/4 = 1.86803)
