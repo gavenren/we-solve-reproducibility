@@ -1,0 +1,6 @@
+1-2: frozen-literal identity and convexity step exact on 260 satisfiable formulas (n=9, k=3)
+3: Lemma 3.1 holds on sampled formulas (n=14, max RHS-LHS = -0.1717, MC error ~0.03)
+4: k=3 n=50: median H/n = 4.380, mean H/n = 4.399, Var(H)/n = 7.88 (150 samples)
+4: k=3 n=100: median H/n = 4.280, mean H/n = 4.300, Var(H)/n = 5.48 (150 samples)
+4: k=3 n=200: median H/n = 4.270, mean H/n = 4.282, Var(H)/n = 3.22 (150 samples)
+
