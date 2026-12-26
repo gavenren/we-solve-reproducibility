@@ -1,6 +1,6 @@
 ITEMS = [
 ("1.12","deficiency of zero for infinite-order entire functions with real zeros","answered NO (Miles 1979)",
- r"No to both questions: Miles constructed entire functions of infinite order with only real zeros and $`\delta(0,f)=0`$. He also showed that in this class $`N(r,0)=o(T(r,f))`$ fails only on a fairly small exceptional set of $`r`$ (so the deficiency is 'nearly' $`1`$ along most radii).",
+ r"No to both questions: Miles constructed entire functions of infinite order with only real zeros and $`\delta(0,f)=0`$. (Hayman–Lingham also mention a further growth result of Miles for this class, which I have not used.)",
  ["J. Miles, On entire functions of infinite order with radially distributed zeros, Pacific J. Math. 81(1) (1979) 131–157.","A. Edrei, W. H. J. Fuchs, S. Hellerstein, Radial distribution and deficiencies of the values of a meromorphic function, Pacific J. Math. 11 (1961) 135–151 (origin of the question)."]),
 ("2.18","vanishing of b(r) = d²log M/d(log r)² at a point","answered YES (London 1977)",
  r"Yes: London constructed $`f(z)=(1-z)e^{\alpha z+\beta z^2+\gamma z^3}`$ with $`b(2+0)=b(2-0)=0`$. Hayman–Lingham add that the monomials are the only functions with $`b\equiv0`$ on an interval of radii.",
