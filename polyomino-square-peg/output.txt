@@ -1,0 +1,17 @@
+n=1: free polyominoes with Jordan boundary 1, without a lattice-vertex inscribed square 0
+n=2: free polyominoes with Jordan boundary 1, without a lattice-vertex inscribed square 0
+n=3: free polyominoes with Jordan boundary 2, without a lattice-vertex inscribed square 0
+n=4: free polyominoes with Jordan boundary 5, without a lattice-vertex inscribed square 0
+n=5: free polyominoes with Jordan boundary 12, without a lattice-vertex inscribed square 0
+n=6: free polyominoes with Jordan boundary 35, without a lattice-vertex inscribed square 0
+n=7: free polyominoes with Jordan boundary 107, without a lattice-vertex inscribed square 0
+n=8: free polyominoes with Jordan boundary 363, without a lattice-vertex inscribed square 0
+n=9: free polyominoes with Jordan boundary 1248, without a lattice-vertex inscribed square 0
+n=10: free polyominoes with Jordan boundary 4460, without a lattice-vertex inscribed square 0
+n=11: free polyominoes with Jordan boundary 16094, without a lattice-vertex inscribed square 0
+n=12: free polyominoes with Jordan boundary 58937, without a lattice-vertex inscribed square 0
+n=13: free polyominoes with Jordan boundary 217117, without a lattice-vertex inscribed square 0
+
+real	1m42.678s
+user	1m42.103s
+sys	0m0.560s
