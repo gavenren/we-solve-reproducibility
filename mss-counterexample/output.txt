@@ -1,0 +1,16 @@
+symbolic MCP check of the block formula for Q: ok (d=3,5; k=1)
+k=1 eps=2/3: Q beats P for odd d in [3,401] at 171 values; smallest d = 61; all odd d >= 61 up to 401: True
+   d=3: lmax(mu_Q) = 1.5773502691896257645, lmax(mu_P) = 1.8574475162084250287, diff = -0.280097
+   d=59: lmax(mu_Q) = 3.0446690294727714791, lmax(mu_P) = 3.0446707824574248195, diff = -1.75298e-6
+   d=61: lmax(mu_Q) = 3.0500274138087418869, lmax(mu_P) = 3.0499706315476978039, diff = 5.67823e-5
+   d=401: lmax(mu_Q) = 3.2254272026021287389, lmax(mu_P) = 3.2251205524698241007, diff = 0.00030665
+k=2 eps=2/5: Q beats P for odd d in [3,401] at 146 values; smallest d = 111; all odd d >= 111 up to 401: True
+   d=3: lmax(mu_Q) = 1.4472135954999579393, lmax(mu_P) = 1.6616048479365725767, diff = -0.214391
+   d=109: lmax(mu_Q) = 2.5483914556026143365, lmax(mu_P) = 2.548398487907187752, diff = -7.0323e-6
+   d=111: lmax(mu_Q) = 2.5497495904025109187, lmax(mu_P) = 2.5497483718613227199, diff = 1.21854e-6
+   d=401: lmax(mu_Q) = 2.6148434267630178715, lmax(mu_P) = 2.6147339767709530212, diff = 0.00010945
+k=3 eps=2/7: Q beats P for odd d in [3,401] at 116 values; smallest d = 171; all odd d >= 171 up to 401: True
+   d=3: lmax(mu_Q) = 1.3779644730092272272, lmax(mu_P) = 1.5570579199271536086, diff = -0.179093
+   d=169: lmax(mu_Q) = 2.2862249426027966387, lmax(mu_P) = 2.2862253156907120977, diff = -3.73088e-7
+   d=171: lmax(mu_Q) = 2.2867460996748422216, lmax(mu_P) = 2.2867444467175614405, diff = 1.65296e-6
+   d=401: lmax(mu_Q) = 2.3157059242941624325, lmax(mu_P) = 2.3156569827491937396, diff = 4.89415e-5
