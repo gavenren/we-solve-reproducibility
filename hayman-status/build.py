@@ -32,5 +32,5 @@ for n, topic, verdict, ans, refs in ITEMS:
         people='Gaven (@gavenren): requested contributions to We-Solve and authorized submission; no human mathematical verification is claimed.')
     t = json.dumps(out['hay' + n.replace('.', '_')], ensure_ascii=False)
     assert '\\$' not in t and 'operatorname' not in t
-json.dump(out, open(os.path.join(os.path.dirname(__file__), ('reports.json' if MOD == 'items' else 'reports2.json')), 'w'), ensure_ascii=False, indent=1)
+json.dump(out, open(os.path.join(os.path.dirname(__file__), {'items':'reports.json','items2':'reports2.json'}.get(MOD, MOD.replace('items','reports')+'.json')), 'w'), ensure_ascii=False, indent=1)
 for k, v in out.items(): print(k, v['prb'][:12], len(v['title']))

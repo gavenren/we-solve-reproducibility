@@ -1,0 +1,17 @@
+ITEMS = [
+("1.12","deficiency of zero for infinite-order entire functions with real zeros","answered NO (Miles 1979)",
+ r"No to both questions: Miles constructed entire functions of infinite order with only real zeros and $`\delta(0,f)=0`$. He also showed that in this class $`N(r,0)=o(T(r,f))`$ fails only on a fairly small exceptional set of $`r`$ (so the deficiency is 'nearly' $`1`$ along most radii).",
+ ["J. Miles, On entire functions of infinite order with radially distributed zeros, Pacific J. Math. 81(1) (1979) 131–157.","A. Edrei, W. H. J. Fuchs, S. Hellerstein, Radial distribution and deficiencies of the values of a meromorphic function, Pacific J. Math. 11 (1961) 135–151 (origin of the question)."]),
+("2.18","vanishing of b(r) = d²log M/d(log r)² at a point","answered YES (London 1977)",
+ r"Yes: London constructed $`f(z)=(1-z)e^{\alpha z+\beta z^2+\gamma z^3}`$ with $`b(2+0)=b(2-0)=0`$. Hayman–Lingham add that the monomials are the only functions with $`b\equiv0`$ on an interval of radii.",
+ ["R. R. London, A note on Hadamard's three circles theorem, Bull. London Math. Soc. 9(2) (1977) 182–185."]),
+("2.25","order of the Wronskian of two entire functions of equal non-half-integer order","answered NO (Eremenko 1993)",
+ r"No: for linearly independent entire $`f,g`$ of order $`\rho`$ not a positive multiple of $`1/2`$, the Wronskian $`fg'-gf'`$ cannot have order less than $`\rho`$. Eremenko notes that this follows from his solution of Problem 1.33 in the cited paper.",
+ ["A. Eremenko, Meromorphic functions with small ramification, Indiana Univ. Math. J. 42(4) (1993) 1193–1218."]),
+("4.1","Erdős's question on max of products over unit-circle points (two of three parts)","first question YES (Wagner 1980), extremality NO (Linden 1977); exact growth open",
+ r"Partial. (i) Yes, $`\limsup A_n=\infty`$; in fact Wagner proved $`\limsup_{n}\log A_n/\log\log n>0`$. (ii) The dyadic example (with $`A_n\le n+1`$) is not extremal: Linden constructed sequences with $`A_n<n^{1-\delta}`$ for all large $`n`$ and some absolute $`\delta>0`$. (iii) The sharp unavoidable growth of $`A_n`$, and Erdős's follow-up on the geometric means $`(\prod_{n\le N}A_n)^{1/N}`$, are not settled by the update; this report does not address them.",
+ ["G. Wagner, On a problem of Erdős in Diophantine approximation, Bull. London Math. Soc. 12(2) (1980) 81–88.","C. N. Linden, The modulus of polynomials with zeros on the unit circle, Bull. London Math. Soc. 9(1) (1977) 65–69."]),
+("2.17","Hayman's convexity constant A (conjectured 1/4)","conjecture A = 1/4 DISPROVED (Kjellberg 1973: 0.24 < A < 0.248); exact value open",
+ r"Partial. The conjectured value $`A_*=1/4`$ is false: Kjellberg proved $`0.24<A_*<0.248`$ (monomials excluded). The exact value is still not determined in the update; Tyler's unpublished numerics suggest $`A_*`$ is just under $`0.247`$. For entire functions with positive coefficients, Boĭčuk–Gol'dberg give $`\limsup b(r)\ge\frac14 A^2`$ with $`A=\limsup(n_{k+1}-n_k)`$.",
+ ["B. Kjellberg, The convexity theorem of Hadamard–Hayman, in Proceedings of the Symposium in Mathematics, Royal Institute of Technology, Stockholm (June 1973) 87–114.","V. S. Boĭčuk, A. A. Gol'dberg, On the three lines theorem, Mat. Zametki 15 (1974) 45–53."]),
+]
