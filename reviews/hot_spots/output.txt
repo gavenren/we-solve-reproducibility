@@ -1,0 +1,10 @@
+j_{0,1}^2 = 5.783185962946785
+a=0.01: 2pi*int R = 0.031402, closed form 2pi x J1/J0 = 0.031455, q(D)/(1-d) = 0.031470
+a=1.0: 2pi*int R = 3.607938, closed form 2pi x J1/J0 = 3.613340, q(D)/(1-d) = 3.798392
+a=5.0: 2pi*int R = 85.530452, closed form 2pi x J1/J0 = 85.564849, q(D)/(1-d) = 115.990425
+a= 0.0  min R=0.0000e+00  min K=2.2808e-02  max normalized cond. eigenvalue of D_p = 2.608e-15
+a= 1.0  min R=3.9959e-02  min K=3.4256e-02  max normalized cond. eigenvalue of D_p = -2.687e-10
+a= 3.0  min R=2.4547e-01  min K=9.2475e-02  max normalized cond. eigenvalue of D_p = -1.657e-08
+a= 5.0  min R=1.8253e+00  min K=5.4281e-01  max normalized cond. eigenvalue of D_p = -2.357e-09
+a= 5.7  min R=2.1551e+01  min K=5.8754e+00  max normalized cond. eigenvalue of D_p = -1.742e-08
+control (K at a=5, N at a=0): max normalized cond. eigenvalue = 2.008e-01
