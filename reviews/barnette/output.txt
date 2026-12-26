@@ -1,0 +1,13 @@
+# graphs: nauty-geng -cbq -d3 -D3 n | nauty-planarg -q > g<n>.g6, n = 8..24; then: python3 check.py 24
+Sat Dec 26 02:48:17 UTC 2026
+8 {'graphs': 1, 'rooted': 24, 'c4c': 24, 'cb_found': 24, 'lemma8': 48, 'lemma30': 48, 'objects': 24, 'cmin_gt1': 0, 'signed_ok': 24, 'control_nonzero': 0}
+10 {'graphs': 1, 'rooted': 24, 'c4c': 24, 'cb_found': 24, 'lemma8': 48, 'lemma30': 48, 'objects': 24, 'cmin_gt1': 0, 'signed_ok': 24, 'control_nonzero': 0}
+12 {'graphs': 2, 'rooted': 60, 'c4c': 60, 'cb_found': 60, 'lemma8': 120, 'lemma30': 120, 'objects': 146, 'cmin_gt1': 0, 'signed_ok': 60, 'control_nonzero': 0}
+14 {'graphs': 3, 'rooted': 102, 'c4c': 60, 'cb_found': 60, 'lemma8': 216, 'lemma30': 216, 'objects': 394, 'cmin_gt1': 24, 'signed_ok': 84, 'control_nonzero': 0}
+16 {'graphs': 5, 'rooted': 198, 'c4c': 156, 'cb_found': 156, 'lemma8': 408, 'lemma30': 408, 'objects': 1012, 'cmin_gt1': 24, 'signed_ok': 180, 'control_nonzero': 0}
+18 {'graphs': 7, 'rooted': 306, 'c4c': 210, 'cb_found': 210, 'lemma8': 744, 'lemma30': 744, 'objects': 3282, 'cmin_gt1': 108, 'signed_ok': 264, 'control_nonzero': 0}
+20 {'graphs': 15, 'rooted': 786, 'c4c': 510, 'cb_found': 510, 'lemma8': 1860, 'lemma30': 1860, 'objects': 18444, 'cmin_gt1': 168, 'signed_ok': 624, 'control_nonzero': 6}
+22 {'graphs': 23, 'rooted': 1314, 'c4c': 708, 'cb_found': 708, 'lemma8': 3420, 'lemma30': 3420, 'objects': 43838, 'cmin_gt1': 546, 'signed_ok': 1002, 'control_nonzero': 15}
+24 {'graphs': 55, 'rooted': 3618, 'c4c': 2004, 'cb_found': 2004, 'lemma8': 9720, 'lemma30': 9720, 'objects': 259164, 'cmin_gt1': 960, 'signed_ok': 2640, 'control_nonzero': 56}
+all checks passed: {'graphs': 55, 'rooted': 3618, 'c4c': 2004, 'cb_found': 2004, 'lemma8': 9720, 'lemma30': 9720, 'objects': 259164, 'cmin_gt1': 960, 'signed_ok': 2640, 'control_nonzero': 56}
+Sat Dec 26 02:48:35 UTC 2026
