@@ -1,0 +1,10 @@
+20.28 p=5: |H|=120 |G|=240 cs(G)=cs(H): true cs=[ 1, 12, 20, 30 ]
+   H perfect: true; H/Z(H) simple: true; |Z(H)|=2
+   Schur multiplier of PSL(2,p): [ 2 ]; H/Z(H) iso PSL(2,p): true
+   Z(G) = C4; exponent 4; Z(H x C2) has exponent 2, so G is not H x A
+20.28 p=13: |H|=2184 |G|=4368 cs(G)=cs(H): true cs=[ 1, 84, 156, 182 ]
+   H perfect: true; H/Z(H) simple: true; |Z(H)|=2
+   Schur multiplier of PSL(2,p): [ 2 ]; H/Z(H) iso PSL(2,p): true
+   Z(G) = C4; exponent 4; Z(H x C2) has exponent 2, so G is not H x A
+10.27(a) A5 x C2: |t^G|, |D| = [ 15, 30 ]
+10.27(a) counterexamples among groups of order <= 120: [ [ 120, 35 ] ]
