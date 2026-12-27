@@ -1,0 +1,32 @@
+lean files: 528  lines: 73002
+sorry                  0 []
+axiom decl             0 []
+admit tactic           0 []
+native_decide          0 []
+implemented_by/extern  0 []
+unsafe                 0 []
+opaque                 0 []
+axiom reports in build.log: 746  distinct axiom sets: ['propext', 'propext, Classical.choice, Quot.sound', 'propext, Quot.sound']
+build.log tail: VERIFIED 528 | replay.log tail: REPLAYED 528
+sha256 Sentence949.lean 9831742cfb26f1f40bbfcf14c0ecd123b538e8fc23c065caee6295eae886d7d7
+sha256 Erdos949.lean 74b404c77459a78ffded0fc969ba777ecc6fcd6de03d481724973808cf253fd1
+def avoidSumF {n : ℕ} (add A S : Fin n) : L_ZFC.BoundedFormula Empty n :=
+  ballF A (ballF A.castSucc (ballF S.castSucc.castSucc
+    (∼ (binOpAppF add.castSucc.castSucc.castSucc z2 z1 z0))))
+
+def goodSetF {n : ℕ} (R add S A : Fin n) : L_ZFC.BoundedFormula Empty n :=
+  subF A R ⊓ cardEqF A R ⊓ ballF A (∼ (memF z0 S.castSucc)) ⊓ avoidSumF add A S
+
+def problemF {n : ℕ} (R add : Fin n) : L_ZFC.BoundedFormula Empty n :=
+  ∀' ((subF z0 R.castSucc ⊓ avoidSumF add.castSucc z0 z0) ⟹
+    ∃' (goodSetF R.castSucc.castSucc add.castSucc.castSucc z1 z0))
+
+def sentence949 : L_ZFC.Sentence :=
+  ∀' (∀' (∀' (∀' (∀' (∀' (isCompleteOrderedFieldF z5 z4 z3 z2 z1 z0 ⟹
+    problemF z5 z4))))))
+
+def Independence949 : Prop :=
+  Consistent ZFC → Consistent (insert sentence949 ZFC) ∧
+    Consistent (insert sentence949.not ZFC)
+
+
