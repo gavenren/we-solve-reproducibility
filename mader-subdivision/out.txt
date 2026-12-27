@@ -1,0 +1,4 @@
+constants: lower bound for alpha*(1-k*sqrt(eta))*27k^4/k = 1 (>= 1); p*(root)/k = 1 ; lambda*eta^2/(2alpha) = 0.3
+k=5: doubled K_4,4 (min outdegree 4) has no TT_5 subdivision; doubled K_5,5 has one: True
+k=6: doubled K_5,5 (min outdegree 5) has no TT_6 subdivision; doubled K_6,6 has one: True
+Lemma 2.1: 3000 random instances with total cost < 1/2, all have disjoint representatives
