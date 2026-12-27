@@ -1,0 +1,48 @@
+ok   k110 A*A''                   N=4:2e-16  N=6:3e-16  N=8:4e-16  N=10:4e-16
+FAIL k111 A'*A''                  N=4:2e-01  N=6:5e-03  N=8:2e-04  N=10:7e-06
+ok   k114 prod|P-f1|              N=6:1e-15  N=10:8e-16
+ok   k115 prod|P'-f1|             N=4:1e-15  N=8:8e-16
+ok   k203a A*A_M M1               N=4:5e-16  N=8:4e-16
+ok   k204 A/A_M M1                N=6:3e-16  N=10:4e-16
+ok   k303a A'A'_M M1              N=6:7e-16  N=10:2e-16
+ok   k304 A'/A'_M M1              N=4:3e-16  N=8:2e-16
+FAIL k401 A'A*_M M1               N=6:8e-02  N=10:1e-03
+FAIL k402 A'/A*_M M1              N=4:5e-01  N=8:1e-02
+ok   k307 C2(ped_M(P')) M1        N=4:4e-15  N=6:3e-15  N=8:7e-15  N=10:5e-15
+ok   k203a A*A_M M2               N=4:3e-16  N=8:6e-16
+ok   k204 A/A_M M2                N=6:2e-16  N=10:2e-16
+ok   k303a A'A'_M M2              N=6:5e-16  N=10:3e-16
+ok   k304 A'/A'_M M2              N=4:6e-16  N=8:4e-16
+FAIL k401 A'A*_M M2               N=6:6e-02  N=10:4e-04
+FAIL k402 A'/A*_M M2              N=4:3e-01  N=8:5e-03
+ok   k307 C2(ped_M(P')) M2        N=4:3e-15  N=6:2e-15  N=8:9e-15  N=10:7e-15
+ok   k203b A*A_O                  N=3:5e-16  N=4:6e-16  N=5:7e-16  N=7:3e-16  N=8:3e-16  N=9:4e-16
+ok   k303b A'A'_O                 N=3:9e-16  N=5:5e-16  N=6:5e-16  N=7:3e-16  N=9:5e-16  N=10:3e-16
+ok   k403a A_O A*_O               N=3:4e-16  N=5:5e-16  N=7:4e-16  N=9:2e-16
+ok   k403b A_f A*_f f1            N=4:1e-15  N=8:7e-16
+ok   k404 A*_f/A_f f1             N=6:4e-16  N=10:6e-16
+FAIL k405 C0(ant_f(P)) f1         N=4:3e+00  N=6:4e-16  N=8:6e-16  N=10:7e-16
+FAIL k407 C0(ant_f(P')) f1        N=4:6e+00  N=6:1e-15  N=8:5e-16  N=10:6e-16
+ok   k804a A A^dag f1             N=4:8e-16  N=8:6e-16
+ok   k805 A/A^dag f1              N=6:1e-15  N=10:8e-16
+ok   k806a A'^dag/A^dag f1        N=3:9e-16  N=4:1e-15  N=5:1e-15  N=6:7e-16  N=7:8e-16  N=8:9e-16  N=9:7e-16  N=10:8e-16
+ok   k403b A_f A*_f f2            N=4:2e-15  N=8:7e-16
+ok   k404 A*_f/A_f f2             N=6:7e-16  N=10:4e-16
+FAIL k405 C0(ant_f(P)) f2         N=4:2e+00  N=6:4e-16  N=8:4e-16  N=10:4e-16
+FAIL k407 C0(ant_f(P')) f2        N=4:3e+01  N=6:9e-16  N=8:8e-16  N=10:6e-16
+ok   k804a A A^dag f2             N=4:1e-15  N=8:5e-16
+ok   k805 A/A^dag f2              N=6:2e-16  N=10:6e-16
+ok   k806a A'^dag/A^dag f2        N=3:7e-16  N=4:9e-16  N=5:6e-16  N=6:1e-15  N=7:6e-16  N=8:6e-16  N=9:4e-16  N=10:5e-16
+FAIL k405 C0(ant_O(P))            N=4:1e+01  N=6:8e+00  N=8:5e+00  N=10:1e+01
+ok   k601 (sum q1)(sum q2)        N=3:3e-16  N=5:6e-16  N=7:4e-16  N=9:4e-16
+ok   k602 prod q1 prod q2         N=3:6e-15  N=4:2e-15  N=5:2e-15  N=6:2e-15  N=7:2e-15  N=8:1e-15  N=9:7e-16  N=10:1e-15
+ok   k603 sum q*1/sum q*2 (=1)    N=3:8e-15  N=4:8e-16  N=5:3e-16  N=6:2e-16  N=7:7e-16  N=8:3e-16  N=9:7e-16  N=10:4e-16
+ok   k605a Abar'1 Abar'2          N=3:1e-15  N=5:6e-16  N=7:5e-16  N=9:4e-16
+FAIL k606 Abar1/Abar2             N=3:1e+00  N=4:1e-15  N=5:2e-02  N=6:6e-16  N=7:6e-04  N=8:0e+00  N=9:4e-05  N=10:1e-16
+FAIL k606 Abar'1/Abar'2           N=3:1e+00  N=4:1e-15  N=5:2e-02  N=6:6e-16  N=7:6e-04  N=8:3e-16  N=9:4e-05  N=10:3e-16
+ok   k607 Abar*1/Abar*2 (=1)      N=4:9e-16  N=8:6e-16
+ok   k608 (Abar'1)*/(Abar'2)* (=1) N=4:7e-16  N=6:1e-15  N=8:3e-16  N=10:3e-16
+ok   k609 Abar''1/Abar''2 (=1)    N=4:3e-15  N=6:6e-16  N=8:7e-16  N=10:6e-16
+ok   k610 (Abar''1)*/(Abar''2)* (=1) N=4:4e-14  N=6:2e-15  N=8:1e-15  N=10:1e-15
+ok   k903a A1dag A2dag            N=3:9e-16  N=5:1e-15  N=7:1e-15  N=9:1e-15
+ok   k904a A'1dag A'2dag          N=3:1e-15  N=5:6e-16  N=7:1e-15  N=9:3e-16
