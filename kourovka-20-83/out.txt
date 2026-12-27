@@ -1,0 +1,12 @@
+relations: true
+|L| = 168 simple: true
+traces on order-7 classes: [ 4, 6 ]
+rho o delta ~ rho: false
+orders Lh, LxT1, LxT1xT2, M, K0: [ 168, 840, 4200, 8400, 336 ]
+s t1 s = t2: true; s normalises LxT1: false
+K0 = PGL(2,7): true; K0 meet T1T2 trivial: true
+|P| = 16; P maximal in K0: true
+H = P meet LxT1 has order 8, equals P meet Lh: true
+H lies in a subgroup of Lh of order 24: true
+centre of LxT1 = T1: true; fixed space of t1 = V2: true
+|N_GL3(11)(rho(L))| = 1680 (10*168 = 1680 expected)
