@@ -1,0 +1,5 @@
+P2 on ellipse: PROVED  (0s)
+reflection law at P1 (squared form): PROVED  (0s)
+reflection law at P2 (squared form): PROVED  (0s)
+k406,b f1: f2 on diagonal W1W3: PROVED  (0s)
+k406,b f1: f2 on diagonal W2W4: PROVED  (1s)
