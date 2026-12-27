@@ -1,0 +1,6 @@
+orbit representatives: [20, 21, 22, 23, 44, 45, 46, 47, 56, 57, 58, 59]
+bad q tested: 3916
+directed edges checked: 180449280  (paper: 180449280)
+q with a consistent potential: 3916 / 3916 ; with P(qg)=P(g): 3916 / 3916
+c(1,0)+c(x0,0) odd (so R0 has order 16): True
+every traversal of R0^2 R1 has odd scalar (so (R0^2R1)^3 has order 8): True

@@ -1,0 +1,3 @@
+cocycle identity on all 3600 pairs: True
+nonzero (w,u,lam) valid on all of Q: 0
+exp Q = 60
