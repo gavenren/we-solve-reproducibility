@@ -1,0 +1,124 @@
+ancillary files: 91
+SHA256SUMS lines: 90; mismatches among fetched files: 0; checked: 90
+--- sorry/admit outside comments:
+none
+--- axiom/opaque/unsafe/extern/implemented_by declarations:
+./docs/research/terminal-rows/TailRadius.lean:91:private opaque gammaSpec : {x : ℝ // x = radiusK b + error b} :=
+./docs/research/terminal-rows/Interactions.lean:36:private opaque rowSpec : {f : ℕ → Book → Book → ℂ // f = rowAverage} :=
+--- native_decide / skipKernelTC:
+none
+--- AI tools named in README:
+none named
+--- QuestionC.lean (statement part):
+import Mathlib.Analysis.Complex.Basic
+import Mathlib.Analysis.Calculus.FDeriv.Basic
+/-!
+# A statement of the counterexample using only Mathlib
+Read this file independently of the interpolation library. `Quantitative`
+proves `NearOneInclusion` with the closed-ball measure. `TwoEndpoints`
+proves `TwoCompactInclusion`; `Certificate` proves the identity-at-one
+variant `SeparatedInclusion`. All norms below are ordinary Banach space norms.
+-/
+open Complex Filter Topology
+namespace TerminalRows.QuestionC
+variable {A E X : Type} [NormedAddCommGroup A] [NormedSpace ℂ A]
+  [NormedAddCommGroup E] [NormedSpace ℂ E] [NormedAddCommGroup X] [NormedSpace ℂ X]
+/-- Every element is a sum, with norm the infimum of the decomposition costs. -/
+def IsSum (i : A →L[ℂ] X) (j : E →L[ℂ] X) : Prop :=
+  Function.Injective i ∧ Function.Injective j ∧
+  (∀ a e, ‖i a + j e‖ ≤ ‖a‖ + ‖e‖) ∧
+  ∀ x : X, ∀ δ : ℝ, 0 < δ → ∃ a e, i a + j e = x ∧ ‖a‖ + ‖e‖ < ‖x‖ + δ
+/-- A representative of `x` whose two endpoint norms are bounded by `r`.
+Both traces are continuous in their endpoint norms and vanish at infinity. -/
+def StripValue (i : A →L[ℂ] X) (j : E →L[ℂ] X) (θ r : ℝ) (x : X) : Prop :=
+  ∃ (f : ℂ → X) (a : ℝ → A) (b : ℝ → E),
+    DifferentiableOn ℂ f {z | 0 < z.re ∧ z.re < 1} ∧
+    ContinuousOn f {z | 0 ≤ z.re ∧ z.re ≤ 1} ∧
+    (∃ M : ℝ, ∀ z : ℂ, 0 ≤ z.re → z.re ≤ 1 → ‖f z‖ ≤ M) ∧
+    Continuous a ∧ Continuous b ∧
+    Tendsto a (cocompact ℝ) (𝓝 0) ∧ Tendsto b (cocompact ℝ) (𝓝 0) ∧
+    (∀ t : ℝ, f (t * I) = i (a t) ∧ ‖a t‖ ≤ r) ∧
+    (∀ t : ℝ, f (1 + t * I) = j (b t) ∧ ‖b t‖ ≤ r) ∧
+    f θ = x
+/-- Realise the lower space as exactly the strip values in the sum.
+Its norm is the infimum of all admissible costs (attainment is not required). -/
+def IsLower {U : Type} [NormedAddCommGroup U] [NormedSpace ℂ U]
+    (i : A →L[ℂ] X) (j : E →L[ℂ] X) (θ : ℝ) (e : U →L[ℂ] X) : Prop :=
+  Function.Injective e ∧
+  (∀ x, (∃ r, StripValue i j θ r x) ↔ ∃ u, e u = x) ∧
+  ∀ u, IsGLB {r : ℝ | StripValue i j θ r (e u)} ‖u‖
+/-- The 2015 convention: positive radii, closed balls, arbitrary target centres. -/
+noncomputable def ballMeasure (S : A →L[ℂ] E) : ℝ :=
+  sInf {r : ℝ | 0 < r ∧ ∃ C : Set E, C.Finite ∧
+    S '' Metric.closedBall 0 1 ⊆ ⋃ y ∈ C, Metric.closedBall y r}
+/-- A fixed inclusion on the sums for every interior parameter. The map
+`S` on the strip values is forced by the commutative square and injectivity. -/
+def NearOneInclusion : Prop :=
+  ∀ ε : ℝ, 0 < ε →
+  ∃ (A₀ A₁ B₀ B₁ X Y : Type)
+    (_ : NormedAddCommGroup A₀) (_ : NormedSpace ℂ A₀)
+    (_ : NormedAddCommGroup A₁) (_ : NormedSpace ℂ A₁)
+    (_ : NormedAddCommGroup B₀) (_ : NormedSpace ℂ B₀)
+    (_ : NormedAddCommGroup B₁) (_ : NormedSpace ℂ B₁)
+    (_ : NormedAddCommGroup X) (_ : NormedSpace ℂ X)
+    (_ : NormedAddCommGroup Y) (_ : NormedSpace ℂ Y)
+    (i₀ : A₀ →L[ℂ] X) (i₁ : A₁ →L[ℂ] X) (j₀ : B₀ →L[ℂ] Y) (j₁ : B₁ →L[ℂ] Y)
+    (S₀ : A₀ →L[ℂ] B₀) (S₁ : A₁ →L[ℂ] B₁) (T : X →L[ℂ] Y),
+    CompleteSpace A₀ ∧ CompleteSpace A₁ ∧ CompleteSpace B₀ ∧ CompleteSpace B₁ ∧
+    CompleteSpace X ∧ CompleteSpace Y ∧ IsSum i₀ i₁ ∧ IsSum j₀ j₁ ∧ Function.Injective T ∧
+    (∀ a, T (i₀ a) = j₀ (S₀ a)) ∧ (∀ b, T (i₁ b) = j₁ (S₁ b)) ∧
+    IsCompact (S₀ '' Metric.closedBall 0 1) ∧ ‖S₀‖ ≤ 1 ∧
+    IsCompact (S₁ '' Metric.closedBall 0 1) ∧ ‖S₁‖ ≤ 1 ∧
+    ∀ θ : ℝ, 0 < θ → θ < 1 →
+    ∃ (U V : Type) (_ : NormedAddCommGroup U) (_ : NormedSpace ℂ U)
+      (_ : NormedAddCommGroup V) (_ : NormedSpace ℂ V)
+      (e : U →L[ℂ] X) (f : V →L[ℂ] Y) (S : U →L[ℂ] V),
+      CompleteSpace U ∧ CompleteSpace V ∧ IsLower i₀ i₁ θ e ∧ IsLower j₀ j₁ θ f ∧
+      (∀ u, f (S u) = T (e u)) ∧
+      1 - ε < ballMeasure S ∧ ballMeasure S ≤ ‖S‖ ∧ ‖S‖ ≤ 1 ∧
+      ¬ IsCompact (closure (S '' Metric.closedBall 0 1))
+/-- One `T : A + E → B + E`, compact from `A` to `B` and the identity on `E`.
+At every interior parameter, a sequence in the source unit ball has images
+at pairwise target distance at least `1/8`: no difference has a representative
+of cost at most `1/8`. Neither infimum has to be attained. -/
+def SeparatedInclusion : Prop :=
+  ∃ (A B E X Y : Type)
+    (_ : NormedAddCommGroup A) (_ : NormedSpace ℂ A)
+    (_ : NormedAddCommGroup B) (_ : NormedSpace ℂ B)
+    (_ : NormedAddCommGroup E) (_ : NormedSpace ℂ E)
+    (_ : NormedAddCommGroup X) (_ : NormedSpace ℂ X)
+    (_ : NormedAddCommGroup Y) (_ : NormedSpace ℂ Y)
+    (i₀ : A →L[ℂ] X) (i₁ : E →L[ℂ] X) (j₀ : B →L[ℂ] Y) (j₁ : E →L[ℂ] Y)
+    (S : A →L[ℂ] B) (T : X →L[ℂ] Y),
+    CompleteSpace A ∧ CompleteSpace B ∧ CompleteSpace E ∧ CompleteSpace X ∧ CompleteSpace Y ∧
+    IsSum i₀ i₁ ∧ IsSum j₀ j₁ ∧ Function.Injective T ∧
+    (∀ a, T (i₀ a) = j₀ (S a)) ∧ (∀ e, T (i₁ e) = j₁ e) ∧
+    IsCompact (S '' Metric.closedBall 0 1) ∧ ‖S‖ ≤ 4 ∧
+    ∀ θ : ℝ, 0 < θ → θ < 1 → ∃ x : ℕ → X,
+      (∀ n, StripValue i₀ i₁ θ 1 (x n)) ∧
+      ∀ m n, m ≠ n → ¬ StripValue j₀ j₁ θ (1/8) (T (x m) - T (x n))
+/-- Both restrictions of a single injective linear map on the sums take
+closed unit balls onto compact sets. The same map works for every θ and q.
+The costs use decaying traces, including in the universal negative test. -/
+def TwoCompactInclusion : Prop :=
+  ∃ (A₀ A₁ B₀ B₁ X Y : Type)
+    (_ : NormedAddCommGroup A₀) (_ : NormedSpace ℂ A₀)
+    (_ : NormedAddCommGroup A₁) (_ : NormedSpace ℂ A₁)
+    (_ : NormedAddCommGroup B₀) (_ : NormedSpace ℂ B₀)
+    (_ : NormedAddCommGroup B₁) (_ : NormedSpace ℂ B₁)
+    (_ : NormedAddCommGroup X) (_ : NormedSpace ℂ X)
+    (_ : NormedAddCommGroup Y) (_ : NormedSpace ℂ Y)
+    (i₀ : A₀ →L[ℂ] X) (i₁ : A₁ →L[ℂ] X) (j₀ : B₀ →L[ℂ] Y) (j₁ : B₁ →L[ℂ] Y)
+    (S₀ : A₀ →L[ℂ] B₀) (S₁ : A₁ →L[ℂ] B₁) (T : X →L[ℂ] Y),
+    CompleteSpace A₀ ∧ CompleteSpace A₁ ∧ CompleteSpace B₀ ∧ CompleteSpace B₁ ∧
+    CompleteSpace X ∧ CompleteSpace Y ∧ IsSum i₀ i₁ ∧ IsSum j₀ j₁ ∧ Function.Injective T ∧
+    (∀ a, T (i₀ a) = j₀ (S₀ a)) ∧ (∀ b, T (i₁ b) = j₁ (S₁ b)) ∧
+    IsCompact (S₀ '' Metric.closedBall 0 1) ∧ ‖S₀‖ ≤ 7 ∧
+    IsCompact (S₁ '' Metric.closedBall 0 1) ∧ ‖S₁‖ ≤ 7 ∧
+    ∀ θ : ℝ, 0 < θ → θ < 1 → ∀ q : ℝ, 0 < q → q < 1 → ∃ x : ℕ → X,
+      (∀ n, StripValue i₀ i₁ θ 1 (x n)) ∧
+      ∀ m n, m ≠ n → ¬ StripValue j₀ j₁ θ q (T (x m) - T (x n))
+#print axioms SeparatedInclusion
+#print axioms TwoCompactInclusion
+#print axioms NearOneInclusion
+end TerminalRows.QuestionC
