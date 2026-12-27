@@ -1,0 +1,15 @@
+ellipse a=1.5, b=1; N, turning number, caustic (ac, bc), closure error;
+then over 6 starting points: spread of sum l, sum r, L/2 (k118) or prod l, prod r (k117)
+N= 3 tau=1 bc=0.237950 closure=1.8e-40  k118: |sum l - L/2|+|sum r - L/2| max=5.1e-40; spread(prod l)=8.517e-02
+N= 5 tau=1 bc=0.712936 closure=5.5e-40  k118: |sum l - L/2|+|sum r - L/2| max=6.4e-40; spread(prod l)=5.865e-06
+N= 5 tau=2 bc=0.036291 closure=2.0e-39  k118: |sum l - L/2|+|sum r - L/2| max=5.7e-39; spread(prod l)=7.870e-02
+N= 7 tau=1 bc=0.852782 closure=5.5e-40  k118: |sum l - L/2|+|sum r - L/2| max=8.3e-40; spread(prod l)=5.840e-10
+N= 7 tau=3 bc=0.005305 closure=2.1e-38  k118: |sum l - L/2|+|sum r - L/2| max=1.8e-38; spread(prod l)=7.863e-02
+N= 9 tau=2 bc=0.646567 closure=7.3e-40  k118: |sum l - L/2|+|sum r - L/2| max=1.3e-39; spread(prod l)=2.193e-10
+N= 4 tau=1 bc=0.554700 closure=4.6e-40  k117: spread(prod l)=2.2e-40 spread(prod r)=1.1e-40 prod l=0.4792899408; spread(sum l)=4.863e-01
+N= 6 tau=1 bc=0.800000 closure=6.4e-40  k117: spread(prod l)=3.8e-41 spread(prod r)=1.4e-41 prod l=0.0466560000; spread(sum l)=2.162e-02
+N= 8 tau=1 bc=0.887148 closure=8.3e-40  k117: spread(prod l)=1.6e-42 spread(prod r)=1.4e-42 prod l=0.0020571265; spread(sum l)=1.419e-03
+N= 8 tau=3 bc=0.094233 closure=3.7e-40  k117: spread(prod l)=7.8e-40 spread(prod r)=6.2e-40 prod l=0.9649508656; spread(sum l)=3.220e-01
+N=10 tau=1 bc=0.927669 closure=7.3e-40  k117: spread(prod l)=1.0e-43 spread(prod r)=9.0e-44 prod l=0.0000526953; spread(sum l)=9.252e-05
+N=10 tau=3 bc=0.368483 closure=3.7e-40  k117: spread(prod l)=1.4e-40 spread(prod r)=8.6e-41 prod l=0.4820828255; spread(sum l)=5.674e-03
+N=12 tau=5 bc=0.013884 closure=1.4e-38  k117: spread(prod l)=1.9e-38 spread(prod r)=1.3e-38 prod l=0.9988439806; spread(sum l)=2.987e-01
