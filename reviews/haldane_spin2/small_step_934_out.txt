@@ -1,0 +1,6 @@
+(9, 6, '0.2') all pass {}  margins: hT*LM-CT=0.01021 hS*LM-CS=0.009815 log(3/a0)-J*hT=0.001305 log(3/b0)-J*hS=0.01565
+(10, 6, '0.2') all pass {}  margins: hT*LM-CT=0.0108 hS*LM-CS=0.009888 log(3/a0)-J*hT=0.00774 log(3/b0)-J*hS=0.5234
+(9, 6, '0.4') all pass {}  margins: hT*LM-CT=0.01088 hS*LM-CS=0.01052 log(3/a0)-J*hT=0.001945 log(3/b0)-J*hS=0.2501
+(9, 6, '0.3') all pass {}  margins: hT*LM-CT=0.01068 hS*LM-CS=0.01014 log(3/a0)-J*hT=0.0007327 log(3/b0)-J*hS=0.1429
+symmetric lemma: poly/q = -121*q**5/75 - 484*q**4/75 - 267*q**3/25 - 784*q**2/75 - 208*q/75 + 2/5 | value at 0+: 2/5 | real roots in (0,1/10]: [] | value at 1/10: 50939/7500000
+-dlogP/dv simplifies to -2*(v - 3)/((v + 1)*(v**2 + 3))
