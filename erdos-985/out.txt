@@ -1,0 +1,3 @@
+(a) 405 odd primes p <= 2791: every one has a prime primitive root q < p; max g^(p) = 53 at p = [2791]
+    p=2791: g^ = 53, sqrt(p)-2 = 50.830 (MTT bound fails here, as expected)
+(b) 78092 primes 2791 < p <= 10^6: g^(p) < sqrt(p)-2 in every case; max ratio g^/(sqrt(p)-2) = 0.7355
