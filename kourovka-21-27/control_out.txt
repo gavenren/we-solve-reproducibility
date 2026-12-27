@@ -1,0 +1,6 @@
+degree 5 order 60: brute force true, class test true
+degree 6 order 60: brute force true, class test true
+degree 10 order 60: brute force true, class test true
+degree 7 order 168: brute force true, class test true
+degree 8 order 168: brute force true, class test true
+S3 on 3 points: brute force false, class test false

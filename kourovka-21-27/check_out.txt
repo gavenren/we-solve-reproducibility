@@ -1,0 +1,77 @@
+Syntax warning: Unbound global variable in check.g:12
+  M := List([1..r], i -> List([1..r], j -> Filtered([1..r], k -> ClassMultipli\
+cationCoefficient(tbl, i, j, k) <> 0)));
+                                  ^
+Syntax warning: Unbound global variable in check.g:12
+  M := List([1..r], i -> List([1..r], j -> Filtered([1..r], k -> ClassMultipli\
+cationCoefficient(tbl, i, j, k) <> 0)));
+                                                        ^
+Syntax warning: Unbound global variable in check.g:12
+  M := List([1..r], i -> List([1..r], j -> Filtered([1..r], k -> ClassMultipli\
+cationCoefficient(tbl, i, j, k) <> 0)));
+                                                                              \
+                  ^^^
+Syntax warning: Unbound global variable in check.g:19
+    covered := Union(List(D, i -> Union(List(D, j -> M[i][j]))));
+                                             ^
+Syntax warning: Unbound global variable in check.g:19
+    covered := Union(List(D, i -> Union(List(D, j -> M[i][j]))));
+                                                     ^
+60 5b ok: 8 transitive actions (one per class of proper subgroups)
+168 4a ok: 14 transitive actions (one per class of proper subgroups)
+360 5b ok: 21 transitive actions (one per class of proper subgroups)
+504 7c ok: 11 transitive actions (one per class of proper subgroups)
+660 5b ok: 15 transitive actions (one per class of proper subgroups)
+1092 2a ok: 15 transitive actions (one per class of proper subgroups)
+2448 2a ok: 21 transitive actions (one per class of proper subgroups)
+2520 7b ok: 39 transitive actions (one per class of proper subgroups)
+3420 9c ok: 18 transitive actions (one per class of proper subgroups)
+4080 15d ok: 20 transitive actions (one per class of proper subgroups)
+5616 4a ok: 50 transitive actions (one per class of proper subgroups)
+6048 4c ok: 35 transitive actions (one per class of proper subgroups)
+6072 11e ok: 22 transitive actions (one per class of proper subgroups)
+7800 12b ok: 36 transitive actions (one per class of proper subgroups)
+7920 11b ok: 38 transitive actions (one per class of proper subgroups)
+9828 13f ok: 15 transitive actions (one per class of proper subgroups)
+12180 2a ok: 21 transitive actions (one per class of proper subgroups)
+14880 15d ok: 28 transitive actions (one per class of proper subgroups)
+20160 7b ok: 136 transitive actions (one per class of proper subgroups)
+20160 3a ok: 94 transitive actions (one per class of proper subgroups)
+25308 2a ok: 22 transitive actions (one per class of proper subgroups)
+25920 6f ok: 115 transitive actions (one per class of proper subgroups)
+29120 4b ok: 21 transitive actions (one per class of proper subgroups)
+32736 31o ok: 23 transitive actions (one per class of proper subgroups)
+34440 2a ok: 32 transitive actions (one per class of proper subgroups)
+39732 21f ok: 19 transitive actions (one per class of proper subgroups)
+51888 23k ok: 28 transitive actions (one per class of proper subgroups)
+58800 2a ok: 50 transitive actions (one per class of proper subgroups)
+62400 4a ok: 33 transitive actions (one per class of proper subgroups)
+74412 2a ok: 19 transitive actions (one per class of proper subgroups)
+95040 8b ok: 146 transitive actions (one per class of proper subgroups)
+102660 29n ok: 25 transitive actions (one per class of proper subgroups)
+113460 2a ok: 31 transitive actions (one per class of proper subgroups)
+126000 5d ok: 79 transitive actions (one per class of proper subgroups)
+150348 33j ok: 19 transitive actions (one per class of proper subgroups)
+175560 7a ok: 39 transitive actions (one per class of proper subgroups)
+178920 35l ok: 38 transitive actions (one per class of proper subgroups)
+181440 9b ok: 222 transitive actions (one per class of proper subgroups)
+194472 2a ok: 37 transitive actions (one per class of proper subgroups)
+246480 39l ok: 36 transitive actions (one per class of proper subgroups)
+262080 63r ok: 75 transitive actions (one per class of proper subgroups)
+265680 40h ok: 68 transitive actions (one per class of proper subgroups)
+285852 41t ok: 23 transitive actions (one per class of proper subgroups)
+352440 2a ok: 36 transitive actions (one per class of proper subgroups)
+372000 4c ok: 139 transitive actions (one per class of proper subgroups)
+443520 4b ok: 155 transitive actions (one per class of proper subgroups)
+456288 2a ok: 44 transitive actions (one per class of proper subgroups)
+515100 2a ok: 28 transitive actions (one per class of proper subgroups)
+546312 51p ok: 28 transitive actions (one per class of proper subgroups)
+604800 7a ok: 145 transitive actions (one per class of proper subgroups)
+612468 53z ok: 23 transitive actions (one per class of proper subgroups)
+647460 2a ok: 35 transitive actions (one per class of proper subgroups)
+721392 2a ok: 38 transitive actions (one per class of proper subgroups)
+885720 2a ok: 62 transitive actions (one per class of proper subgroups)
+976500 31o ok: 28 transitive actions (one per class of proper subgroups)
+979200 15d ok: 495 transitive actions (one per class of proper subgroups)
+DONE simple groups of order <= 1000000: groups=56 actions=
+3113 counterexamples=0
