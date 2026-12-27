@@ -1,0 +1,15 @@
+|P| = 256, |G| = 2304 = [ [ 2, 8 ], [ 3, 2 ] ]
+P special: Z(P)=P'=Phi(P) elementary abelian of order 4: true
+x central? false; |x^P| (= number of commutators [x,P]) = 2
+min over noncentral y of |y^P|: 2
+|U(8)| = 512
+normal subgroups of order 2 in U(8): 7; any quotient iso to P: false
+  Qs := Filtered(NormalSubgroups(U), N -> Size(U)/Size(N) = 256);
+     ForAny(Qs, N -> IdGroup(U/N) = IdGroup(P)), "\n");
+n=1: |U| = 8 < 256
+n=2: |U| = 64 < 256
+n=3: normal subgroups of index 256: 7; iso to P: false
+G in F: false
+maximal subgroups (up to conjugacy): [ 768, 36 ]; all in F: true
+all proper subgroups in F: true (538 classes)
+F-residual = P: true; P is a Sylow 2-subgroup: true
