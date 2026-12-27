@@ -1,0 +1,2 @@
+derangement classes: [ "7a", "7b" ]
+C^2 orders: [ 2, 3, 7 ]  D^2 orders: [ 2, 3, 7 ]  CD orders: [ 1, 3, 4, 7 ]
