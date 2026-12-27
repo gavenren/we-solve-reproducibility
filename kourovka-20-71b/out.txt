@@ -1,0 +1,7 @@
+group non-abelian: True ; exponent 4: True
+vertices 63 edges 434 connected True degrees [13, 14]
+/usr/local/lib/python3.13/site-packages/networkx/algorithms/graph_hashing.py:211: UserWarning: The hashes produced for graphs without node or edge attributes changed in v3.5 due to a bugfix (see documentation).
+  node_labels = _init_node_labels(G, edge_attr, node_attr)
+card isomorphism types: 3 sizes [7, 14, 42]
+dreadnaut: grpsize=21; 2 gens; 7
+orbit line(s): 5 orbits; grpsize=21; 2 gens; 7 nodes (1 bad leaf); maxlev=3 | cpu time = 0.00 seconds |  0:6 (7); 7 15 23 31 39 47 55 (7); 8 18 27 36 45 54 57 (7); 9 11 13 16 21 22 |     26 28 29 32:34 41 44 46 48 51 52 58 59 62 (21); 10 12 14 17 19 20 24 25 |     30 35 37 38 40 42 43 49 50 53 56 60 61 (21);
