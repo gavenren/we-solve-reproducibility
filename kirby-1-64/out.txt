@@ -1,0 +1,6 @@
+n=1: exponent sum -30 (expected -30), sl = e-7 = -37 (expected -37), cycle type of permutation [7]
+n=2: exponent sum -66 (expected -66), sl = e-7 = -73 (expected -73), cycle type of permutation [7]
+n=3: exponent sum -102 (expected -102), sl = e-7 = -109 (expected -109), cycle type of permutation [7]
+n=4: exponent sum -138 (expected -138), sl = e-7 = -145 (expected -145), cycle type of permutation [7]
+n=5: exponent sum -174 (expected -174), sl = e-7 = -181 (expected -181), cycle type of permutation [7]
+no n-cycle from fewer than n-1 transpositions (n<=6): True

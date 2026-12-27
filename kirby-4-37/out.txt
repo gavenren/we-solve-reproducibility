@@ -1,0 +1,4 @@
+image of relator a1^3 a2^4: 0; image of mu: -1; image of lambda: 0
+|G| = 48; orders mu, lambda, mu*lambda: 2 2 2; commute: true
+mu, lambda, mu*lambda pairwise distinct and nontrivial: true
+StructureDescription(G) = GL(2,3)
