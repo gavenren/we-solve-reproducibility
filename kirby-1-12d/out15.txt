@@ -1,0 +1,31 @@
+components 3 crossings 48
+linking matrix [[0, 0, 0], [0, 0, 0], [0, 0, 0]]
+sublink without 0 pi1 gens/rels 2 0
+sublink without 1 pi1 gens/rels 2 0
+sublink without 2 pi1 gens/rels 2 0
+N solution type all tetrahedra positively oriented vol 55.897738026
+N symmetry group (unverified) Z/6
+q=15 L2,L3 slopes 1/15,1/15: H1(M)=Z M:contains negatively oriented tetrahedra vol(M)=55.8820363326 vol M(1/q)=55.874184857832 vol M(-1/q)=55.874184856876 M(1/q):contains negatively oriented tetrahedra M(-1/q):contains negatively oriented tetrahedra
+   isometry test failed: SnapPea crashed in function b'attempt_three_to_two'(), defined in b'canonize_par
+    closed test failed: The SnapPea kernel was not able to determine if the manifolds are isometric.
+    closed test failed: The SnapPea kernel was not able to determine if the manifolds are isometric.
+   symmetry group of S^3\K (unverified): 0 amphicheiral: False
+   seconds 116
+q=15 L2,L3 slopes 1/15,1/-15: H1(M)=Z M:contains negatively oriented tetrahedra vol(M)=55.8820363321 vol M(1/q)=55.874184856876 vol M(-1/q)=55.874184856876 M(1/q):contains negatively oriented tetrahedra M(-1/q):contains negatively oriented tetrahedra
+   isometry test failed: SnapPea crashed in function b'attempt_three_to_two'(), defined in b'canonize_par
+    closed test failed: The SnapPea kernel was not able to determine if the manifolds are isometric.
+    closed test failed: The SnapPea kernel was not able to determine if the manifolds are isometric.
+   symmetry group of S^3\K (unverified): 0 amphicheiral: False
+   seconds 22
+q=15 L2,L3 slopes 1/-15,1/15: H1(M)=Z M:all tetrahedra positively oriented vol(M)=55.8820363321 vol M(1/q)=55.874184856876 vol M(-1/q)=55.874184856876 M(1/q):all tetrahedra positively oriented M(-1/q):all tetrahedra positively oriented
+   isometry test failed: SnapPea crashed in function b'attempt_three_to_two'(), defined in b'canonize_par
+    closed test failed: The SnapPea kernel was not able to determine if the manifolds are isometric.
+    closed test failed: SnapPea crashed in function b'attempt_three_to_two'(), defined in b'canonize_par
+   symmetry group of S^3\K (unverified): 0 amphicheiral: False
+   seconds 113
+q=15 L2,L3 slopes 1/-15,1/-15: H1(M)=Z M:all tetrahedra positively oriented vol(M)=55.8820363326 vol M(1/q)=55.874184856876 vol M(-1/q)=55.874184857832 M(1/q):all tetrahedra positively oriented M(-1/q):all tetrahedra positively oriented
+   isometry test failed: SnapPea crashed in function b'attempt_three_to_two'(), defined in b'canonize_par
+    closed test failed: The SnapPea kernel was not able to determine if the manifolds are isometric.
+    closed test failed: The SnapPea kernel was not able to determine if the manifolds are isometric.
+   symmetry group of S^3\K (unverified): 0 amphicheiral: False
+   seconds 64
