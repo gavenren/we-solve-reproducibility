@@ -1,0 +1,20 @@
+Read("check.g");
+L := [];
+for q in [4,5,7,8,9,11,13,16,17,19,23,25,27,29,31,32,37,41,43,47,49,53,59,61,64] do Add(L, [PSL(2,q), Concatenation("PSL(2,",String(q),")")]); od;
+for q in [2,3,4,5] do Add(L, [PSL(3,q), Concatenation("PSL(3,",String(q),")")]); od;
+for q in [3,4,5] do Add(L, [PSU(3,q), Concatenation("PSU(3,",String(q),")")]); od;
+Add(L, [PSL(4,2), "PSL(4,2)"]); Add(L, [PSL(4,3), "PSL(4,3)"]);
+Add(L, [PSp(4,3), "PSp(4,3)"]); Add(L, [PSU(4,2), "PSU(4,2)"]);
+Add(L, [PSp(6,2), "Sp(6,2)"]); Add(L, [PSU(4,3), "PSU(4,3)"]);
+Add(L, [SuzukiGroup(IsPermGroup, 8), "Sz(8)"]);
+Add(L, [SL(2,5), "SL(2,5)"]); Add(L, [SL(2,7), "SL(2,7)"]); Add(L, [SL(2,9), "SL(2,9)"]); Add(L, [SL(3,4), "SL(3,4)"]);
+Add(L, [SymmetricGroup(5), "S5"]); Add(L, [AutomorphismGroup(PSL(3,4)), "Aut(PSL(3,4))"]);
+Add(L, [PGL(2,9), "PGL(2,9)"]); Add(L, [PGammaL(2,8), "PGammaL(2,8)"]); Add(L, [PGammaL(2,9), "PGammaL(2,9)"]);
+Add(L, [PGL(2,25), "PGL(2,25)"]); Add(L, [PGammaL(2,27), "PGammaL(2,27)"]); Add(L, [PGL(3,4), "PGL(3,4)"]);
+nbad := 0;
+for x in L do
+  G := x[1]; if not IsPermGroup(G) then G := Image(IsomorphismPermGroup(G)); fi;
+  if Length(CheckGroup(G, x[2])) > 0 then nbad := nbad + 1; fi;
+od;
+Print("DONE groups=", Length(L), " counterexamples=", nbad, "\n");
+QUIT;
