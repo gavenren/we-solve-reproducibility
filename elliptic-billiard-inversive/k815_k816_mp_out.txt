@@ -1,0 +1,31 @@
+a=1.5, b=1.0; focus f1; O_p = -2.2360679775, r_p = 1.5
+N=3
+  start 0: tangency err 2.3e-41 | k815 Aped*Adual = 0.00254366386592763 | k816 Aped/Adual = 0.674507763164277 | alt Aalt/Adual = 545.088222889942
+  start 1: tangency err 2.07e-40 | k815 Aped*Adual = 0.00451174865875559 | k816 Aped/Adual = 0.374663356888324 | alt Aalt/Adual = 545.088222889942
+  start 2: tangency err 1.38e-40 | k815 Aped*Adual = 0.00284988620399793 | k816 Aped/Adual = 0.563434697020185 | alt Aalt/Adual = 545.088222889942
+  start 3: tangency err 2.07e-40 | k815 Aped*Adual = 0.00288313681324399 | k816 Aped/Adual = 0.554684356889055 | alt Aalt/Adual = 545.088222889942
+N=4
+  start 0: tangency err 0.0 | k815 Aped*Adual = 0.0454401768206768 | k816 Aped/Adual = 0.442731495306725 | alt Aalt/Adual = 45.5625
+  start 1: tangency err 4.59e-41 | k815 Aped*Adual = 0.037841712264898 | k816 Aped/Adual = 0.404022732393359 | alt Aalt/Adual = 45.5625
+  start 2: tangency err 9.18e-41 | k815 Aped*Adual = 0.0432012781040169 | k816 Aped/Adual = 0.431686740861554 | alt Aalt/Adual = 45.5625
+  start 3: tangency err 6.89e-41 | k815 Aped*Adual = 0.0365513230291647 | k816 Aped/Adual = 0.397074467910786 | alt Aalt/Adual = 45.5625
+N=5
+  start 0: tangency err 4.59e-41 | k815 Aped*Adual = 0.165951127846001 | k816 Aped/Adual = 0.713744034624263 | alt Aalt/Adual = 21.2354408747584
+  start 1: tangency err 4.59e-41 | k815 Aped*Adual = 0.167643882020848 | k816 Aped/Adual = 0.718735019437306 | alt Aalt/Adual = 21.2354408747584
+  start 2: tangency err 6.89e-41 | k815 Aped*Adual = 0.179159907616139 | k816 Aped/Adual = 0.751865841964315 | alt Aalt/Adual = 21.2354408747584
+  start 3: tangency err 9.18e-41 | k815 Aped*Adual = 0.167971199830185 | k816 Aped/Adual = 0.719696441842134 | alt Aalt/Adual = 21.2354408747584
+N=6
+  start 0: tangency err 6.89e-41 | k815 Aped*Adual = 0.481707032745656 | k816 Aped/Adual = 1.2 | alt Aalt/Adual = 14.23828125
+  start 1: tangency err 6.89e-41 | k815 Aped*Adual = 0.481773872883456 | k816 Aped/Adual = 1.2 | alt Aalt/Adual = 14.23828125
+  start 2: tangency err 2.3e-41 | k815 Aped*Adual = 0.480516699153448 | k816 Aped/Adual = 1.2 | alt Aalt/Adual = 14.23828125
+  start 3: tangency err 2.3e-41 | k815 Aped*Adual = 0.479604611083365 | k816 Aped/Adual = 1.2 | alt Aalt/Adual = 14.23828125
+N=7
+  start 0: tangency err 4.59e-41 | k815 Aped*Adual = 0.996992698408684 | k816 Aped/Adual = 1.75055579755252 | alt Aalt/Adual = 11.1104629335642
+  start 1: tangency err 2.3e-41 | k815 Aped*Adual = 0.997299821525656 | k816 Aped/Adual = 1.75061586731876 | alt Aalt/Adual = 11.1104629335642
+  start 2: tangency err 6.89e-41 | k815 Aped*Adual = 0.996946482000782 | k816 Aped/Adual = 1.75054675530537 | alt Aalt/Adual = 11.1104629335642
+  start 3: tangency err 6.89e-41 | k815 Aped*Adual = 0.996941870502495 | k816 Aped/Adual = 1.75054585302417 | alt Aalt/Adual = 11.1104629335642
+N=8
+  start 0: tangency err 1.15e-40 | k815 Aped*Adual = 1.6974894890077 | k816 Aped/Adual = 2.32496072082214 | alt Aalt/Adual = 9.39762673513657
+  start 1: tangency err 2.3e-41 | k815 Aped*Adual = 1.6972372036793 | k816 Aped/Adual = 2.32496072082214 | alt Aalt/Adual = 9.39762673513657
+  start 2: tangency err 2.3e-41 | k815 Aped*Adual = 1.69727189725319 | k816 Aped/Adual = 2.32496072082214 | alt Aalt/Adual = 9.39762673513657
+  start 3: tangency err 4.59e-41 | k815 Aped*Adual = 1.69718419217911 | k816 Aped/Adual = 2.32496072082214 | alt Aalt/Adual = 9.39762673513657
