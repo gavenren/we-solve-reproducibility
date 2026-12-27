@@ -1,0 +1,5 @@
+[ 250, 24 ]
+true
+almost-simple-like tables: 271
+
+[exited with code 0]
