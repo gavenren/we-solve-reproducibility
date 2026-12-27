@@ -29,3 +29,4 @@ Files:
 * prove_908b_final.py — same with b symbolic; its last step (full cross-multiplication) did not finish and is not used.
 * Earlier, slower routes (prove_908b.py sympy; prove_908b_flint*.py, prove_908b_k*.py) are kept only as history;
   they did not finish (memory/time) and are not used for any claim.
+* pit_908b.py — abandoned first attempt at the last step (weight bounds without cancellation were far too large); not used.
