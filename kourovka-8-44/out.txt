@@ -1,0 +1,5 @@
+p=5 r=2: |G_p| = 60, |PSL2(Z[i])/Q_I| = 60, |PSL(2,p)| = 60
+p=13 r=5: |G_p| = 1092, |PSL2(Z[i])/Q_I| = 1092, |PSL(2,p)| = 1092
+p=17 r=4: |G_p| = 2448, |PSL2(Z[i])/Q_I| = 2448, |PSL(2,p)| = 2448
+p=29: well-defined: true, onto: true
+index 12180; abelian invariants of N: number of Z factors = 28

@@ -1,0 +1,1 @@
+admissible primes <= 1e5 NOT covered by Theorem 8.2: [(2, '1+1i'), (5, '2+1i'), (13, '3+2i'), (17, '4+1i'), (29, '5+2i')]
