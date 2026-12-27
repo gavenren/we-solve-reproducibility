@@ -1,0 +1,14 @@
+k107 (A'/A) H              N=4: mean 0.5166597856 spread 1.6e-01 | N=8: mean 0.6186137633 spread 2.2e-04
+k108 A'/(A H)              N=6: mean 3.322902816 spread 3.1e-02 | N=10: mean 1.860344403 spread 2.7e-05
+k120 sum cos alpha_1       N=3: mean -1.074299899 spread 4.4e-16 | N=4: mean 6.938893904e-17 spread 2.5e-16 | N=5: mean 1.238685456 spread 4.4e-16 | N=6: mean 2.533333333 spread 4.4e-16 | N=7: mean 3.825617103 spread 8.9e-16
+k501 A/A_K                 N=3: mean 4 spread 1.3e-15 | N=5: mean 1.558468917 spread 4.4e-16 | N=7: mean 1.192815709 spread 2.2e-16
+k502 A'/A'_K'              N=3: mean 4 spread 1.8e-15 | N=5: mean 1.514609308 spread 4.4e-16 | N=7: mean 1.197986668 spread 6.7e-16
+k503 A''/A''_K''           N=3: mean 4 spread 0.0e+00 | N=5: mean 1.667831113 spread 1.3e-15 | N=7: mean 1.19120919 spread 4.4e-16
+k701 A/A_ev                N=5: mean -7.084003199 spread 3.6e-15 | N=6: mean -5.76 spread 3.6e-15 | N=7: mean -5.141696023 spread 1.8e-15 | N=8: mean -4.791180706 spread 5.3e-15
+k702 A'/A'_ev              N=5: mean -33.51858335 spread 6.4e-14 | N=6: mean -13.44 spread 2.1e-14 | N=7: mean -8.947451564 spread 1.2e-14 | N=8: mean -7.121348904 spread 1.1e-14
+k703 A''/A''_ev            N=5: mean -2.813742488 spread 5.8e-15 | N=6: mean -3.096576 spread 4.0e-15 | N=7: mean -3.285937302 spread 2.7e-15 | N=8: mean -3.413893267 spread 8.4e-15
+k803 sum cos theta^dag_1   N=3: mean 1.074299899 spread 2.2e-16 | N=5: mean -0.4221357471 spread 1.9e-15 | N=6: mean -1.466666667 spread 1.3e-15 | N=7: mean -2.608649141 spread 1.8e-15 | N=8: mean -3.797912638 spread 1.3e-15
+k807 A A^otimes            N=4: mean 1.917159763 spread 8.9e-16 | N=6: mean 8.128512 spread 1.8e-15 | N=8: mean 12.75202429 spread 5.3e-15
+k808 A/A^otimes            N=3: mean 22.05924953 spread 1.1e-14 | N=5: mean 2.416737798 spread 1.3e-15 | N=7: mean 1.544083366 spread 1.3e-15
+k809 A' A'^ominus          N=4: mean 9 spread 5.3e-15 | N=6: mean 15.12 spread 5.3e-15 | N=8: mean 17.89664995 spread 1.1e-14
+k810 A'/A'^ominus          N=3: mean 22.05924953 spread 7.1e-15 | N=5: mean 2.416737798 spread 8.9e-16 | N=7: mean 1.544083366 spread 4.4e-16

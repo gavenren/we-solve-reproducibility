@@ -1,0 +1,39 @@
+N=3 rec (A'/A) prod sin(th/2)      mean 0.5 spread 5.0e-16
+N=3 (A'/A) prod sin(th'/2)         mean 0.6368179272 spread 2.5e-02
+N=3 (A'/A) prod cos(th'/2)         mean 3.494297427 spread 2.4e-02
+N=3 (A'/A) prod cos(th/2)          mean 3.228146099 spread 1.5e-01
+N=3 (A'/A)/prod sin(th/2)          mean 60.82631124 spread 6.4e-14
+N=3 prod sin(th/2) alone           mean 0.09066491574 spread 6.9e-17
+N=3 A'/A alone                     mean 5.514812383 spread 3.6e-15
+N=4 rec (A'/A) prod sin(th/2)      mean 0.5166597856 spread 1.6e-01
+N=4 (A'/A) prod sin(th'/2)         mean 0.5496625693 spread 8.6e-02
+N=4 (A'/A) prod cos(th'/2)         mean 0.5496625693 spread 8.6e-02
+N=4 (A'/A) prod cos(th/2)          mean 0.5166597856 spread 1.6e-01
+N=4 (A'/A)/prod sin(th/2)          mean 9.388888889 spread 7.1e-15
+N=4 prod sin(th/2) alone           mean 0.2341757692 spread 3.7e-02
+N=4 A'/A alone                     mean 2.198650277 spread 3.4e-01
+N=6 rec (A'/A) prod sin(th/2)      mean 0.56 spread 2.2e-16
+N=6 (A'/A) prod sin(th'/2)         mean 0.571608916 spread 2.2e-03
+N=6 (A'/A) prod cos(th'/2)         mean 0.02088146239 spread 1.5e-05
+N=6 (A'/A) prod cos(th/2)          mean 0.01964330446 spread 9.2e-05
+N=6 (A'/A)/prod sin(th/2)          mean 3.322902816 spread 3.1e-02
+N=6 prod sin(th/2) alone           mean 0.4105230313 spread 1.9e-03
+N=6 A'/A alone                     mean 1.364118365 spread 6.4e-03
+N=8 rec (A'/A) prod sin(th/2)      mean 0.6186137633 spread 2.2e-04
+N=8 (A'/A) prod sin(th'/2)         mean 0.6237113436 spread 1.3e-04
+N=8 (A'/A) prod cos(th'/2)         mean 0.0005194400279 spread 7.7e-08
+N=8 (A'/A) prod cos(th/2)          mean 0.0004951089317 spread 1.8e-07
+N=8 (A'/A)/prod sin(th/2)          mean 2.268710731 spread 1.3e-15
+N=8 prod sin(th/2) alone           mean 0.5221799896 spread 9.4e-05
+N=8 A'/A alone                     mean 1.184675346 spread 2.1e-04
+--- larger N and a/b = 2
+N=10 rec (A'/A) prod sin(th/2)      mean 0.6658896225 spread 3.3e-16
+N=10 (A'/A)/prod sin(th/2)          mean 1.860344403 spread 2.7e-05
+N=12 rec (A'/A) prod sin(th/2)      mean 0.7035815933 spread 5.6e-07
+N=12 (A'/A)/prod sin(th/2)          mean 1.647509106 spread 6.7e-16
+a/b=2 N=4 rec (A'/A) prod sin(th/2)      mean 0.5728851001 spread 4.4e-01
+a/b=2 N=4 (A'/A)/prod sin(th/2)          mean 12.5 spread 1.1e-14
+a/b=2 N=6 rec (A'/A) prod sin(th/2)      mean 0.5555555556 spread 4.4e-16
+a/b=2 N=6 (A'/A)/prod sin(th/2)          mean 3.652277884 spread 1.6e-01
+a/b=2 N=8 rec (A'/A) prod sin(th/2)      mean 0.6128622321 spread 1.9e-03
+a/b=2 N=8 (A'/A)/prod sin(th/2)          mean 2.388798015 spread 2.7e-15
