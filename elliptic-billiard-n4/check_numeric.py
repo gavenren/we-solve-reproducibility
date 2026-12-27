@@ -36,6 +36,7 @@ def run(a, b):
             worst['min|X-F|'] = min(worst.get('min|X-F|', 9), min(np.linalg.norm(X-F[j]) for X in np.vstack([P, Pp])))
             worst['min|S|'] = min(worst.get('min|S|', 9), abs(S))
         Q = antipedal(np.array([inv(X, F[1]) for X in P]), F[1]); cs = [cosang(Q, i) for i in range(4)]
+        M = np.array([[q@q, q[0], q[1], 1] for q in Q]); worst['k812b_concyclic_det/scale'] = max(worst.get('k812b_concyclic_det/scale', 0), abs(np.linalg.det(M))/np.abs(M).max()**2)
         worst['k812b_sum'] = max(worst.get('k812b_sum', 0), abs(sum(cs)))
         worst['k812b_max(cos1*cos3,cos2*cos4)'] = max(worst.get('k812b_max(cos1*cos3,cos2*cos4)', -9), cs[0]*cs[2], cs[1]*cs[3])
     print(f"a={a}, b={b}: caustic parameter spread {np.ptp(lam):.2e}; " + ", ".join(f"{k}={v:.2e}" for k, v in worst.items()))

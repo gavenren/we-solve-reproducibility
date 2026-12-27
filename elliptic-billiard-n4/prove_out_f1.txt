@@ -1,0 +1,6 @@
+P2 on ellipse: PROVED  (0s)
+reflection law at P1 (squared form): PROVED  (0s)
+reflection law at P2 (squared form): PROVED  (0s)
+k804,b (focus f1): A*A_dagger = 4: PROVED  (0s)
+k806,b (focus f1): A'_dagger = A_dagger/2: PROVED  (140s)
+k406,b (focus f1): C0(ant(P')) = O: PROVED  (143s)

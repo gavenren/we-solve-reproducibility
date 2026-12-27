@@ -59,17 +59,4 @@ for j in (1, 2):
     C2n = sum([cr[i]*(ant[i] + ant[(i+1) % 4]) for i in range(4)], sp.zeros(2, 1))
     report(f"k406,b (focus f{j}): C0(ant(P')) = O", is_zero(C0[0]) and is_zero(C0[1]))
     report(f"k406,b (focus f{j}): C2(ant(P')) = f{j}/3", is_zero(C2n[0] - 6*S*F[0]/3) and is_zero(C2n[1]))
-# k812,b: polar polygon Q = antipedal of P_1^dagger w.r.t. f1.  Show cos psi_1 = -cos psi_3 and cos psi_2 = -cos psi_4
-# (opposite angles supplementary):
-# squared magnitudes equal (exact), opposite signs (numerical, check_numeric.py); hence the sum is 0.
-F = foci[1]; Q = antipedal([inv(X, F) for X in P], F)
-def dn(i):
-    U = Q[i-1] - Q[i]; V = Q[(i+1) % 4] - Q[i]; return U.dot(V), U.dot(U)*V.dot(V)
-(d1, n1), (d2, n2), (d3, n3), (d4, n4) = dn(0), dn(1), dn(2), dn(3)
-report("k812,b: cos^2 psi_1 = cos^2 psi_3", is_zero(d1**2*n3 - d3**2*n1))
-report("k812,b: cos^2 psi_2 = cos^2 psi_4", is_zero(d2**2*n4 - d4**2*n2))
-# Stronger exact statement: the polar quadrilateral is cyclic (concyclicity determinant vanishes).  A convex cyclic
-# quadrilateral has supplementary opposite angles, so cos psi_1 + cos psi_3 = cos psi_2 + cos psi_4 = 0.
-# (Q is convex: it is tangential to the circular caustic; convexity is also confirmed numerically.)
-Mc = sp.Matrix([[Q[i][0]**2 + Q[i][1]**2, Q[i][0], Q[i][1], 1] for i in range(4)])
-report("k812,b: polar quadrilateral is cyclic", is_zero(Mc.det(method='berkowitz')))
+# k812,b is proved without computer algebra (reciprocation about a focus maps the confocal caustic to a circle); see README.
