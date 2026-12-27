@@ -1,0 +1,20 @@
+order 8: 5 groups, nonabelian weakly ab-maximal: 2, derived lengths: 
+[ [ 2, 2 ] ]
+order 16: 14 groups, nonabelian weakly ab-maximal: 6, derived lengths: 
+[ [ 2, 6 ] ]
+order 32: 51 groups, nonabelian weakly ab-maximal: 22, derived lengths: 
+[ [ 2, 22 ] ]
+order 64: 267 groups, nonabelian weakly ab-maximal: 99, derived lengths: 
+[ [ 2, 99 ] ]
+order 27: 5 groups, nonabelian weakly ab-maximal: 2, derived lengths: 
+[ [ 2, 2 ] ]
+order 81: 15 groups, nonabelian weakly ab-maximal: 6, derived lengths: 
+[ [ 2, 6 ] ]
+order 243: 67 groups, nonabelian weakly ab-maximal: 23, derived lengths: 
+[ [ 2, 23 ] ]
+order 125: 5 groups, nonabelian weakly ab-maximal: 2, derived lengths: 
+[ [ 2, 2 ] ]
+order 625: 15 groups, nonabelian weakly ab-maximal: 6, derived lengths: 
+[ [ 2, 6 ] ]
+order 343: 5 groups, nonabelian weakly ab-maximal: 2, derived lengths: 
+[ [ 2, 2 ] ]
