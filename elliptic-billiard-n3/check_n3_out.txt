@@ -1,0 +1,22 @@
+confocal: 1.8900000000000006 1.8899999999999995
+t=0.3: side P2P3 tangency residual -5.6e-17; pedal areas -0.021149652790 -0.021149652790
+t=0.9: side P2P3 tangency residual -1.6e-16; pedal areas -0.022046977837 -0.022046977837
+t=1.4: side P2P3 tangency residual -6.2e-17; pedal areas -0.020608936810 -0.020608936810
+t=2.2: side P2P3 tangency residual 1.7e-16; pedal areas -0.021895294392 -0.021895294392
+circumcentre formula error: 5.100087019371813e-16
+circumcentre formula error: 2.2247786310271853e-16
+circumcentre formula error: 2.2591401799415137e-16
+closed form check t=0.3: direct -0.021149652790377  formula -0.021149652790377
+closed form check t=0.3: direct -0.021149652790377  formula -0.021149652790377
+closed form check t=1.1: direct -0.021332176361573  formula -0.021332176361573
+closed form check t=1.1: direct -0.021332176361573  formula -0.021332176361573
+closed form check t=2.5: direct -0.022708315972444  formula -0.022708315972444
+closed form check t=2.5: direct -0.022708315972444  formula -0.022708315972444
+lemma3 residuals: [np.float64(1.7208456881689926e-15), np.float64(1.27675647831893e-15), np.float64(-5.551115123125783e-16)]
+  pedal direct vs Lemma-3 formula: -0.021972806642311424 -0.021972806642310723
+  pedal direct vs Lemma-3 formula: -0.021972806642311493 -0.02197280664231138
+  A1dag*prod cr1, A2dag*prod cr2: 0.029989717000711284 0.029989717000712183
+lemma3 residuals: [np.float64(1.429412144204889e-15), np.float64(2.220446049250313e-16), np.float64(-2.498001805406602e-16)]
+  pedal direct vs Lemma-3 formula: -0.020782234290028442 -0.02078223429002814
+  pedal direct vs Lemma-3 formula: -0.020782234290028456 -0.020782234290028484
+  A1dag*prod cr1, A2dag*prod cr2: 0.03352424164430814 0.033524241644308686
