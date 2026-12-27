@@ -1699,5 +1699,14 @@
   "references": "E. I. Khukhro, V. D. Mazurov (eds.), *The Kourovka Notebook*, arXiv:1401.0300.\nThe GAP Group, GAP 4.12, with the SmallGrp library of H. U. Besche, B. Eick and E. A. O'Brien.\nCode: https://github.com/gavenren/we-solve-reproducibility/tree/f231e3c4cc63b7ee0303adfc466b31d4d1243fb8/kourovka-small-searches (k14_44.g, k14_44_out.txt, k14_44_1000_out.txt)",
   "llm_details": "Claude Opus 5.5 | version: claude-opus-5-5 | thinking: unknown | time: ~30 min | role: wrote and ran the GAP search, wrote this report",
   "people": "Gaven (@gavenren): requested contributions to We-Solve and authorized submission; no human mathematical verification is claimed."
+ },
+ "k1856": {
+  "prb": "prb_1ca9eac902f24e56a5a663b9b07cc752",
+  "title": "Kourovka 18.56 (Cutolo): no counterexample among all 2-groups of order 4 to 128 (exhaustive GAP search; 668 groups satisfy [H:H_G] <= 2 for all H, and each has an abelian subgroup of index exactly 4)",
+  "scope": "Computational evidence only (no proof): an exhaustive search over a stated finite range of small groups. No counterexample found.",
+  "writeup": "**What this is.** An exhaustive search of small 2-groups for a counterexample to Cutolo's question. None was found. This is evidence, not a proof.\n\n**Method.** I used GAP 4.12 and the SmallGroups library on every group of order $`2^e`$ with $`2\\le e\\le 7`$.\n- **Hypothesis.** For each conjugacy class of subgroups, test $`[H:H_G]\\le2`$ using the core $`H_G`$ (conjugate subgroups have conjugate cores, so one representative per class suffices).\n- **Conclusion.** For groups satisfying the hypothesis, look for an abelian subgroup of index exactly 4 among the subgroup class representatives.\n\n**Results.** The hypothesis holds for 668 groups of order 4 to 128 (21 up to order 16, 66 up to 32, 220 up to 64). Every one of them has an abelian subgroup of index exactly 4. Order 256 (56092 groups) was started with the cyclic-subgroup filter but was too slow to finish, so it is not covered.\n\n**Limits.** This is finite evidence only. It proves nothing about larger groups. The proposer may already have searched this range; I found no published record of such a search, but I did not search the literature exhaustively. No human has checked this report.",
+  "references": "E. I. Khukhro, V. D. Mazurov (eds.), *The Kourovka Notebook*, arXiv:1401.0300.\nThe GAP Group, GAP 4.12, with the SmallGrp library of H. U. Besche, B. Eick and E. A. O'Brien.\nCode: https://github.com/gavenren/we-solve-reproducibility/tree/e88bf7e2af0277fdde294ae8b42d756d55dd5fd5/kourovka-small-searches (k18_56.g, k18_56_out.txt)",
+  "llm_details": "Claude Opus 5.5 | version: claude-opus-5-5 | thinking: unknown | time: ~30 min | role: wrote and ran the GAP search, wrote this report",
+  "people": "Gaven (@gavenren): requested contributions to We-Solve and authorized submission; no human mathematical verification is claimed."
  }
 }
