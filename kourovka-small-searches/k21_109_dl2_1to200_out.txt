@@ -1,0 +1,16 @@
+order 100 done; dl=2 groups 820, needing Irr 375
+order 200 done; dl=2 groups 5431, needing Irr 2729
+Error, reached the pre-set memory limit
+(change it with the -o command line option) in
+  pcgs := arg[1]; at /usr/share/gap/lib/pcgsind.gi:106 called from 
+InducedPcgsByPcSequenceNC( home, cls[1].cengen 
+ ) at /usr/share/gap/lib/grppc.gi:1371 called from
+CentralizerSolvableGroup( G, GroupByGenerators( [ g ] ), g 
+ ) at /usr/share/gap/lib/grppc.gi:1397 called from
+oper( super, sub ) at /usr/share/gap/lib/domain.gd:452 called from
+Centralizer( ActingDomain( xset ), Representative( xset ) 
+ ) at /usr/share/gap/lib/clas.gi:225 called from
+Centralizer( D.classes[c2] ) at /usr/share/gap/lib/ctblgrp.gi:1718 called from
+...  at k21_109_dl2.g:18
+you can 'return;'
+[1m[34m[0m[31mReading file "k21_109_dl2.g" has been aborted.

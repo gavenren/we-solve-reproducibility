@@ -1,0 +1,7 @@
+order 2^2 done; groups satisfying hypothesis so far 2
+order 2^3 done; groups satisfying hypothesis so far 7
+order 2^4 done; groups satisfying hypothesis so far 21
+order 2^5 done; groups satisfying hypothesis so far 66
+order 2^6 done; groups satisfying hypothesis so far 220
+order 2^7 done; groups satisfying hypothesis so far 668
+DONE 2-groups of order 4..2^7 satisfying hypothesis=668

@@ -1,0 +1,16 @@
+order 544 done; dl>=3 groups tested 25, tight 0
+order 576 done; dl>=3 groups tested 1062, tight 0
+order 608 done; dl>=3 groups tested 1100, tight 1
+order 640 done; dl>=3 groups tested 1231, tight 1
+order 672 done; dl>=3 groups tested 1600, tight 1
+order 704 done; dl>=3 groups tested 1606, tight 2
+order 736 done; dl>=3 groups tested 1687, tight 2
+order 800 done; dl>=3 groups tested 1804, tight 2
+order 832 done; dl>=3 groups tested 1841, tight 2
+order 864 done; dl>=3 groups tested 3081, tight 2
+order 896 done; dl>=3 groups tested 3169, tight 2
+order 928 done; dl>=3 groups tested 3202, tight 2
+order 960 done; dl>=3 groups tested 3689, tight 2
+order 992 done; dl>=3 groups tested 3963, tight 3
+DONE orders 512..1000 except [ 512, 768 ] dl>=3 groups tested=
+3992 equality cases=3

@@ -1,0 +1,15 @@
+Syntax warning: Unbound global variable in k15_95.g:10
+      if ForAll(fpf, g -> Order(g) = p) then
+                                     ^
+degree 4 done; satisfying hypothesis so far 1
+degree 8 done; satisfying hypothesis so far 2
+degree 9 done; satisfying hypothesis so far 4
+degree 16 done; satisfying hypothesis so far 5
+degree 25 done; satisfying hypothesis so far 9
+degree 27 done; satisfying hypothesis so far 14
+Error, Range: <last> must be a small integer (not the value 'fail') in
+  NrTransitiveGroups( d ) at k15_95.g:6 called from 
+<function "unknown">( <arguments> )
+ called from read-eval loop at k15_95.g:17
+type 'quit;' to quit to outer loop
+[1m[34m[0m[31mReading file "k15_95.g" has been aborted.

@@ -1,0 +1,22 @@
+Syntax warning: Unbound global variable in k14_44.g:19
+            As := Filtered(cl, H -> Size(H) = a); Bs := Filtered(cl, H -> Size\
+(H) = n / a);
+                                              ^
+Syntax warning: Unbound global variable in k14_44.g:19
+            As := Filtered(cl, H -> Size(H) = a); Bs := Filtered(cl, H -> Size\
+(H) = n / a);
+                                                                              \
+          ^
+new max ratio 1 at [ 501, 1 ] |A|=3
+order 550 done; pairs 2384
+order 600 done; pairs 13097
+order 650 done; pairs 37130
+order 700 done; pairs 42196
+order 750 done; pairs 47288
+order 800 done; pairs 50635
+order 850 done; pairs 55082
+order 900 done; pairs 81138
+order 950 done; pairs 83692
+order 1000 done; pairs 119958
+DONE orders 501..1000 except [ 512, 768 ] (A,B) pairs tested=
+119958 max k(G)/(k(A)k(B))=1
