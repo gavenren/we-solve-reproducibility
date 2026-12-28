@@ -1,0 +1,13 @@
+degree 2: H = -4*a*c + b**2 (= discriminant; negative iff p has no real zero)
+x^2+1: Z_R(p) = 0  H = -4
+deg 4: Z_R(p) = 0, Z_R(H) = 0, -H equals (3.21): True
+deg 6: Z_R(p) = 0, Z_R(H) = 0, -H equals (3.21): True
+deg 8: Z_R(p) = 0, Z_R(H) = 0, -H equals (3.21): True
+deg 10: Z_R(p) = 0, Z_R(H) = 0, -H equals (3.21): True
+deg 12: Z_R(p) = 0, Z_R(H) = 0, -H equals (3.21): True
+deg 14: Z_R(p) = 0, Z_R(H) = 0, -H equals (3.21): True
+deg 16: Z_R(p) = 0, Z_R(H) = 0, -H equals (3.21): True
+deg 18: Z_R(p) = 0, Z_R(H) = 0, -H equals (3.21): True
+deg 20: Z_R(p) = 0, Z_R(H) = 0, -H equals (3.21): True
+deg 22: Z_R(p) = 0, Z_R(H) = 0, -H equals (3.21): True
+deg 24: Z_R(p) = 0, Z_R(H) = 0, -H equals (3.21): True
