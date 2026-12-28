@@ -1,0 +1,2 @@
+n<=13: 74533 (graph, D) instances satisfying the hypotheses, all completable
+outside n>=2d+2 (D<=n-2): failures (n,d,D,#bad,#graphs): []
