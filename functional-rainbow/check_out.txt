@@ -1,5 +1,3 @@
 n=2: 9 (function, lists) pairs; obstructions 3; classification mismatches 0
 n=3: 1728 (function, lists) pairs; obstructions 12; classification mismatches 0
 n=4: 810000 (function, lists) pairs; obstructions 60; classification mismatches 0
-
-[exited with code 144]
