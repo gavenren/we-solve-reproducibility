@@ -1,0 +1,15 @@
+sqrt(2/pi) = 0.7978845608028654
+n=1 sanity: interval [-r,r] perimeter 2phi(r); r=0.01 -> 0.7978446675721643
+n=2 E_(s=0.5,R=10): P=0.705022   2phi1(s)=0.704131
+n=2 E_(s=0.5,R=100): P=0.704139   2phi1(s)=0.704131
+n=2 E_(s=0.5,R=1000): P=0.704131   2phi1(s)=0.704131
+n=2 E_(s=0.1,R=10): P=0.793945   2phi1(s)=0.793905
+n=2 E_(s=0.1,R=100): P=0.793905   2phi1(s)=0.793905
+n=2 E_(s=0.1,R=1000): P=0.793905   2phi1(s)=0.793905
+n=2 E_(s=0.01,R=10): P=0.797845   2phi1(s)=0.797845
+n=2 E_(s=0.01,R=100): P=0.797845   2phi1(s)=0.797845
+n=2 E_(s=0.01,R=1000): P=0.797845   2phi1(s)=0.797845
+n=3 E_(0.01,50,50): P=0.797845
+n=2 ball radius 1: 0.6065306597126334  exact e^{-1/2}= 0.6065306597126334
+n=2: best found 0.797884561, minus sqrt(2/pi) = 1.62e-10 (double-precision quad; at the degenerate limit roundoff ~1e-9, see probe.py for 30-digit values)
+n=3: best found 0.642619237, minus sqrt(2/pi) = -1.55e-01 (double-precision quad; at the degenerate limit roundoff ~1e-9, see probe.py for 30-digit values)
