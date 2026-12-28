@@ -1,0 +1,8 @@
+H: F-harmonic on [-60,60]^2, sup |u - x^T M x/2| = 1/2
+K: F-harmonic on [-60,60]^2, sup |u - x^T M x/2| = 0
+J: F-harmonic on [-60,60]^2, sup |u - x^T M x/2| = 121/4
+apex representatives M(p,q,0), p=q mod 2, |p|,|q|<=6: all F-harmonic integer; max sup error 55/4
+dist((a,0),Lambda) = dist(a,2Z) on a in [-8,8] step .01: max discrepancy 0.0
+diag(0,0) feasible: True ; diag(1,-1): True ; diag(1/2,-1/2): False
+control (opposite orientation): H harmonic? False
+opposite orientation is the translate by (1,0): H(i+1,j) harmonic there? True
