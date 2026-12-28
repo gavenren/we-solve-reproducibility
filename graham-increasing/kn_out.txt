@@ -1,0 +1,8 @@
+K_3: min over labellings of max_v t(v) = 2; min S-|E| = 2
+K_4: min over labellings of max_v t(v) = 2; min S-|E| = 2
+K_5: min over labellings of max_v t(v) = 3; min S-|E| = 4
+graphs 3, labellings 3629526, minimum of S - |E| over everything = 2
+
+real	0m2.489s
+user	0m2.483s
+sys	0m0.000s

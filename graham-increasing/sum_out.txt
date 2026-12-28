@@ -1,0 +1,10 @@
+m=1: graphs 1, labellings 1, minimum of S - |E| over everything = 1
+m=2: graphs 1, labellings 2, minimum of S - |E| over everything = 2
+m=3: graphs 3, labellings 18, minimum of S - |E| over everything = 2
+m=4: graphs 5, labellings 120, minimum of S - |E| over everything = 3
+m=5: graphs 12, labellings 1440, minimum of S - |E| over everything = 3
+m=6: graphs 30, labellings 21600, minimum of S - |E| over everything = 2
+m=7: graphs 79, labellings 398160, minimum of S - |E| over everything = 4
+m=8: graphs 227, labellings 9152640, minimum of S - |E| over everything = 4
+m=9: graphs 710, labellings 257644800, minimum of S - |E| over everything = 4
+done

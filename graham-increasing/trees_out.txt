@@ -1,0 +1,9 @@
+trees m=1: graphs 1, labellings 1, minimum of S - |E| over everything = 1
+trees m=2: graphs 1, labellings 2, minimum of S - |E| over everything = 2
+trees m=3: graphs 2, labellings 12, minimum of S - |E| over everything = 3
+trees m=4: graphs 3, labellings 72, minimum of S - |E| over everything = 4
+trees m=5: graphs 6, labellings 720, minimum of S - |E| over everything = 5
+trees m=6: graphs 11, labellings 7920, minimum of S - |E| over everything = 6
+trees m=7: graphs 23, labellings 115920, minimum of S - |E| over everything = 7
+trees m=8: graphs 47, labellings 1895040, minimum of S - |E| over everything = 8
+trees m=9: graphs 106, labellings 38465280, minimum of S - |E| over everything = 9
