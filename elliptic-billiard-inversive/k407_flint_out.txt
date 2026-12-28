@@ -1,0 +1,2 @@
+Wx : nonzero principal powers at Q+: [] | precision K = 3
+Wy : nonzero principal powers at Q+: [] | precision K = 3

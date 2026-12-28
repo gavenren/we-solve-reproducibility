@@ -1,0 +1,6 @@
+k405 control (wrong neighbours) gives equality: [False, False]
+k405: c_j = c_{j+N/2} at zeros of p_j + q: [True, True]
+k407 (B): a_i = a_{i+1} at zeros of t_i + t_{i+1}: [True, True]
+k407 (A): e_j = e_{j+N/2} at zeros of t_j^2 + q: [True, True]
+control (wrong neighbours) gives equality: [False, False]
+ALL OK: True

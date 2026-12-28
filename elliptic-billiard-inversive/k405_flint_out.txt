@@ -1,0 +1,2 @@
+Vx : nonzero principal powers at Q+: [] | precision K = 5
+Vy : nonzero principal powers at Q+: [] | precision K = 5
