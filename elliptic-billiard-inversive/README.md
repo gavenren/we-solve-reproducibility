@@ -28,3 +28,8 @@ H = sum (t_{i-1}+t_{i+1})(t_i+t_{i+2})(t_i+t_{i+1}), and A_dagger = (1/2) sum h_
 h_i = r - l (t_i t_{i+1} - c)/(2dr) (pedal of the polar polygon at the focus = limiting point), and that H/sum t and
 A_dagger/S are constant. `k81x_poles.py`: symbolic check (n = 3..12) of the pole condition at Q+ of Tran's elliptic
 curve (t_0-degree <= 2, and the t_0^2 coefficient vanishes when t_{-j} = -t_j), which gives F = lambda S.
+
+## k601, k602, k903a
+`k601_k602_k903_check.py`: k602 holds identically (product of focal distances to a tangent of the caustic is B);
+k601 and k903a are constant for odd N, vary for even N. Proofs use Tran 2611.20477 Thm 2.7(a) (|f A_i| = mu t_i),
+Cor. 7.2(a),(d), and for k903a the result A_j^dagger = mu S_j of our k813 report.
