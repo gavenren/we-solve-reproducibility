@@ -8,3 +8,7 @@
   Orders 4..128 in `k18_56_out.txt`; order 256 in `k18_56_256.g`.
 - 15.95 `k15_95.g`: transitive p-groups of degree 4, 8, 9, 16, 25, 27 (degree 32 is not in the installed
   library, so the run stops there). 14 groups satisfy the hypothesis; none has exponent > p.
+- 15.3 `k15_3.g`: solvable groups with two faithful nonlinear irreducible characters whose product is
+  irreducible. Complete for orders <= 500 (`k15_3_out.txt`; the run was stopped during order 576):
+  8371 groups with a faithful nonlinear irreducible character, no example. `k15_3_control.g`: the same
+  test finds Isaacs's example in SL(2,5) and nothing in SL(2,3).

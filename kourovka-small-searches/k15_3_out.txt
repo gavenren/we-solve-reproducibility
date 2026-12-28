@@ -1,0 +1,6 @@
+order 100 done; groups with a faithful nonlinear irreducible: 408
+order 200 done; groups with a faithful nonlinear irreducible: 1543
+order 300 done; groups with a faithful nonlinear irreducible: 3792
+order 400 done; groups with a faithful nonlinear irreducible: 6536
+order 500 done; groups with a faithful nonlinear irreducible: 8371
+(run stopped by hand during order 576; orders 1..500 are complete)
