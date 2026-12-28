@@ -1,0 +1,17 @@
+rows per spin: [10, 19, 14, 4]  eigenvalues with multiplicity: 165
+all window moduli in (q,1): True
+retained order 4 lower 103.094125 (>= 103.094: True)
+retained order 6 upper 82.300452 (<= 82.301: True)
+retained order 8 lower 66.163082 (>= 66.163: True)
+U >= 1630 - S4: True  L <= 557 - S6: True  V >= 265 - S8: True
+0<a<y: True  alpha,beta>0: True
+two-atom moments equal (U,L,V): True True True
+k=7: bound / q^18 = 552.944208  (< 553: True)
+k=13/2: bound / q^17 = 553.617413  (> 553: True)
+   exact: rhs>0 and alpha^2 a^13 > rhs^2: True
+retained W sums by spin: [2.403866, 13.350493, 13.930078, 4.662582]  exceed 2.40386, 13.35049, 13.93007, 4.66258: True
+omitted W bound 62.521750 < 552 W(q) + W(r) = 62.521782: True
+sum of the four spin constants = 34.347: True
+convexity threshold 4 + 2r^2/(r^2-b0) + 4r^2/(2r^2-b0) = 10.951028 (< 11: True)
+p=166: 1630 r^162 < 1e-14 q^166: True
+W increasing above sqrt(b0) and r^2 > b0: True
