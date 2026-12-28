@@ -21,3 +21,10 @@ Orbits come from ../elliptic-billiard-k117-k118/check.py (caustic by bisection o
 u_i to its contact points, Sum w_i^2 = (N - Sum_i u_{i-1}.u_{i+1}) / (2 r^2), and the cosine sum is a combination of
 W, W_2, W_3 and Sum t_{i-1} t_i t_{i+1} t_{i+2} in the tangent lengths, all constant by Q. H. Tran, arXiv:2611.20477
 (Thm 2.3, Thm 2.4, Prop 7.1). Rows with tau > 1 are failed incircle fits, not data.
+
+## k813, k814 (all N, winding number one)
+`k813_k814_check.py`: checks numerically that A_pol = S = r sum t_i, A_dual = (8S/k - rH/k^2)/(8r^2) with
+H = sum (t_{i-1}+t_{i+1})(t_i+t_{i+2})(t_i+t_{i+1}), and A_dagger = (1/2) sum h_i h_{i+1} r (t_i+t_{i+2})/k with
+h_i = r - l (t_i t_{i+1} - c)/(2dr) (pedal of the polar polygon at the focus = limiting point), and that H/sum t and
+A_dagger/S are constant. `k81x_poles.py`: symbolic check (n = 3..12) of the pole condition at Q+ of Tran's elliptic
+curve (t_0-degree <= 2, and the t_0^2 coefficient vanishes when t_{-j} = -t_j), which gives F = lambda S.

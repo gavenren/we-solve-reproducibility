@@ -1,0 +1,10 @@
+3 H: deg_t0=2, C2(Q+)=0; F813: deg_t0=2, C2(Q+)=0
+4 H: deg_t0=2, C2(Q+)=0; F813: deg_t0=2, C2(Q+)=0
+5 H: deg_t0=2, C2(Q+)=0; F813: deg_t0=2, C2(Q+)=0
+6 H: deg_t0=2, C2(Q+)=0; F813: deg_t0=2, C2(Q+)=0
+7 H: deg_t0=2, C2(Q+)=0; F813: deg_t0=2, C2(Q+)=0
+8 H: deg_t0=2, C2(Q+)=0; F813: deg_t0=2, C2(Q+)=0
+9 H: deg_t0=2, C2(Q+)=0; F813: deg_t0=2, C2(Q+)=0
+10 H: deg_t0=2, C2(Q+)=0; F813: deg_t0=2, C2(Q+)=0
+11 H: deg_t0=2, C2(Q+)=0; F813: deg_t0=2, C2(Q+)=0
+12 H: deg_t0=2, C2(Q+)=0; F813: deg_t0=2, C2(Q+)=0
