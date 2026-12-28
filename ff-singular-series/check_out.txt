@@ -1,0 +1,17 @@
+q=2
+  m=1: mean = 0.000000
+  m=2: mean = 0.000000
+  m=3: mean = 0.416439
+  m=4: mean = 0.624659
+  m=5: mean = 0.780823
+  m=6: mean = 0.876257
+  m=7: mean = 0.929552
+  m=8: mean = 0.960971
+q=3
+  m=1: mean = 0.264070
+  m=2: mean = 0.616162
+  m=3: mean = 0.834124
+  m=4: mean = 0.932263
+  m=5: mean = 0.973240
+  m=6: mean = 0.989716
+occupancy moment formula exact for Q in {2,3,4,5}, k<=4, a<=3: True
