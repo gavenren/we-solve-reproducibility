@@ -1,0 +1,2 @@
+principal parts: only simple poles at all 16 points m (incl. the 10-point set i,j>=0, i+j<=3)
+residue parity: res Tx, res A even in m2, res Ty odd in m2: True
