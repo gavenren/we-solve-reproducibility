@@ -1,0 +1,1 @@
+cyclic blow-ups m=3..6, layer sizes 1..3, at most 14 vertices: 1001 checked, formula mismatches 0

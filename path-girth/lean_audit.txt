@@ -1,0 +1,15 @@
+Text audit of github.com/jbrukh/thomasse-path-conjecture at add86cbb13caf44b83d9e951f3ab54f00ce28371 (codeload tarball sha256 53abc0f13a8f164e969c396e57b9fa3dceac6616f9221176a6ba1a226cf63b5f). Read as text only; NOT compiled.
+toolchain: leanprover/lean4:v4.19.0; lake packages: []
+.lean files: 32, lines: 3863
+grep sorry|admit|axiom decl|native_decide|implemented_by|extern|unsafe|macro|syntax|elab|run_cmd|#eval (excluding comments/#print axioms):
+(end grep)
+
+Public statement (lean/Thomasse/AllDegrees/GraphStatement.lean):
+theorem statement {n d : Nat} (hn : n > 0) (hd : d > 0)
+    (arc : Fin n → Fin n → Bool)
+    (loopless : ∀ x, arc x x = false)
+    (noOpposites : ∀ x y, x ≠ y → ¬ (arc x y = true ∧ arc y x = true))
+    (degree : ∀ x, d ≤ rowSum (arc x) (List.finRange n)) :
+    ∃ p : Fin (2*d+1) → Fin n,
+      (∀ i j, p i = p j → i = j) ∧
+      ∀ i : Fin (2*d), arc (p i.castSucc) (p i.succ) = true := by
