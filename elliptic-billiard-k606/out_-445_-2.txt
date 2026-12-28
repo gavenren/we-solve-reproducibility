@@ -1,0 +1,24 @@
+relation weights OK: [('S', 2, 2), ('Y', 2, 2), ('dl', 0, 0), ('c', 0, 0)]
+X-weight bound of the uncancelled numerator of lhs - rhs: Wx = 1776
+  X0=-445 checks: confocal True, P2 on E True, P2P3 tangent to caustic True
+  negative control lhs - 2 rhs nonzero: True
+  X0 = -445: lhs - rhs = 0: True  (33s)
+  X0 = -425: lhs - rhs = 0: True  (379s)
+  X0 = -400: lhs - rhs = 0: True  (809s)
+  X0 = -375: lhs - rhs = 0: True  (1226s)
+  X0 = -350: lhs - rhs = 0: True  (1636s)
+  X0 = -325: lhs - rhs = 0: True  (2050s)
+  X0 = -300: lhs - rhs = 0: True  (2451s)
+  X0 = -275: lhs - rhs = 0: True  (2846s)
+  X0 = -250: lhs - rhs = 0: True  (3243s)
+  X0 = -225: lhs - rhs = 0: True  (3632s)
+  X0 = -200: lhs - rhs = 0: True  (4019s)
+  X0 = -175: lhs - rhs = 0: True  (4397s)
+  X0 = -150: lhs - rhs = 0: True  (4759s)
+  X0 = -125: lhs - rhs = 0: True  (5111s)
+  X0 = -100: lhs - rhs = 0: True  (5452s)
+  X0 = -75: lhs - rhs = 0: True  (5772s)
+  X0 = -50: lhs - rhs = 0: True  (6079s)
+  X0 = -25: lhs - rhs = 0: True  (6362s)
+  X0 = -2: lhs - rhs = 0: True  (6556s)
+RANGE -445..-2: failures []

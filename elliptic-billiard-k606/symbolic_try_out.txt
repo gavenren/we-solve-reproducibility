@@ -1,0 +1,4 @@
+relation weights OK: [('S', 10, 10), ('Y', 0, 0), ('dl', 4, 4), ('c', 2, 2)]
+a-weight bound of the uncancelled numerator of lhs - rhs: Wa = 8816
+FLINT exception (General error):
+    Unable to allocate memory (6446768168).
