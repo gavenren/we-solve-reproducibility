@@ -1,0 +1,5 @@
+eps=0.2: 18 critical points (18 within 3*eps^2 of the origin); Morse indices {1: 7, 2: 11}; min |Hessian eigenvalue| 6.26e-03; Euler 1 - m1 + m2 - 5 = 0
+eps=0.15: 24 critical points (18 within 3*eps^2 of the origin); Morse indices {1: 10, 2: 14}; min |Hessian eigenvalue| 4.12e-03; Euler 1 - m1 + m2 - 5 = 0
+eps=0.1: 24 critical points (21 within 3*eps^2 of the origin); Morse indices {1: 10, 2: 14}; min |Hessian eigenvalue| 1.99e-03; Euler 1 - m1 + m2 - 5 = 0
+eps=0.07: 24 critical points (21 within 3*eps^2 of the origin); Morse indices {1: 10, 2: 14}; min |Hessian eigenvalue| 1.00e-03; Euler 1 - m1 + m2 - 5 = 0
+eps=0.05: 24 critical points (21 within 3*eps^2 of the origin); Morse indices {1: 10, 2: 14}; min |Hessian eigenvalue| 5.19e-04; Euler 1 - m1 + m2 - 5 = 0

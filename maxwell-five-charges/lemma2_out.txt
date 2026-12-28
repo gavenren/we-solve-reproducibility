@@ -1,0 +1,25 @@
+Groebner basis computed; dimension-0 check: True
+number of complex solutions: 21
+real critical points: 21
+[-0.16666667, -0.28867513, -0.52041650] Morse index 2 det 11.4258
+[-0.16666667, -0.28867513, 0.52041650] Morse index 2 det 11.4258
+[-0.16666667, 0.28867513, -0.52041650] Morse index 2 det 11.4258
+[-0.16666667, 0.28867513, 0.52041650] Morse index 2 det 11.4258
+[-0.083333333, -0.14433757, -0.38188131] Morse index 1 det -1.53809
+[-0.083333333, -0.14433757, 0.38188131] Morse index 1 det -1.53809
+[-0.083333333, 0.14433757, -0.38188131] Morse index 1 det -1.53809
+[-0.083333333, 0.14433757, 0.38188131] Morse index 1 det -1.53809
+[0, 0, 0] Morse index 1 det -0.0610352
+[0, 0, -0.32274861] Morse index 2 det 0.488281
+[0, 0, 0.32274861] Morse index 2 det 0.488281
+[0.16666667, 0, -0.38188131] Morse index 1 det -1.53809
+[0.16666667, 0, 0.38188131] Morse index 1 det -1.53809
+[0.33333333, 0, -0.52041650] Morse index 2 det 11.4258
+[0.33333333, 0, 0.52041650] Morse index 2 det 11.4258
+[-2.4431518, 0, 0] Morse index 1 det -29391.4
+[-0.056848245, 0, 0] Morse index 2 det 0.191523
+[0.028424122, -0.049232024, 0] Morse index 2 det 0.191523
+[0.028424122, 0.049232024, 0] Morse index 2 det 0.191523
+[1.2215759, -2.1158315, 0] Morse index 1 det -29391.4
+[1.2215759, 2.1158315, 0] Morse index 1 det -29391.4
+index counts: {2: 11, 1: 10}

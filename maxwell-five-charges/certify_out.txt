@@ -1,0 +1,38 @@
+exclusion radii: [np.float64(0.5019912872749884), np.float64(0.5019912872749884), np.float64(0.5019912872749883), np.float64(0.014994454066170223), np.float64(0.014994454066170223)]
+level 10: 160 boxes pending, 0 certified, 315 processed
+level 20: 1986 boxes pending, 2 certified, 5971 processed
+level 30: 2004 boxes pending, 3 certified, 23131 processed
+level 40: 1826 boxes pending, 6 certified, 50571 processed
+level 50: 852 boxes pending, 11 certified, 63177 processed
+level 60: 652 boxes pending, 24 certified, 70515 processed
+level 70: 78 boxes pending, 24 certified, 74161 processed
+complete: True | boxes processed: 74495 | certified critical points: 24
+Morse index counts: {2: 14, 1: 10}
+  (-0.0000044380, 0.0000006181, -0.0000000058) index 1 box width 1.2e-05
+  (0.0002853645, -0.0004917820, -0.0000031476) index 2 box width 1.2e-05
+  (0.0002853645, 0.0004930183, -0.0000031476) index 2 box width 1.2e-05
+  (-0.0005724510, 0.0000006181, -0.0000031476) index 2 box width 1.2e-05
+  (0.0000013580, -0.0000027089, -0.0032140515) index 2 box width 4.6e-05
+  (0.0000013580, -0.0000027089, 0.0032203235) index 2 box width 4.6e-05
+  (-0.0008477634, 0.0014661739, 0.0038282588) index 1 box width 5.8e-06
+  (-0.0008477634, 0.0014661739, -0.0038282704) index 1 box width 5.8e-06
+  (0.0016923559, -0.0000002136, 0.0038290443) index 1 box width 2.9e-06
+  (0.0016923559, -0.0000002136, -0.0038290559) index 1 box width 2.9e-06
+  (-0.0008470389, -0.0014674329, 0.0038290443) index 1 box width 1.4e-06
+  (-0.0008470389, -0.0014674329, -0.0038290559) index 1 box width 1.4e-06
+  (-0.0016128422, 0.0027903310, 0.0051006816) index 2 box width 5.8e-06
+  (-0.0016128422, 0.0027903310, -0.0051006932) index 2 box width 5.8e-06
+  (0.0032210644, -0.0000010454, 0.0051022525) index 2 box width 5.8e-06
+  (0.0032210644, -0.0000010454, -0.0051022641) index 2 box width 5.8e-06
+  (-0.0016128422, -0.0027924218, 0.0051006816) index 2 box width 5.8e-06
+  (-0.0016128422, -0.0027924218, -0.0051006932) index 2 box width 5.8e-06
+  (0.0131468018, 0.0228739350, -0.0000848340) index 1 box width 3.7e-04
+  (0.0131468018, -0.0229059690, -0.0000848340) index 1 box width 3.7e-04
+  (-0.0265445557, 0.0000904479, -0.0000848340) index 1 box width 3.7e-04
+  (-0.2689585937, -0.0038487532, -0.0056143750) index 2 box width 1.2e-02
+  (0.1346320313, -0.2355163604, -0.0056143750) index 2 box width 1.2e-02
+  (0.1375996094, 0.2363360455, -0.0023971875) index 2 box width 5.9e-03
+
+real	0m0.728s
+user	0m1.006s
+sys	0m0.020s
