@@ -1,0 +1,6 @@
+basis size 54
+x ^ 12 in ideal
+y ^ 12 in ideal
+z ^ 12 in ideal
+w ^ 12 in ideal
+control: x^N in ideal for some N<40? False
