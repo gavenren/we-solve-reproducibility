@@ -1,0 +1,8 @@
+formula check d=2..6, a,b=1..7: 245 cases, mismatches 0
+balanced a=b equals the large-set lower bound for d=2..6, a<30: True
+n=3: min |A-A| over full-dimensional A in a 5x4 box (origin included) = 7; FHU bound 3n-3 = 6
+n=4: min |A-A| over full-dimensional A in a 5x4 box (origin included) = 9; FHU bound 3n-3 = 9
+n=5: min |A-A| over full-dimensional A in a 5x4 box (origin included) = 13; FHU bound 3n-3 = 12
+n=6: min |A-A| over full-dimensional A in a 5x4 box (origin included) = 15; FHU bound 3n-3 = 15
+n=7: min |A-A| over full-dimensional A in a 5x4 box (origin included) = 19; FHU bound 3n-3 = 18
+n=8: min |A-A| over full-dimensional A in a 5x4 box (origin included) = 21; FHU bound 3n-3 = 21
