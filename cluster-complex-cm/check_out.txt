@@ -1,0 +1,13 @@
+A_2, m=1: 5 vertices, 5 facets; (m+1)-CM: True; some (m+1)-deletion not CM (sharp): True
+A_2, m=2: 8 vertices, 12 facets; (m+1)-CM: True; some (m+1)-deletion not CM (sharp): True
+A_2, m=3: 11 vertices, 22 facets; (m+1)-CM: True; some (m+1)-deletion not CM (sharp): True
+A_2, m=4: 14 vertices, 35 facets; (m+1)-CM: True; some (m+1)-deletion not CM (sharp): True
+A_3, m=1: 9 vertices, 14 facets; (m+1)-CM: True; some (m+1)-deletion not CM (sharp): True
+A_3, m=2: 15 vertices, 55 facets; (m+1)-CM: True; some (m+1)-deletion not CM (sharp): True
+A_4, m=1: 14 vertices, 42 facets; (m+1)-CM: True; some (m+1)-deletion not CM (sharp): True
+Delta^1(A_2): 5 vertices, degrees {2}, vertex connectivity 2
+Delta^2(A_2): 8 vertices, degrees {3}, vertex connectivity 3
+Delta^3(A_2): 11 vertices, degrees {4}, vertex connectivity 4
+Delta^4(A_2): 14 vertices, degrees {5}, vertex connectivity 5
+Delta^5(A_2): 17 vertices, degrees {6}, vertex connectivity 6
+Delta^6(A_2): 20 vertices, degrees {7}, vertex connectivity 7
