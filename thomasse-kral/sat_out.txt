@@ -1,0 +1,17 @@
+n=3: arcs >= 3: UNSAT (no counterexample)  [0.0s]
+n=4: arcs >= 6: UNSAT (no counterexample)  [0.0s]
+   max arcs of a balanced oriented graph with no directed triangle on 4 vertices: 4  (n^2/3 = 5.33); example verified=True
+n=5: arcs >= 9: UNSAT (no counterexample)  [0.0s]
+   max arcs of a balanced oriented graph with no directed triangle on 5 vertices: 5  (n^2/3 = 8.33); example verified=True
+n=6: arcs >= 12: UNSAT (no counterexample)  [0.0s]
+   max arcs of a balanced oriented graph with no directed triangle on 6 vertices: 8  (n^2/3 = 12.00); example verified=True
+n=7: arcs >= 17: UNSAT (no counterexample)  [0.1s]
+   max arcs of a balanced oriented graph with no directed triangle on 7 vertices: 14  (n^2/3 = 16.33); example verified=True
+n=8: arcs >= 22: UNSAT (no counterexample)  [0.1s]
+   max arcs of a balanced oriented graph with no directed triangle on 8 vertices: 16  (n^2/3 = 21.33); example verified=True
+n=9: arcs >= 27: UNSAT (no counterexample)  [4.3s]
+   max arcs of a balanced oriented graph with no directed triangle on 9 vertices: 20  (n^2/3 = 27.00); example verified=True
+n=10: arcs >= 34: UNSAT (no counterexample)  [3.9s]
+   max arcs of a balanced oriented graph with no directed triangle on 10 vertices: 30  (n^2/3 = 33.33); example verified=True
+n=11: arcs >= 41: UNSAT (no counterexample)  [85.2s]
+(run stopped here: the n = 11 maximum-arc step-down search was still running when this file was saved)
