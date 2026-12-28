@@ -1,0 +1,5 @@
+(1),(2) envelope and ordinary-degeneracy bounds hold on 354 random k-graphs (k<=4, n<=9), all vertex subsets
+(3) extremal examples attain the envelope; K_{s+1}^(k) attains ordinary degeneracy C(s,k-1) (k<=4, s<=6)
+(4) disjoint unions: d_sk = max over components (200 random cases)
+(5) random loose forests: d_sk = k-1 (300 cases)
+control: envelope with s-1 violated by 7 extremal examples (should be > 0)
