@@ -84,3 +84,7 @@ f_1/f_2 ratios of k607-k610 equal to 1 for even N together with the central symm
 `k110_check.py` (output `k110_out.txt`): the contact-polygon area A'' in tangent lengths of the polar polygon,
 R^2-|Of_1|^2 = mu^2 q, A'' = lambda S for N = 0 mod 4, A''*S constant for N = 2 mod 4, A*A'' constant for even N, and
 the A'' function near Q+ (pole for N = 0 mod 4, zero for N = 2 mod 4).
+
+## k107 / k108 (corrected forms, #1480 / #1481)
+
+`k107_k108_check.py` (output `k107_k108_out.txt`) checks: P'_i = diag(a²/a_c², b²/b_c²) P''_i; Π sin(θ_i/2) = const · Π(t_i+t_{i+1})/Π t_i; Π(t_i+t_{i+1}) / (Σ t)² constant for even N; A'/(A Π) constant for N ≡ 0 mod 4 and A' Π / A constant for N ≡ 2 mod 4. The proof is in `../comments/k107_k108_proof.md`.
