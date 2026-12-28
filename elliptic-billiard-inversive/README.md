@@ -96,3 +96,7 @@ the A'' function near Q+ (pole for N = 0 mod 4, zero for N = 2 mod 4).
 ## k807-k810 (midpoint polygons)
 
 `k807_k810_check.py` (output `k807_k810_out.txt`) checks the Jacobi parametrization P_i = (a sn u_i, b cn u_i), P''_i = (a_c sn(u_i+δ/2), b_c cn(u_i+δ/2)) with m = c²/a_c², the midpoint-area formula S(mid W)/S(W) = 1/2 + ρ/4 for W = P and P'', A''/A = a_c b_c/(ab) for odd N, and the four record quantities.
+
+## k203b / k303b (odd N, M = O)
+
+`k203b_k303b_check.py` (output `k203b_k303b_out.txt`) checks the quarter-shift lemma G1(u) G1(u+δ/4) = const (odd N), the identities L = c G1 and L' = c' G1(·+δ/4), the Jacobi formulas for A_O and A'_O against the true pedal areas, the record quantities, and (mpmath) that α = iK'+K−δ/2 is a common zero of g(u), g(u+δ) and D1.

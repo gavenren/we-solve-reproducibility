@@ -1,0 +1,10 @@
+1.5 3 area formulas rel err 1.8e-14 | G1(u)G1(u+d/4) 1e-15 | L/G1 5e-15 | L'/G1(u+d/4) 1e-15 | k203b A A_O 5e-16 | k303b A'A'_O 9e-16 | |g(al)| 1e-15 |g(al+d)| 7e-16 |D1(al)| 3e-16
+1.5 5 area formulas rel err 4.8e-15 | G1(u)G1(u+d/4) 3e-16 | L/G1 4e-15 | L'/G1(u+d/4) 6e-16 | k203b A A_O 3e-16 | k303b A'A'_O 4e-16 | |g(al)| 1e-16 |g(al+d)| 1e-16 |D1(al)| 2e-16
+1.5 7 area formulas rel err 5.0e-15 | G1(u)G1(u+d/4) 2e-15 | L/G1 2e-15 | L'/G1(u+d/4) 9e-16 | k203b A A_O 3e-16 | k303b A'A'_O 7e-16 | |g(al)| 5e-16 |g(al+d)| 4e-16 |D1(al)| 7e-17
+1.5 9 area formulas rel err 4.2e-15 | G1(u)G1(u+d/4) 2e-15 | L/G1 1e-15 | L'/G1(u+d/4) 6e-16 | k203b A A_O 4e-16 | k303b A'A'_O 5e-16 | |g(al)| 2e-16 |g(al+d)| 2e-16 |D1(al)| 2e-18
+1.5 11 area formulas rel err 3.5e-15 | G1(u)G1(u+d/4) 2e-15 | L/G1 1e-15 | L'/G1(u+d/4) 6e-16 | k203b A A_O 4e-16 | k303b A'A'_O 3e-16 | |g(al)| 7e-18 |g(al+d)| 6e-17 |D1(al)| 4e-17
+2.3 3 area formulas rel err 1.2e-13 | G1(u)G1(u+d/4) 2e-14 | L/G1 4e-14 | L'/G1(u+d/4) 2e-14 | k203b A A_O 5e-16 | k303b A'A'_O 1e-15 | |g(al)| 8e-15 |g(al+d)| 8e-15 |D1(al)| 4e-16
+2.3 5 area formulas rel err 5.6e-15 | G1(u)G1(u+d/4) 1e-15 | L/G1 2e-15 | L'/G1(u+d/4) 1e-15 | k203b A A_O 4e-16 | k303b A'A'_O 7e-16 | |g(al)| 1e-16 |g(al+d)| 2e-17 |D1(al)| 2e-16
+2.3 7 area formulas rel err 5.4e-15 | G1(u)G1(u+d/4) 2e-15 | L/G1 8e-16 | L'/G1(u+d/4) 6e-16 | k203b A A_O 4e-16 | k303b A'A'_O 4e-16 | |g(al)| 2e-16 |g(al+d)| 2e-16 |D1(al)| 4e-18
+2.3 9 area formulas rel err 5.0e-15 | G1(u)G1(u+d/4) 9e-16 | L/G1 9e-16 | L'/G1(u+d/4) 4e-16 | k203b A A_O 3e-16 | k303b A'A'_O 5e-16 | |g(al)| 3e-16 |g(al+d)| 2e-16 |D1(al)| 1e-16
+2.3 11 area formulas rel err 6.0e-15 | G1(u)G1(u+d/4) 3e-15 | L/G1 2e-15 | L'/G1(u+d/4) 1e-15 | k203b A A_O 3e-16 | k303b A'A'_O 4e-16 | |g(al)| 1e-16 |g(al+d)| 9e-17 |D1(al)| 3e-17
