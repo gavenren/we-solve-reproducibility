@@ -1,0 +1,4 @@
+126 (p,N) cases over 18 primes in [101,3000): containers found, |X+X|+|XX| <= 4m-2 always (max ratio 0.992)
+Alon example p=10007: k=100, |A+B|+|AC| = 199+2906 = 3105 < p: True  (M(k)/k^2=0.291)
+Alon example p=100003: k=316, |A+B|+|AC| = 631+26643 = 27274 < p: True  (M(k)/k^2=0.267)
+Alon example p=1000003: k=1000, |A+B|+|AC| = 1999+248083 = 250082 < p: True  (M(k)/k^2=0.248)
