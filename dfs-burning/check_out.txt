@@ -1,0 +1,3 @@
+all labelled connected graphs on 2..5 vertices: 771 graphs, 8135 parking functions, failures: 0
+plus 360 random labelled connected graphs on 6-7 vertices; total failures: 0 []
+negative control (ascending neighbour order on K5): parking functions violating deg = g - kappa: 102
