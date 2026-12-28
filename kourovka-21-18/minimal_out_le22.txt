@@ -1,0 +1,26 @@
+SmallGroup(6,1): none
+SmallGroup(8,3): none
+SmallGroup(8,4): none
+SmallGroup(10,1): none
+SmallGroup(12,1): none
+SmallGroup(12,3): sizes (2, 2, 3), A1=(0, 2), A2=(0, 1), |<A2>|=3, A3=[0, 5, 11] (element indices in AsSSortedList)
+SmallGroup(12,4): sizes (2, 3, 2), A1=(0, 5), A2=(0, 1, 2), |<A2>|=4, A3=[0, 11] (element indices in AsSSortedList)
+SmallGroup(14,1): none
+SmallGroup(16,3): none
+SmallGroup(16,4): none
+SmallGroup(16,6): none
+SmallGroup(16,7): none
+SmallGroup(16,8): none
+SmallGroup(16,9): none
+SmallGroup(16,11): none
+SmallGroup(16,12): none
+SmallGroup(16,13): none
+SmallGroup(18,1): none
+SmallGroup(18,3): none
+SmallGroup(18,4): none
+SmallGroup(20,1): none
+SmallGroup(20,3): none
+SmallGroup(20,4): none
+SmallGroup(21,1): none
+SmallGroup(22,1): none
+SmallGroup(24,1): none

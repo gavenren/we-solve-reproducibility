@@ -1,0 +1,4 @@
+products: 24 distinct: 16 equals G: false
+products: 24 distinct: 24 equals G: true
+|A1|,|A2|,|A3| = [ 2, 4, 3 ]; |<A2>| = 6; |A2| divides |<A2>|: false
+<A2> isomorphic to S3: true

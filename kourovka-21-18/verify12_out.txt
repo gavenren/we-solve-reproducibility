@@ -1,0 +1,15 @@
+SmallGroup(12,3) = A4: |A1|,|A2|,|A3| = 
+[ 2, 2, 3 ]; products distinct and = G: true; <A2> = C3 of order 
+3; orders of A2 elements: [ 1, 3 ]
+SmallGroup(12,4) = D12: |A1|,|A2|,|A3| = 
+[ 2, 3, 2 ]; products distinct and = G: true; <A2> = C2 x C2 of order 
+4; orders of A2 elements: [ 1, 2, 2 ]
+A4 witness as permutations (via Group( 
+[ ( 1, 2, 5)( 3, 7,12)( 4,11, 9)( 6,10, 8), 
+  ( 1, 3)( 2, 6)( 4, 8)( 5, 9)( 7,11)(10,12), 
+  ( 1, 4)( 2, 7)( 3, 8)( 5,10)( 6,11)( 9,12) ] )): A1 = 
+[ (), ( 1, 3)( 2, 6)( 4, 8)( 5, 9)( 7,11)(10,12) ], A2 = 
+[ (), ( 1, 2, 5)( 3, 7,12)( 4,11, 9)( 6,10, 8) ], A3 = 
+[ (), ( 1, 6,12)( 2, 9, 8)( 3,11, 5)( 4, 7,10), 
+  ( 1,12, 6)( 2, 8, 9)( 3, 5,11)( 4,10, 7) ]
+natural A4 witness: exact = true, |<A2>| = 3
