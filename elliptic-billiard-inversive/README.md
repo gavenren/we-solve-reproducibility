@@ -92,3 +92,7 @@ the A'' function near Q+ (pole for N = 0 mod 4, zero for N = 2 mod 4).
 ## k203a, k204, k303a, k304 (pedal areas from a fixed point, even N)
 
 `k2xx_k3xx_check.py` (output `k2xx_k3xx_out.txt`) checks Steiner's pedal-area formula about the centre for P and P' (even N), the tangent-length formulas for Σ sin 2φ_i and Σ sin(φ_i+φ_{i+1}), that these sums, the focal pedal areas and the pedal areas from several fixed points are constant multiples of the focal polar area S, and the four record quantities. `k2xx_k3xx_poles.py` (output `k2xx_k3xx_poles_out.txt`) gives the Laurent expansions at Q+ (no double or triple poles).
+
+## k807-k810 (midpoint polygons)
+
+`k807_k810_check.py` (output `k807_k810_out.txt`) checks the Jacobi parametrization P_i = (a sn u_i, b cn u_i), P''_i = (a_c sn(u_i+δ/2), b_c cn(u_i+δ/2)) with m = c²/a_c², the midpoint-area formula S(mid W)/S(W) = 1/2 + ρ/4 for W = P and P'', A''/A = a_c b_c/(ab) for odd N, and the four record quantities.
