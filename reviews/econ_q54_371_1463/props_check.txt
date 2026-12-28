@@ -1,0 +1,3 @@
+Prop 1: support functions of joint-law set vs table image, 150 random cases (n=2..5, both senses): max err 7.105427357601002e-15
+Prop 2: LP min/max of E D_r vs formula (3), all r: max err 4.440892098500626e-15
+Prop 2: floor and common-uniform constructions attain all endpoints simultaneously, 300 cases n<=6: max err 7.105427357601002e-15

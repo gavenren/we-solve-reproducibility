@@ -1,0 +1,6 @@
+formula (6), 3000 random cases incl. ties and zero costs: True
+entrant two-table bounds vs LP over joint laws, 200 cases n<=4, both phi, min and max: max err 1.7763568394002505e-15
+Sec 4: robust WTP at q=0.5: 2.0 (claim 2); scenario-2 saving 8+5? -> 2.5 ... largest scenario saving claim 2.5
+Sec 4: f=1 switch point q where 5q-0.5=1: 0.3
+Sec 5: Pr(N>=2) range, marginals only [0.250000,0.750000] (claim [1/4,3/4]); with pairwise 1/4 [0.250000,0.750000] (claim 3/4-2t, t in [0,1/4])
+Sec 5 entrant example: 0.4*min(9,5) = 2.0
