@@ -1,0 +1,11 @@
+T* prime: True
+{1,2,3},{4,5,6} transitive: True True
+tr(T*) = 3
+min tr over all tournaments on 2 vertices: 2
+min tr over all tournaments on 3 vertices: 2
+min tr over all tournaments on 4 vertices: 3
+min tr over all tournaments on 5 vertices: 3
+min of x^c+y^c-(x+4y)^c on grid (x>=y>=0, step .02, <=10): -8.881784197001252e-16
+random substitution tournaments n=6..13: 300 all T*-free (brute force), exact tr >= n^c (brute-force tr agrees for n<=11)
+control: T* detected in the Paley tournament QR_7: True
+n=2..399 x5 random: min tr/n^c = 1.4838 at n = 2
