@@ -1,0 +1,10 @@
+tournaments n=2: 1; slack histogram (capped at 3) {0: 1}; violations 0
+tournaments n=3: 2; slack histogram (capped at 3) {0: 2}; violations 0
+tournaments n=4: 4; slack histogram (capped at 3) {0: 2, 1: 1, 2: 1}; violations 0
+tournaments n=5: 12; slack histogram (capped at 3) {0: 3, 1: 2, 2: 3, 3: 4}; violations 0
+tournaments n=6: 56; slack histogram (capped at 3) {0: 4, 1: 2, 2: 6, 3: 44}; violations 0
+tournaments n=7: 456; slack histogram (capped at 3) {0: 7, 1: 5, 2: 12, 3: 432}; violations 0
+tournaments n=8: 6880; slack histogram (capped at 3) {0: 7, 1: 9, 2: 15, 3: 6849}; violations 0
+tournaments n=9: 191536; slack histogram (capped at 3) {0: 25, 1: 15, 2: 90, 3: 191406}; violations 0
+tournaments n=10: 9733056; slack histogram (capped at 3) {0: 26, 1: 20, 2: 131, 3: 9732879}; violations 0
+random oriented graphs n=8..20: 260000; violations 0; min slack per n {8: 0, 9: 0, 10: 0, 11: 0, 12: 0, 13: 0, 14: 0, 15: 0, 16: 0, 17: 0, 18: 0, 19: 0, 20: 0}
