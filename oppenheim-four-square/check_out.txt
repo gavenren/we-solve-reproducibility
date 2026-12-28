@@ -1,0 +1,79 @@
+sqrt2    eps=2^- 2: N=     2  H=   1  bounds [0.70711, 2.1974]  OK  H*sqrt(eps)=0.5
+sqrt2    eps=2^- 3: N=     5  H=   2  bounds [1.118, 3.4743]  OK  H*sqrt(eps)=0.7071
+sqrt2    eps=2^- 4: N=    12  H=   3  bounds [1.7321, 5.3824]  OK  H*sqrt(eps)=0.75
+sqrt2    eps=2^- 5: N=    12  H=   3  bounds [1.7321, 5.3824]  OK  H*sqrt(eps)=0.5303
+sqrt2    eps=2^- 6: N=    29  H=   4  bounds [2.6926, 8.3673]  OK  H*sqrt(eps)=0.5
+sqrt2    eps=2^- 7: N=    70  H=   7  bounds [4.1833, 13.0]  OK  H*sqrt(eps)=0.6187
+sqrt2    eps=2^- 8: N=   169  H=  10  bounds [6.5, 20.199]  OK  H*sqrt(eps)=0.625
+sqrt2    eps=2^- 9: N=   408  H=  14  bounds [10.1, 31.385]  OK  H*sqrt(eps)=0.6187
+sqrt2    eps=2^-10: N=   408  H=  14  bounds [10.1, 31.385]  OK  H*sqrt(eps)=0.4375
+sqrt2    eps=2^-11: N=   985  H=  22  bounds [15.692, 48.765]  OK  H*sqrt(eps)=0.4861
+sqrt2    eps=2^-12: N=  2378  H=  33  bounds [24.382, 75.769]  OK  H*sqrt(eps)=0.5156
+sqrt2    eps=2^-13: N=  5741  H=  50  bounds [37.885, 117.73]  OK  H*sqrt(eps)=0.5524
+sqrt2    eps=2^-14: N= 13860  H=  75  bounds [58.864, 182.92]  OK  H*sqrt(eps)=0.5859
+sqrt3    eps=2^- 2: N=     3  H=   2  bounds [0.86603, 2.8629]  OK  H*sqrt(eps)=1.0
+sqrt3    eps=2^- 3: N=     4  H=   2  bounds [1.0, 3.3058]  OK  H*sqrt(eps)=0.7071
+sqrt3    eps=2^- 4: N=    11  H=   3  bounds [1.6583, 5.482]  OK  H*sqrt(eps)=0.75
+sqrt3    eps=2^- 5: N=    15  H=   3  bounds [1.9365, 6.4016]  OK  H*sqrt(eps)=0.5303
+sqrt3    eps=2^- 6: N=    41  H=   6  bounds [3.2016, 10.584]  OK  H*sqrt(eps)=0.75
+sqrt3    eps=2^- 7: N=    56  H=   6  bounds [3.7417, 12.369]  OK  H*sqrt(eps)=0.5303
+sqrt3    eps=2^- 8: N=   153  H=  10  bounds [6.1847, 20.445]  OK  H*sqrt(eps)=0.625
+sqrt3    eps=2^- 9: N=   209  H=  10  bounds [7.2284, 23.896]  OK  H*sqrt(eps)=0.4419
+sqrt3    eps=2^-10: N=   780  H=  21  bounds [13.964, 46.163]  OK  H*sqrt(eps)=0.6563
+sqrt3    eps=2^-11: N=   780  H=  21  bounds [13.964, 46.163]  OK  H*sqrt(eps)=0.464
+sqrt3    eps=2^-12: N=  2911  H=  36  bounds [26.977, 89.18]  OK  H*sqrt(eps)=0.5625
+sqrt3    eps=2^-13: N=  2911  H=  36  bounds [26.977, 89.18]  OK  H*sqrt(eps)=0.3977
+sqrt3    eps=2^-14: N= 10864  H=  76  bounds [52.115, 172.28]  OK  H*sqrt(eps)=0.5938
+golden   eps=2^- 2: N=     2  H=   1  bounds [0.70711, 2.2882]  OK  H*sqrt(eps)=0.5
+golden   eps=2^- 3: N=     5  H=   2  bounds [1.118, 3.618]  OK  H*sqrt(eps)=0.7071
+golden   eps=2^- 4: N=     8  H=   2  bounds [1.4142, 4.5765]  OK  H*sqrt(eps)=0.5
+golden   eps=2^- 5: N=    21  H=   4  bounds [2.2913, 7.4148]  OK  H*sqrt(eps)=0.7071
+golden   eps=2^- 6: N=    34  H=   5  bounds [2.9155, 9.4347]  OK  H*sqrt(eps)=0.625
+golden   eps=2^- 7: N=    89  H=   6  bounds [4.717, 15.265]  OK  H*sqrt(eps)=0.5303
+golden   eps=2^- 8: N=   144  H=  10  bounds [6.0, 19.416]  OK  H*sqrt(eps)=0.625
+golden   eps=2^- 9: N=   233  H=  12  bounds [7.6322, 24.698]  OK  H*sqrt(eps)=0.5303
+golden   eps=2^-10: N=   610  H=  19  bounds [12.349, 39.962]  OK  H*sqrt(eps)=0.5938
+golden   eps=2^-11: N=   987  H=  23  bounds [15.708, 50.833]  OK  H*sqrt(eps)=0.5082
+golden   eps=2^-12: N=  2584  H=  35  bounds [25.417, 82.25]  OK  H*sqrt(eps)=0.5469
+golden   eps=2^-13: N=  4181  H=  46  bounds [32.33, 104.62]  OK  H*sqrt(eps)=0.5082
+golden   eps=2^-14: N= 10946  H=  74  bounds [52.312, 169.28]  OK  H*sqrt(eps)=0.5781
+e        eps=2^- 2: N=     3  H=   2  bounds [0.86603, 3.3399]  OK  H*sqrt(eps)=1.0
+e        eps=2^- 3: N=     7  H=   3  bounds [1.3229, 5.1018]  OK  H*sqrt(eps)=1.061
+e        eps=2^- 4: N=     7  H=   3  bounds [1.3229, 5.1018]  OK  H*sqrt(eps)=0.75
+e        eps=2^- 5: N=     7  H=   3  bounds [1.3229, 5.1018]  OK  H*sqrt(eps)=0.5303
+e        eps=2^- 6: N=    32  H=   6  bounds [2.8284, 10.908]  OK  H*sqrt(eps)=0.75
+e        eps=2^- 7: N=    71  H=   8  bounds [4.2131, 16.248]  OK  H*sqrt(eps)=0.7071
+e        eps=2^- 8: N=    71  H=   8  bounds [4.2131, 16.248]  OK  H*sqrt(eps)=0.5
+e        eps=2^- 9: N=   465  H=  20  bounds [10.782, 41.581]  OK  H*sqrt(eps)=0.8839
+e        eps=2^-10: N=   536  H=  24  bounds [11.576, 44.643]  OK  H*sqrt(eps)=0.75
+e        eps=2^-11: N=  1001  H=  30  bounds [15.819, 61.008]  OK  H*sqrt(eps)=0.6629
+e        eps=2^-12: N=  1001  H=  30  bounds [15.819, 61.008]  OK  H*sqrt(eps)=0.4688
+e        eps=2^-13: N=  1001  H=  30  bounds [15.819, 61.008]  OK  H*sqrt(eps)=0.3315
+e        eps=2^-14: N=  8544  H=  83  bounds [46.217, 178.24]  OK  H*sqrt(eps)=0.6484
+pi       eps=2^- 2: N=     1  H=   1  bounds [0.5, 2.0351]  OK  H*sqrt(eps)=0.5
+pi       eps=2^- 3: N=     7  H=   3  bounds [1.3229, 5.3843]  OK  H*sqrt(eps)=1.061
+pi       eps=2^- 4: N=     7  H=   3  bounds [1.3229, 5.3843]  OK  H*sqrt(eps)=0.75
+pi       eps=2^- 5: N=     7  H=   3  bounds [1.3229, 5.3843]  OK  H*sqrt(eps)=0.5303
+pi       eps=2^- 6: N=     7  H=   3  bounds [1.3229, 5.3843]  OK  H*sqrt(eps)=0.375
+pi       eps=2^- 7: N=   113  H=  11  bounds [5.3151, 21.633]  OK  H*sqrt(eps)=0.9723
+pi       eps=2^- 8: N=   113  H=  11  bounds [5.3151, 21.633]  OK  H*sqrt(eps)=0.6875
+pi       eps=2^- 9: N=   113  H=  11  bounds [5.3151, 21.633]  OK  H*sqrt(eps)=0.4861
+pi       eps=2^-10: N=   113  H=  11  bounds [5.3151, 21.633]  OK  H*sqrt(eps)=0.3438
+pi       eps=2^-11: N=   113  H=  11  bounds [5.3151, 21.633]  OK  H*sqrt(eps)=0.2431
+pi       eps=2^-12: N=   113  H=  11  bounds [5.3151, 21.633]  OK  H*sqrt(eps)=0.1719
+pi       eps=2^-13: N=   113  H=  11  bounds [5.3151, 21.633]  OK  H*sqrt(eps)=0.1215
+pi       eps=2^-14: N=   113  H=  11  bounds [5.3151, 21.633]  OK  H*sqrt(eps)=0.08594
+1/sqrt7  eps=2^- 2: N=     2  H=   1  bounds [0.70711, 1.6601]  OK  H*sqrt(eps)=0.5
+1/sqrt7  eps=2^- 3: N=     5  H=   2  bounds [1.118, 2.6248]  OK  H*sqrt(eps)=0.7071
+1/sqrt7  eps=2^- 4: N=     8  H=   2  bounds [1.4142, 3.3202]  OK  H*sqrt(eps)=0.5
+1/sqrt7  eps=2^- 5: N=     8  H=   2  bounds [1.4142, 3.3202]  OK  H*sqrt(eps)=0.3536
+1/sqrt7  eps=2^- 6: N=    37  H=   4  bounds [3.0414, 7.1404]  OK  H*sqrt(eps)=0.5
+1/sqrt7  eps=2^- 7: N=    82  H=   5  bounds [4.5277, 10.63]  OK  H*sqrt(eps)=0.4419
+1/sqrt7  eps=2^- 8: N=   127  H=   7  bounds [5.6347, 13.229]  OK  H*sqrt(eps)=0.4375
+1/sqrt7  eps=2^- 9: N=   127  H=   7  bounds [5.6347, 13.229]  OK  H*sqrt(eps)=0.3094
+1/sqrt7  eps=2^-10: N=   590  H=  14  bounds [12.145, 28.513]  OK  H*sqrt(eps)=0.4375
+1/sqrt7  eps=2^-11: N=  1307  H=  21  bounds [18.076, 42.438]  OK  H*sqrt(eps)=0.464
+1/sqrt7  eps=2^-12: N=  2024  H=  26  bounds [22.494, 52.811]  OK  H*sqrt(eps)=0.4063
+1/sqrt7  eps=2^-13: N=  2024  H=  26  bounds [22.494, 52.811]  OK  H*sqrt(eps)=0.2873
+1/sqrt7  eps=2^-14: N=  9403  H=  51  bounds [48.485, 113.83]  OK  H*sqrt(eps)=0.3984
+78 cases, 0 violations
