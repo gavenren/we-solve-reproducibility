@@ -1,0 +1,4 @@
+|F| on oval <= 1.7e-15; min |grad F| = 1.182; min gap lambda_max - next = 0.585
+convex: all turns positive = True; min |Gamma| = 1.1903 (> 1 means it surrounds the unit circle)
+scale 1.0: max |P^4(p) - p| over 25 start points = 5.86e-15
+scale 0.97: max |P^4(p) - p| over 25 start points = 4.38e-01
