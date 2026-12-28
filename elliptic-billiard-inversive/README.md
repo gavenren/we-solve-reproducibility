@@ -14,3 +14,10 @@ Orbits come from ../elliptic-billiard-k117-k118/check.py (caustic by bisection o
 * screen_all2.py (+ _out.txt) — second batch: k107, k108, k120, k501–k503, k701–k703, k803, k807–k810. All hold except k107, k108.
 * k107_alt.py (+ _out.txt) — k107/k108 are swapped: (A'/A)·∏sin(θ_i/2) is constant for N ≡ 2 (mod 4) (and odd N), and
   (A'/A)/∏sin(θ_i/2) is constant for N ≡ 0 (mod 4); N = 4, 6, 8, 10, 12 at a/b = 1.5 and N = 4, 6, 8 at a/b = 2.
+
+## k811 (sum of squared side lengths of the dual polygon), all N, winding number one
+`k811_check.py` / `k811_check_out.txt`: numerical check of the proof's reduction. The polar polygon is bicentric
+(incircle = reciprocal of E, circumcircle = reciprocal of the caustic, both w.r.t. the focus); with unit vectors
+u_i to its contact points, Sum w_i^2 = (N - Sum_i u_{i-1}.u_{i+1}) / (2 r^2), and the cosine sum is a combination of
+W, W_2, W_3 and Sum t_{i-1} t_i t_{i+1} t_{i+2} in the tangent lengths, all constant by Q. H. Tran, arXiv:2611.20477
+(Thm 2.3, Thm 2.4, Prop 7.1). Rows with tau > 1 are failed incircle fits, not data.
