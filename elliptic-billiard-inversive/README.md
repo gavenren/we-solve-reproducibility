@@ -79,3 +79,8 @@ f_1/f_2 ratios of k607-k610 equal to 1 for even N together with the central symm
 
 ## k120 (all N)
 `k120_check.py` (output `k120_out.txt`): sum_i cos(angle P_i f_1 P_{i+1}) = N - 2W/k with W = sum t_i t_{i+1}.
+
+## k110 (even N)
+`k110_check.py` (output `k110_out.txt`): the contact-polygon area A'' in tangent lengths of the polar polygon,
+R^2-|Of_1|^2 = mu^2 q, A'' = lambda S for N = 0 mod 4, A''*S constant for N = 2 mod 4, A*A'' constant for even N, and
+the A'' function near Q+ (pole for N = 0 mod 4, zero for N = 2 mod 4).
