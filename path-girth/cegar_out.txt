@@ -11,3 +11,6 @@ UNSAT n=10 d=2 g>=3: no oriented graph with girth>=3, delta+>=2, longest path < 
 UNSAT n=7 d=3 g>=3: no oriented graph with girth>=3, delta+>=3, longest path < 6 arcs (28 iterations, 0s)
 UNSAT n=8 d=3 g>=3: no oriented graph with girth>=3, delta+>=3, longest path < 6 arcs (958 iterations, 0s)
 UNSAT n=9 d=3 g>=3: no oriented graph with girth>=3, delta+>=3, longest path < 6 arcs (2282 iterations, 13s)
+UNSAT n=7 d=3 g>=4: no oriented graph with girth>=4, delta+>=3, longest path < 9 arcs (0 iterations, 0s)
+UNSAT n=8 d=3 g>=4: no oriented graph with girth>=4, delta+>=3, longest path < 9 arcs (0 iterations, 0s)
+UNSAT n=9 d=3 g>=4: no oriented graph with girth>=4, delta+>=3, longest path < 9 arcs (0 iterations, 0s)
