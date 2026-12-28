@@ -1,0 +1,4 @@
+Thm 1 worst-case receipts, 400 random parameter sets: max |LP - formula| = 8.881784197001252e-16
+Sharpness laws I-III admissible (exact, 4 parameter sets): True
+example y=0.15: (0, 0.18749999999999997, -0.0001749999999999996)
+example y=1   : (0.001200000000000001, 0.5, 0.001200000000000001)

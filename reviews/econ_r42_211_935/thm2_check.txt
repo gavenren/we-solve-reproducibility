@@ -1,0 +1,7 @@
+15 single/pair constraints: 15
+q_A range by LP: [0.350000000000, 0.375000000000]   (claim [0.35, 0.375])
+q_B range by LP: [0.350000000000, 0.375000000000]   (claim [0.35, 0.375])
+q_D range by LP: [0.350000000000, 0.375000000000]   (claim [0.35, 0.375])
+all 8 cube corners jointly feasible (LP): True
+mixture: all 15 probabilities exact and q_X = 3/8 - s_X/4 on a 125-point grid: True
+panel realizes every decision list strictly (margin >= 1/8), m=1..7: True

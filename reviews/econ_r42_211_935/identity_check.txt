@@ -1,0 +1,1 @@
+identity X=(a-z)(p-q)+2S+H+X(1-p)(1-q) on all 16 states: True
