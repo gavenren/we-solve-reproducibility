@@ -1,0 +1,19 @@
+sympy kite term: -(x + y)*(mu**2*x**2 - 2*mu**2*x*y + mu**2*y**2 - x**2 - y**2)/(4*h*mu**2*x**2*y**2)
+1.5 3 formula rel err 1.6e-14 | A/S rel var 5.9e-01 | k805 A/A_dagger 3.899435117 rel var 5.9e-01
+1.5 4 formula rel err 2.2e-14 | A/S rel var 1.6e-01 | k805 A/A_dagger 2.071684651 rel var 1.6e-01
+1.5 5 formula rel err 9.8e-15 | A/S rel var 1.2e-02 | k805 A/A_dagger 1.400369124 rel var 1.2e-02
+1.5 6 formula rel err 1.8e-14 | A/S rel var 7.8e-16 | k805 A/A_dagger 1.08 rel var 4.1e-16
+1.5 8 formula rel err 6.2e-14 | A/S rel var 1.5e-04 | k805 A/A_dagger 0.8068402966 rel var 1.5e-04
+1.5 10 formula rel err 5.8e-14 | A/S rel var 7.7e-16 | k805 A/A_dagger 0.6956978489 rel var 4.8e-16
+1.5 12 formula rel err 7.8e-14 | A/S rel var 3.5e-07 | k805 A/A_dagger 0.6393499255 rel var 3.5e-07
+1.5 14 formula rel err 1.1e-13 | A/S rel var 5.4e-16 | k805 A/A_dagger 0.6067394551 rel var 3.7e-16
+1.5 16 formula rel err 9.3e-14 | A/S rel var 8.2e-10 | k805 A/A_dagger 0.586120621 rel var 8.2e-10
+2.3 3 formula rel err 2.6e-12 | A/S rel var 1.1e+00 | k805 A/A_dagger 10.83558237 rel var 1.1e+00
+2.3 4 formula rel err 1.2e-13 | A/S rel var 4.9e-01 | k805 A/A_dagger 3.666120057 rel var 4.9e-01
+2.3 5 formula rel err 1.5e-13 | A/S rel var 6.4e-02 | k805 A/A_dagger 1.984915199 rel var 6.4e-02
+2.3 6 formula rel err 9.1e-14 | A/S rel var 2.5e-15 | k805 A/A_dagger 1.241403938 rel var 3.6e-16
+2.3 8 formula rel err 4.6e-13 | A/S rel var 1.7e-03 | k805 A/A_dagger 0.7256521285 rel var 1.7e-03
+2.3 10 formula rel err 3.8e-13 | A/S rel var 2.4e-15 | k805 A/A_dagger 0.5479501944 rel var 1.4e-15
+2.3 12 formula rel err 6.2e-13 | A/S rel var 2.1e-05 | k805 A/A_dagger 0.4650913536 rel var 2.1e-05
+2.3 14 formula rel err 9.8e-13 | A/S rel var 7.1e-16 | k805 A/A_dagger 0.4195214415 rel var 1.2e-15
+2.3 16 formula rel err 1.9e-12 | A/S rel var 2.3e-07 | k805 A/A_dagger 0.3916377213 rel var 2.3e-07

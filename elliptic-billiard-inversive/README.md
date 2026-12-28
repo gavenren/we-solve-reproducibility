@@ -65,3 +65,8 @@ and decays like 1/t_0 for N = 0 mod 4.
 `k114_k115_check.py` (output `k114_k115_out.txt`): |P_i - f_1| = 1/(H(p_i+q)) and
 |P'_i - f_1| = 2 sqrt(t^2+r^2)/((mu^2-1)(t^2+q)) in tangent lengths of the polar polygon, the identity
 r^2 - l^2 = (mu^2-1) q (sympy), and the constancy of prod(p_i+q) (N = 2 mod 4) and prod(t_i^2+q) (N = 0 mod 4).
+
+## k805 (N = 2 mod 4)
+`k805_check.py` (output `k805_out.txt`): the billiard area as a sum of kite terms in the tangent lengths of the polar
+polygon, A = sum (x+y)((x^2+y^2) - mu^2 (x-y)^2)/(4 mu^2 h_i x^2 y^2), and the constancy of A/S and A/A^dagger for
+N = 2 mod 4 (variation for other N).
