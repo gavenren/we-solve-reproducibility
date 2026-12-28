@@ -1,0 +1,2 @@
+n=11: 32303 bipartite graphs, 17388 balanced with an edge; no safe edge: 0; unsafe edge at a degree<=2 vertex: 0; histogram of #unsafe edges {0: 7396, 1: 3549, 2: 2891, 3: 1591, 4: 1081, 5: 436, 6: 269, 7: 89, 8: 54, 9: 20, 10: 8, 11: 1, 12: 2, 14: 1}
+n=12: 251135 bipartite graphs, 92765 balanced with an edge; no safe edge: 0; unsafe edge at a degree<=2 vertex: 0; histogram of #unsafe edges {0: 26315, 1: 17495, 2: 16693, 3: 11563, 4: 9059, 5: 4979, 6: 3288, 7: 1578, 8: 963, 9: 445, 10: 225, 11: 76, 12: 53, 13: 11, 14: 13, 15: 4, 16: 3, 19: 1, 20: 1}

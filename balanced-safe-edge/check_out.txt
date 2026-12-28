@@ -1,0 +1,9 @@
+n=2: 2 bipartite graphs, 1 balanced with an edge; no safe edge: 0; unsafe edge at a degree<=2 vertex: 0; histogram of #unsafe edges {0: 1}
+n=3: 3 bipartite graphs, 2 balanced with an edge; no safe edge: 0; unsafe edge at a degree<=2 vertex: 0; histogram of #unsafe edges {0: 2}
+n=4: 7 bipartite graphs, 6 balanced with an edge; no safe edge: 0; unsafe edge at a degree<=2 vertex: 0; histogram of #unsafe edges {0: 6}
+n=5: 13 bipartite graphs, 12 balanced with an edge; no safe edge: 0; unsafe edge at a degree<=2 vertex: 0; histogram of #unsafe edges {0: 12}
+n=6: 35 bipartite graphs, 33 balanced with an edge; no safe edge: 0; unsafe edge at a degree<=2 vertex: 0; histogram of #unsafe edges {0: 32, 1: 1}
+n=7: 88 bipartite graphs, 83 balanced with an edge; no safe edge: 0; unsafe edge at a degree<=2 vertex: 0; histogram of #unsafe edges {0: 78, 1: 4, 2: 1}
+n=8: 303 bipartite graphs, 270 balanced with an edge; no safe edge: 0; unsafe edge at a degree<=2 vertex: 0; histogram of #unsafe edges {0: 229, 1: 28, 2: 10, 3: 2, 4: 1}
+n=9: 1119 bipartite graphs, 915 balanced with an edge; no safe edge: 0; unsafe edge at a degree<=2 vertex: 0; histogram of #unsafe edges {0: 673, 1: 136, 2: 73, 3: 20, 4: 11, 5: 1, 6: 1}
+n=10: 5479 bipartite graphs, 3786 balanced with an edge; no safe edge: 0; unsafe edge at a degree<=2 vertex: 0; histogram of #unsafe edges {0: 2199, 1: 725, 2: 481, 3: 202, 4: 119, 5: 32, 6: 19, 7: 4, 8: 3, 9: 2}
