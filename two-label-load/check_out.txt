@@ -1,0 +1,3 @@
+n=2: 9 assignments with no rainbow digon (= no rainbow cycle, since only digons can be rainbow with 2 labels); max total load 2; n(n-1) = 2
+n=3: 729 assignments with no rainbow digon (= no rainbow cycle, since only digons can be rainbow with 2 labels); max total load 6; n(n-1) = 6
+n=4: 531441 assignments with no rainbow digon (= no rainbow cycle, since only digons can be rainbow with 2 labels); max total load 12; n(n-1) = 12
