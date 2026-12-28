@@ -1,0 +1,3 @@
+(E) energy identities exact on 1641 (graph, config, vertex) cases
+(C) cycle games n=3..9: 840 random plays terminated within E0/(2s); max moves 160
+(K) K_{2,m}, m=3..12: borrowing at both centres then all m leaves returns to start (every move legal); total m-2>0
