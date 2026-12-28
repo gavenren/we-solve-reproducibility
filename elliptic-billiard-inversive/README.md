@@ -88,3 +88,7 @@ the A'' function near Q+ (pole for N = 0 mod 4, zero for N = 2 mod 4).
 ## k107 / k108 (corrected forms, #1480 / #1481)
 
 `k107_k108_check.py` (output `k107_k108_out.txt`) checks: P'_i = diag(a²/a_c², b²/b_c²) P''_i; Π sin(θ_i/2) = const · Π(t_i+t_{i+1})/Π t_i; Π(t_i+t_{i+1}) / (Σ t)² constant for even N; A'/(A Π) constant for N ≡ 0 mod 4 and A' Π / A constant for N ≡ 2 mod 4. The proof is in `../comments/k107_k108_proof.md`.
+
+## k203a, k204, k303a, k304 (pedal areas from a fixed point, even N)
+
+`k2xx_k3xx_check.py` (output `k2xx_k3xx_out.txt`) checks Steiner's pedal-area formula about the centre for P and P' (even N), the tangent-length formulas for Σ sin 2φ_i and Σ sin(φ_i+φ_{i+1}), that these sums, the focal pedal areas and the pedal areas from several fixed points are constant multiples of the focal polar area S, and the four record quantities. `k2xx_k3xx_poles.py` (output `k2xx_k3xx_poles_out.txt`) gives the Laurent expansions at Q+ (no double or triple poles).

@@ -1,0 +1,12 @@
+1.5 4 steiner 1.9e-15 | t-formulas 9.8e-15 | F1/S 5e+00 F2/S 5e+00 foc 4e-16 6e-16 | A_M/S 4e-16 6e-16 6e-16 6e-16 2e-16 7e-16 | k203a AA_M 3e-16 k204 A/A_M 2e-01 k303a A'A'_M 2e-01 k304 A'/A'_M 3e-16
+1.5 6 steiner 2.2e-15 | t-formulas 9.8e-15 | F1/S 2e-15 F2/S 2e-15 foc 1e-15 1e-15 | A_M/S 9e-16 9e-16 1e-15 1e-15 1e-15 1e-15 | k203a AA_M 3e-03 k204 A/A_M 2e-16 k303a A'A'_M 8e-16 k304 A'/A'_M 3e-03
+1.5 8 steiner 2.7e-15 | t-formulas 1.8e-15 | F1/S 6e-16 F2/S 6e-16 foc 5e-16 6e-16 | A_M/S 6e-16 8e-16 7e-16 7e-16 5e-16 1e-15 | k203a AA_M 4e-16 k204 A/A_M 2e-04 k303a A'A'_M 2e-04 k304 A'/A'_M 2e-16
+1.5 10 steiner 2.0e-15 | t-formulas 2.0e-14 | F1/S 1e-15 F2/S 2e-15 foc 7e-16 7e-16 | A_M/S 8e-16 8e-16 6e-16 6e-16 6e-16 1e-15 | k203a AA_M 4e-06 k204 A/A_M 1e-16 k303a A'A'_M 1e-16 k304 A'/A'_M 4e-06
+1.5 12 steiner 4.4e-15 | t-formulas 2.1e-14 | F1/S 1e-15 F2/S 1e-15 foc 5e-16 5e-16 | A_M/S 6e-16 4e-16 4e-16 7e-16 7e-16 7e-16 | k203a AA_M 6e-16 k204 A/A_M 3e-07 k303a A'A'_M 3e-07 k304 A'/A'_M 5e-16
+1.5 14 steiner 5.3e-15 | t-formulas 6.9e-14 | F1/S 8e-15 F2/S 8e-15 foc 3e-16 5e-16 | A_M/S 4e-16 3e-16 5e-16 6e-16 6e-16 8e-16 | k203a AA_M 2e-08 k204 A/A_M 4e-16 k303a A'A'_M 6e-16 k304 A'/A'_M 2e-08
+2.3 4 steiner 1.9e-15 | t-formulas 3.2e-14 | F1/S 2e+00 F2/S 2e+00 foc 5e-15 5e-15 | A_M/S 5e-15 5e-15 5e-15 5e-15 5e-15 5e-15 | k203a AA_M 5e-16 k204 A/A_M 5e-01 k303a A'A'_M 4e-01 k304 A'/A'_M 2e-16
+2.3 6 steiner 2.2e-15 | t-formulas 7.6e-14 | F1/S 1e-14 F2/S 2e-14 foc 2e-15 2e-15 | A_M/S 3e-15 2e-15 3e-15 2e-15 2e-15 2e-15 | k203a AA_M 3e-02 k204 A/A_M 2e-16 k303a A'A'_M 4e-16 k304 A'/A'_M 3e-02
+2.3 8 steiner 1.8e-15 | t-formulas 5.5e-14 | F1/S 8e-15 F2/S 4e-15 foc 2e-15 2e-15 | A_M/S 2e-15 2e-15 2e-15 2e-15 2e-15 2e-15 | k203a AA_M 5e-16 k204 A/A_M 2e-03 k303a A'A'_M 2e-03 k304 A'/A'_M 5e-16
+2.3 10 steiner 3.6e-15 | t-formulas 5.3e-14 | F1/S 8e-15 F2/S 7e-15 foc 2e-15 2e-15 | A_M/S 2e-15 2e-15 3e-15 3e-15 3e-15 3e-15 | k203a AA_M 2e-04 k204 A/A_M 3e-16 k303a A'A'_M 4e-16 k304 A'/A'_M 2e-04
+2.3 12 steiner 4.4e-15 | t-formulas 2.0e-13 | F1/S 2e-14 F2/S 2e-14 foc 2e-15 2e-15 | A_M/S 2e-15 2e-15 2e-15 2e-15 2e-15 2e-15 | k203a AA_M 5e-16 k204 A/A_M 2e-05 k303a A'A'_M 2e-05 k304 A'/A'_M 4e-16
+2.3 14 steiner 8.9e-15 | t-formulas 2.5e-13 | F1/S 3e-14 F2/S 3e-14 foc 1e-15 9e-16 | A_M/S 6e-16 5e-16 8e-16 1e-15 8e-16 9e-16 | k203a AA_M 8e-07 k204 A/A_M 3e-16 k303a A'A'_M 6e-16 k304 A'/A'_M 8e-07
