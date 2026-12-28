@@ -49,3 +49,7 @@ polygon of the bicentric polar polygon, (1/2) sum r (t_a+t_{a+1}) g(t_a) g(t_{a+
 `k803_check.py`: tangent-length formula for the cosines of the angles of P^dagger and numerical constancy (N != 4).
 `k803_poles.py`: residues at the two kinds of special points on Tran's curve vanish (odd N = 5..11; for N = 3 the
 pole at Q+ is double and is not handled by this script).
+
+## k603 (all N)
+`k603_check.py`: sum q*_1 = mu sum t_{i+1}/(h_i h_{i+1}), h_i = -(l/2dr)(p_i + q), and the identity
+D = sum t_{i+1}(t_i t_{i+2} - q)/((p_i+q)(p_{i+1}+q)) = 0, which is equivalent to sum q*_1 = sum q*_2.
