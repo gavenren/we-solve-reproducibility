@@ -1,0 +1,6 @@
+Cay(Z11,[1, 2, 4]): short cycle False, arc-maximal True, nontrivial modules 0, delta+ 3, delta- 3, 4n/15 = 2.933, n = 3k+1: False
+Cay(Z14,[1, 2, 3, 5]): short cycle False, arc-maximal True, nontrivial modules 0, delta+ 4, delta- 4, 4n/15 = 3.733, n = 3k+1: False
+Cay(Z15,[1, 2, 4, 8]): short cycle False, arc-maximal True, nontrivial modules 0, delta+ 4, delta- 4, 4n/15 = 4.000, n = 3k+1: False
+negative control (should report modules > 0):
+Cay(Z6,[1, 3, 5]): short cycle True, arc-maximal True, nontrivial modules 8, delta+ 3, delta- 3, 4n/15 = 1.600, n = 3k+1: False
+Cay(Z8,[2, 6, 1, 3]): short cycle True, arc-maximal True, nontrivial modules 0, delta+ 4, delta- 4, 4n/15 = 2.133, n = 3k+1: False
