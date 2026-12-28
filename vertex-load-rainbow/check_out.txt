@@ -1,0 +1,3 @@
+n=3, t=2: 32 load-exactly-n configurations; without rainbow cycle: 0; Hall-but-no-rainbow: 0; minimal-deficient-set claim violations: 0
+n=3, t=3: 2400 load-exactly-n configurations; without rainbow cycle: 0; Hall-but-no-rainbow: 0; minimal-deficient-set claim violations: 0
+n=4, t=2: 30375 load-exactly-n configurations; without rainbow cycle: 0; Hall-but-no-rainbow: 0; minimal-deficient-set claim violations: 0

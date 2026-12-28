@@ -1,0 +1,10 @@
+n=1: 1 oriented graphs; identity failures 0; max tau 0; n^3/15 = 0.07; (n^3-n)/15 = 0.00
+n=2: 2 oriented graphs; identity failures 0; max tau 0; n^3/15 = 0.53; (n^3-n)/15 = 0.40
+n=3: 7 oriented graphs; identity failures 0; max tau 1; n^3/15 = 1.80; (n^3-n)/15 = 1.60
+n=4: 42 oriented graphs; identity failures 0; max tau 4; n^3/15 = 4.27; (n^3-n)/15 = 4.00
+n=5: 582 oriented graphs; identity failures 0; max tau 7; n^3/15 = 8.33; (n^3-n)/15 = 8.00
+n=6: 21480 oriented graphs; identity failures 0; max tau 12; n^3/15 = 14.40; (n^3-n)/15 = 14.00
+n=7: 2142288 oriented graphs; identity failures 0; max tau 21; n^3/15 = 22.87; (n^3-n)/15 = 22.40
+construction: brute-force tau vs recurrence P(n), n <= 40: mismatches 0
+defect 0 <= Delta(n) <= (n/5) ceil(log4 n) for n <= 5000: violations 0 | max Delta/(n log4 n) = 0.2579
+powers of 4 exact (n^3-n)/15: [(4, True), (16, True), (64, True), (256, True), (1024, True), (4096, True)]
