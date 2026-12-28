@@ -1,0 +1,3 @@
+30-60-90: w/D=0.433012701892219, min margin = 3.8894e-62 at offsets/angle(deg) ((0, -1, -1), '-150.0')
+30-30-120: w/D=0.288675134594813, min margin = -3.8894e-62 at offsets/angle(deg) ((0, -1, -1), '210.0')
+29-61-90 (control, at its best width): w/D=0.432881, min margin = -0.0088577 at offsets/angle(deg) ((0, 1, 1), '29.0')

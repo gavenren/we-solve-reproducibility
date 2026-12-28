@@ -1,0 +1,9 @@
+30-60-90: best w/D=0.433013, max margin=-5.551e-16
+30-30-120: best w/D=0.288675, max margin=-4.829e-15
+30-75-75: best w/D=0.488642, max margin=+1.136e-02
+right isosceles: best w/D=0.402369, max margin=+9.763e-02
+31-59-90: best w/D=0.432880, max margin=+8.593e-03
+29-61-90: best w/D=0.432881, max margin=-8.857e-03
+31-31-118: best w/D=0.294582, max margin=+5.848e-03
+35-35-110: best w/D=0.320164, max margin=+2.994e-02
+40-50-90: best w/D=0.419483, max margin=+7.292e-02

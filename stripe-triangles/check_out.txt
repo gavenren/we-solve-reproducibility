@@ -1,0 +1,13 @@
+certificate vs dense sampling (300 random instances, all offsets): 0 cases where the 12-angle minimum exceeds the sampled minimum
+equilateral 60-60-60: avoiding widths w/D found: [0.2000,0.2150], [0.4350,0.8650]
+right isosceles 45-45-90: avoiding widths w/D found: [0.3550,0.5000]
+30-60-90: no avoiding width on the grid w/D in [0.01,2] step 0.0025
+30-30-120: no avoiding width on the grid w/D in [0.01,2] step 0.0025
+30-75-75: avoiding widths w/D found: [0.4850,0.5000]
+25-77.5-77.5: avoiding widths w/D found: [0.2125,0.2325]
+20-80-80: avoiding widths w/D found: [0.1975,0.2175]
+15-82.5-82.5: avoiding widths w/D found: [0.1300,0.1300]
+20-20-140: no avoiding width on the grid w/D in [0.01,2] step 0.0025
+10-10-160: no avoiding width on the grid w/D in [0.01,2] step 0.0025
+10-30-140: no avoiding width on the grid w/D in [0.01,2] step 0.0025
+5-87.5-87.5: no avoiding width on the grid w/D in [0.01,2] step 0.0025
