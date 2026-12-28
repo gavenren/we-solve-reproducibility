@@ -104,3 +104,7 @@ the A'' function near Q+ (pole for N = 0 mod 4, zero for N = 2 mod 4).
 ## k403a (odd N, M = O)
 
 `k403a_check.py` (output `k403a_out.txt`; uses `antipedal_helper.py`) checks A*_O / G1(u0) and A_O / G1(u0+δ/4) constant, the behaviour at the zeros of D1 (coincident vs antipodal vertices), D2(iK'−δ) = 0, and A_O A*_O constant.
+
+## k701-k703 (evolute polygons)
+
+`k701_k703_check.py` (output `k701_k703_out.txt`) checks the eccentric-angle circumcentre formula, that P' lies on the ellipse (a²/a_c, b²/b_c) with the same Jacobi parameter as P'', the identity sn(iK'+x) + i cn(iK'+x) = (1+dn x)/(k sn x), and that A_ev/A, A'_ev/A', A''_ev/A'' are constant for N = 5..12.

@@ -1,0 +1,16 @@
+circumcentre formula, 200 random triples: max rel err 5.1e-12
+1.5 5 P' on (a^2/a_c, b^2/b_c) err 6.4e-15 | A_ev/A 1e-15 | A'_ev/A' 3e-15 | A''_ev/A'' 1e-15
+1.5 6 P' on (a^2/a_c, b^2/b_c) err 4.3e-15 | A_ev/A 2e-15 | A'_ev/A' 2e-15 | A''_ev/A'' 1e-15
+1.5 7 P' on (a^2/a_c, b^2/b_c) err 9.3e-15 | A_ev/A 2e-15 | A'_ev/A' 6e-16 | A''_ev/A'' 2e-15
+1.5 8 P' on (a^2/a_c, b^2/b_c) err 4.8e-15 | A_ev/A 1e-15 | A'_ev/A' 2e-15 | A''_ev/A'' 9e-16
+1.5 9 P' on (a^2/a_c, b^2/b_c) err 7.4e-15 | A_ev/A 1e-15 | A'_ev/A' 2e-15 | A''_ev/A'' 1e-15
+1.5 10 P' on (a^2/a_c, b^2/b_c) err 3.6e-15 | A_ev/A 1e-15 | A'_ev/A' 8e-16 | A''_ev/A'' 1e-15
+1.5 12 P' on (a^2/a_c, b^2/b_c) err 1.0e-14 | A_ev/A 2e-15 | A'_ev/A' 2e-15 | A''_ev/A'' 2e-15
+2.3 5 P' on (a^2/a_c, b^2/b_c) err 8.8e-15 | A_ev/A 1e-15 | A'_ev/A' 1e-15 | A''_ev/A'' 1e-15
+2.3 6 P' on (a^2/a_c, b^2/b_c) err 1.7e-14 | A_ev/A 9e-16 | A'_ev/A' 2e-15 | A''_ev/A'' 2e-15
+2.3 7 P' on (a^2/a_c, b^2/b_c) err 1.1e-14 | A_ev/A 8e-16 | A'_ev/A' 1e-15 | A''_ev/A'' 1e-15
+2.3 8 P' on (a^2/a_c, b^2/b_c) err 5.6e-15 | A_ev/A 1e-15 | A'_ev/A' 1e-15 | A''_ev/A'' 2e-15
+2.3 9 P' on (a^2/a_c, b^2/b_c) err 8.9e-15 | A_ev/A 6e-16 | A'_ev/A' 7e-16 | A''_ev/A'' 1e-15
+2.3 10 P' on (a^2/a_c, b^2/b_c) err 6.8e-15 | A_ev/A 2e-15 | A'_ev/A' 1e-15 | A''_ev/A'' 2e-15
+2.3 12 P' on (a^2/a_c, b^2/b_c) err 2.0e-14 | A_ev/A 1e-15 | A'_ev/A' 1e-15 | A''_ev/A'' 2e-15
+sn+i cn at iK'+x vs (1+dn x)/(k sn x): 8.6e-31
