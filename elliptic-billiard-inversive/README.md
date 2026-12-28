@@ -39,3 +39,8 @@ Cor. 7.2(a),(d), and for k903a the result A_j^dagger = mu S_j of our k813 report
 polygon are G_A(t)/(2 mu^4 q^3) and G_A'(t)/(4 mu^2 (mu^2-1) q^3) in the tangent lengths t of the bicentric polar
 polygon at f_1; these odd cyclic polynomials satisfy the pole condition, so they are constant multiples of S; at f_1
 the same holds with S* (conjugate polygon = centrally reflected orbit).
+
+## k806a (all N) and k904a (odd N)
+`k806_k904_check.py`: A'_1^dagger (inversion of the outer polygon at f_1) equals the pedal area at f_1 of the contact
+polygon of the bicentric polar polygon, (1/2) sum r (t_a+t_{a+1}) g(t_a) g(t_{a+1}); it is a constant multiple of S
+(as is A_1^dagger), so A'^dagger/A^dagger is constant for all N, and A'_1^dagger A'_2^dagger ~ S S* for odd N.
