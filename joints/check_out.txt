@@ -1,0 +1,9 @@
+F_5: Vandermonde planes M=3..5: L=C(M,2) distinct lines, J=C(M,3)=L(sqrt(8L+1)-3)/6 exactly
+F_7: Vandermonde planes M=3..7: L=C(M,2) distinct lines, J=C(M,3)=L(sqrt(8L+1)-3)/6 exactly
+F_11: Vandermonde planes M=3..11: L=C(M,2) distinct lines, J=C(M,3)=L(sqrt(8L+1)-3)/6 exactly
+F_13: Vandermonde planes M=3..13: L=C(M,2) distinct lines, J=C(M,3)=L(sqrt(8L+1)-3)/6 exactly
+axis-parallel families: L=3p^2, J=p^3=pL/3 for p=5,7,11,13
+random line sets in F_5^3: 3000 trials, J <= bound always; max J/bound = 1.000
+random line sets in F_7^3: 1000 trials, J <= bound always; max J/bound = 1.000
+weighted Loomis-Whitney: 500 random weighted axis-parallel families OK
+stability lemma grid (step .01): violations 0
