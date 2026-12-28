@@ -1,0 +1,6 @@
+l=3 n=3: 2 connected graphs (geng -cq -d1); valid: 0 []
+l=3 n=4: 6 connected graphs (geng -cq -d1); valid: 1 ['C~']
+l=4 n=3: 2 connected graphs (geng -cqk -d1); valid: 0 []
+l=4 n=4: 5 connected graphs (geng -cqk -d1); valid: 0 []
+l=4 n=5: 17 connected graphs (geng -cqk -d1); valid: 0 []
+l=4 n=6: 82 connected graphs (geng -cqk -d1); valid: 1 ['E]~o']

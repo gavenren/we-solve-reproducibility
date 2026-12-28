@@ -1,0 +1,3 @@
+degrees: [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5] edges: 30
+canonical forms equal (graph is the icosahedron): True
+icosahedron passes l=5: True | passes l=6: False
