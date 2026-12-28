@@ -100,3 +100,7 @@ the A'' function near Q+ (pole for N = 0 mod 4, zero for N = 2 mod 4).
 ## k203b / k303b (odd N, M = O)
 
 `k203b_k303b_check.py` (output `k203b_k303b_out.txt`) checks the quarter-shift lemma G1(u) G1(u+δ/4) = const (odd N), the identities L = c G1 and L' = c' G1(·+δ/4), the Jacobi formulas for A_O and A'_O against the true pedal areas, the record quantities, and (mpmath) that α = iK'+K−δ/2 is a common zero of g(u), g(u+δ) and D1.
+
+## k403a (odd N, M = O)
+
+`k403a_check.py` (output `k403a_out.txt`; uses `antipedal_helper.py`) checks A*_O / G1(u0) and A_O / G1(u0+δ/4) constant, the behaviour at the zeros of D1 (coincident vs antipodal vertices), D2(iK'−δ) = 0, and A_O A*_O constant.
