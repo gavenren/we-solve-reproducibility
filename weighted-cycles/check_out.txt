@@ -1,0 +1,12 @@
+t= 2 n= 4:      7 simple cycles, costs [Fraction(2, 1)], generator sums [4]; out-weight 3; conclusion fails for k in [4/3, 2)
+t= 3 n= 6:     18 simple cycles, costs [Fraction(3, 1)], generator sums [6]; out-weight 3; conclusion fails for k in [2, 3)
+t= 4 n= 8:     47 simple cycles, costs [Fraction(4, 1)], generator sums [8]; out-weight 3; conclusion fails for k in [8/3, 4)
+t= 5 n=10:    123 simple cycles, costs [Fraction(5, 1)], generator sums [10]; out-weight 3; conclusion fails for k in [10/3, 5)
+t= 6 n=12:    322 simple cycles, costs [Fraction(6, 1)], generator sums [12]; out-weight 3; conclusion fails for k in [4, 6)
+t= 7 n=14:    843 simple cycles, costs [Fraction(7, 1)], generator sums [14]; out-weight 3; conclusion fails for k in [14/3, 7)
+t= 8 n=16:   2207 simple cycles, costs [Fraction(8, 1)], generator sums [16]; out-weight 3; conclusion fails for k in [16/3, 8)
+t= 9 n=18:   5778 simple cycles, costs [Fraction(9, 1)], generator sums [18]; out-weight 3; conclusion fails for k in [6, 9)
+t=10 n=20:  15127 simple cycles, costs [Fraction(10, 1)], generator sums [20]; out-weight 3; conclusion fails for k in [20/3, 10)
+t=11 n=22:  39603 simple cycles, costs [Fraction(11, 1)], generator sums [22]; out-weight 3; conclusion fails for k in [22/3, 11)
+t=12 n=24: 103682 simple cycles, costs [Fraction(12, 1)], generator sums [24]; out-weight 3; conclusion fails for k in [8, 12)
+sanity Z/8 with extra +3 arcs (weight 1): min cycle cost 3

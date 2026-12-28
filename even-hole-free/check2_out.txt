@@ -1,0 +1,4 @@
+graphs with an edge, n <= 9 : 288257 | even-hole-free: 21576
+rooted (G,K) instances: 491032 | divisibility checks: 21576 | transfer checks: 288257 | random list assignments: 431520
+failures: 0 []
+sharpness: d(C5) = 3
