@@ -1,0 +1,11 @@
+interval formula N<=40 mismatches: 0
+all 4095 nonempty subsets of [0,11]: A subset S(A) failures 0; Sidon with S != A: 0; C^x bound violations 0; nontrivial equality cases 0; max C/R 0.4545
+3000 random sets: bound violations 0; Sidon among them 769, with S != A: 0
+A_1 = powers of 3: |S| = 1, S == A: True, |A+A| = 1, n(n+1)/2 = 1
+A_2 = powers of 3: |S| = 2, S == A: True, |A+A| = 3, n(n+1)/2 = 3
+A_3 = powers of 3: |S| = 3, S == A: True, |A+A| = 6, n(n+1)/2 = 6
+A_4 = powers of 3: |S| = 4, S == A: True, |A+A| = 10, n(n+1)/2 = 10
+A_5 = powers of 3: |S| = 5, S == A: True, |A+A| = 15, n(n+1)/2 = 15
+A_6 = powers of 3: |S| = 6, S == A: True, |A+A| = 21, n(n+1)/2 = 21
+A_7 = powers of 3: |S| = 7, S == A: True, |A+A| = 28, n(n+1)/2 = 28
+A_8 = powers of 3: |S| = 8, S == A: True, |A+A| = 36, n(n+1)/2 = 36
