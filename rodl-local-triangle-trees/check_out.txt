@@ -1,0 +1,7 @@
+n=3: 4 graphs, K4-minor <=> tw>2 holds
+n=4: 11 graphs, K4-minor <=> tw>2 holds
+n=5: 34 graphs, K4-minor <=> tw>2 holds
+n=6: 156 graphs, K4-minor <=> tw>2 holds
+n=7: 1044 graphs, K4-minor <=> tw>2 holds
+total 1249 graphs, 756 with a K4 minor
+forests of triangle copies: 1500 induced subgraphs on <=8 vertices, 0 with treewidth > 2
