@@ -76,3 +76,6 @@ N = 2 mod 4 (variation for other N).
 constant for N = 0 mod 4, the focal pedal area a constant multiple of S for even N, pedal*antipedal (N = 0 mod 4) and
 antipedal/pedal (N = 2 mod 4) constant, the billiard-area function tending to 0 at Q+ for N = 0 mod 4, and the
 f_1/f_2 ratios of k607-k610 equal to 1 for even N together with the central symmetry of P, P', P''.
+
+## k120 (all N)
+`k120_check.py` (output `k120_out.txt`): sum_i cos(angle P_i f_1 P_{i+1}) = N - 2W/k with W = sum t_i t_{i+1}.

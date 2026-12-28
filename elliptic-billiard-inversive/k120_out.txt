@@ -1,0 +1,14 @@
+1.5 3 sum cos = -1.074299899171, variation 6.7e-16 | |sum cos - (N - 2W/k)| 2.2e-15 | |sum t^2/(t^2+r^2) - W/k| 8.9e-16
+1.5 4 sum cos = 0.000000000000, variation 6.7e-16 | |sum cos - (N - 2W/k)| 2.0e-14 | |sum t^2/(t^2+r^2) - W/k| 1.1e-14
+1.5 5 sum cos = 1.238685455643, variation 4.4e-16 | |sum cos - (N - 2W/k)| 6.9e-15 | |sum t^2/(t^2+r^2) - W/k| 3.1e-15
+1.5 6 sum cos = 2.533333333333, variation 4.4e-16 | |sum cos - (N - 2W/k)| 4.9e-15 | |sum t^2/(t^2+r^2) - W/k| 2.0e-15
+1.5 7 sum cos = 3.825617103499, variation 8.9e-16 | |sum cos - (N - 2W/k)| 4.0e-15 | |sum t^2/(t^2+r^2) - W/k| 2.2e-15
+1.5 8 sum cos = 5.093651316600, variation 1.8e-15 | |sum cos - (N - 2W/k)| 7.1e-15 | |sum t^2/(t^2+r^2) - W/k| 3.8e-15
+1.5 11 sum cos = 8.724119895125, variation 1.8e-15 | |sum cos - (N - 2W/k)| 7.1e-15 | |sum t^2/(t^2+r^2) - W/k| 3.1e-15
+2.3 3 sum cos = -1.010750333601, variation 8.9e-16 | |sum cos - (N - 2W/k)| 2.6e-13 | |sum t^2/(t^2+r^2) - W/k| 1.3e-13
+2.3 4 sum cos = 0.000000000000, variation 5.0e-16 | |sum cos - (N - 2W/k)| 6.1e-15 | |sum t^2/(t^2+r^2) - W/k| 2.9e-15
+2.3 5 sum cos = 1.093461242949, variation 6.7e-16 | |sum cos - (N - 2W/k)| 5.3e-15 | |sum t^2/(t^2+r^2) - W/k| 2.9e-15
+2.3 6 sum cos = 2.263504611331, variation 8.9e-16 | |sum cos - (N - 2W/k)| 3.6e-15 | |sum t^2/(t^2+r^2) - W/k| 2.0e-15
+2.3 7 sum cos = 3.472220894089, variation 1.3e-15 | |sum cos - (N - 2W/k)| 1.5e-14 | |sum t^2/(t^2+r^2) - W/k| 6.9e-15
+2.3 8 sum cos = 4.691154021377, variation 0.0e+00 | |sum cos - (N - 2W/k)| 8.9e-15 | |sum t^2/(t^2+r^2) - W/k| 4.9e-15
+2.3 11 sum cos = 8.288377269219, variation 0.0e+00 | |sum cos - (N - 2W/k)| 5.3e-15 | |sum t^2/(t^2+r^2) - W/k| 3.3e-15
