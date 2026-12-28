@@ -1,0 +1,10 @@
+1.5 3 Abar2/G_A ±6.4e-19  Abar'2/G_A' ±5.5e-18 | normalized 1.000000 1.000000 | mu 1.029572
+1.5 4 Abar2/G_A ±7.6e-17  Abar'2/G_A' ±2.2e-16 | normalized 1.000000 1.000000 | mu 1.201850
+1.5 5 Abar2/G_A ±4.7e-16  Abar'2/G_A' ±7.8e-16 | normalized 1.000000 1.000000 | mu 1.426067
+1.5 6 Abar2/G_A ±4.0e-15  Abar'2/G_A' ±4.7e-15 | normalized 1.000000 1.000000 | mu 1.666667
+1.5 7 Abar2/G_A ±6.3e-15  Abar'2/G_A' ±5.3e-15 | normalized 1.000000 1.000000 | mu 1.914732
+2.3 3 Abar2/G_A ±1.6e-19  Abar'2/G_A' ±1.6e-17 | normalized 1.000000 1.000000 | mu 1.004882
+2.3 4 Abar2/G_A ±7.3e-17  Abar'2/G_A' ±5.5e-16 | normalized 1.000000 1.000000 | mu 1.090429
+2.3 5 Abar2/G_A ±1.0e-15  Abar'2/G_A' ±2.7e-15 | normalized 1.000000 1.000000 | mu 1.248688
+2.3 6 Abar2/G_A ±2.4e-15  Abar'2/G_A' ±4.6e-15 | normalized 1.000000 1.000000 | mu 1.434783
+2.3 7 Abar2/G_A ±1.4e-14  Abar'2/G_A' ±1.9e-14 | normalized 1.000000 1.000000 | mu 1.633052

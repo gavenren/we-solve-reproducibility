@@ -33,3 +33,9 @@ curve (t_0-degree <= 2, and the t_0^2 coefficient vanishes when t_{-j} = -t_j), 
 `k601_k602_k903_check.py`: k602 holds identically (product of focal distances to a tangent of the caustic is B);
 k601 and k903a are constant for odd N, vary for even N. Proofs use Tran 2611.20477 Thm 2.7(a) (|f A_i| = mu t_i),
 Cor. 7.2(a),(d), and for k903a the result A_j^dagger = mu S_j of our k813 report.
+
+## k606 (all N) and k605a (odd N)
+`k605_k606_check.py`, `k605_k606_formula.py`, `k605_k606_poles.py`: the pedal areas at f_2 of P and of the outer
+polygon are G_A(t)/(2 mu^4 q^3) and G_A'(t)/(4 mu^2 (mu^2-1) q^3) in the tangent lengths t of the bicentric polar
+polygon at f_1; these odd cyclic polynomials satisfy the pole condition, so they are constant multiples of S; at f_1
+the same holds with S* (conjugate polygon = centrally reflected orbit).

@@ -1,0 +1,10 @@
+3 G_A: deg_t0=2, C2(Q+)=0; G_A': deg_t0=2, C2(Q+)=0
+4 G_A: deg_t0=2, C2(Q+)=0; G_A': deg_t0=2, C2(Q+)=0
+5 G_A: deg_t0=2, C2(Q+)=0; G_A': deg_t0=2, C2(Q+)=0
+6 G_A: deg_t0=2, C2(Q+)=0; G_A': deg_t0=2, C2(Q+)=0
+7 G_A: deg_t0=2, C2(Q+)=0; G_A': deg_t0=2, C2(Q+)=0
+8 G_A: deg_t0=2, C2(Q+)=0; G_A': deg_t0=2, C2(Q+)=0
+9 G_A: deg_t0=2, C2(Q+)=0; G_A': deg_t0=2, C2(Q+)=0
+10 G_A: deg_t0=2, C2(Q+)=0; G_A': deg_t0=2, C2(Q+)=0
+11 G_A: deg_t0=2, C2(Q+)=0; G_A': deg_t0=2, C2(Q+)=0
+12 G_A: deg_t0=2, C2(Q+)=0; G_A': deg_t0=2, C2(Q+)=0
