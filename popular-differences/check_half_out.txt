@@ -1,0 +1,19 @@
+Z/2 half threshold: 2 None
+Z/3 half threshold: 4 None
+Z/2 x Z/2 half threshold: 8 None
+Z/4 half threshold: 8 None
+Z/5 half threshold: 10 None
+Z/6 half threshold: 23 None
+Z/7 half threshold: 37 None
+Z/2 x Z/4 half threshold: 11 [(0, 0), (0, 1), (0, 3), (1, 0)] 7 [2, 4]
+Z/2 x Z/2 x Z/2 half threshold: 12 [(0, 0, 0), (0, 0, 1), (0, 1, 0), (1, 0, 0)] 7 [2, 4]
+Z/8 half threshold: 43 None
+Z/3 x Z/3 half threshold: 106 None
+Z/9 half threshold: 103 None
+Z/10 half threshold: 197 None
+Z/11 half threshold: 269 None
+Z/13 half threshold: 1311 None
+Z/15 half threshold: 3658 None
+Z/17 half threshold: 15358 None
+Z/19 half threshold: 57085 None
+Z/21 half threshold: 197485 None

@@ -1,0 +1,4 @@
+Z/2 x Z/2 -> sets with r > |A|/3: 8 None
+Z/2 x Z/4 -> sets with r > |A|/3: 11 [(0, 0), (0, 1), (0, 3), (1, 0)]
+Z/2 x Z/2 x Z/2 -> sets with r > |A|/3: 12 [(0, 0, 0), (0, 0, 1), (0, 1, 0), (1, 0, 0)]
+Z/3 x Z/3 -> sets with r > |A|/3: 176 None
