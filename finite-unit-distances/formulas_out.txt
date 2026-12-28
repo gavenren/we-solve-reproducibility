@@ -1,0 +1,15 @@
+p= 3 (p mod 4 = 3): degree ok True, common-neighbour formula ok True, line formula ok True
+p= 5 (p mod 4 = 1): degree ok True, common-neighbour formula ok True, line formula ok True
+p= 7 (p mod 4 = 3): degree ok True, common-neighbour formula ok True, line formula ok True
+p=11 (p mod 4 = 3): degree ok True, common-neighbour formula ok True, line formula ok True
+p=13 (p mod 4 = 1): degree ok True, common-neighbour formula ok True, line formula ok True
+p=17 (p mod 4 = 1): degree ok True, common-neighbour formula ok True, line formula ok True
+p=19 (p mod 4 = 3): degree ok True, common-neighbour formula ok True, line formula ok True
+p=23 (p mod 4 = 3): degree ok True, common-neighbour formula ok True, line formula ok True
+p=29 (p mod 4 = 1): degree ok True, common-neighbour formula ok True, line formula ok True
+p=31 (p mod 4 = 3): degree ok True, common-neighbour formula ok True, line formula ok True
+p=37 (p mod 4 = 1): degree ok True, common-neighbour formula ok True, line formula ok True
+p=41 (p mod 4 = 1): degree ok True, common-neighbour formula ok True, line formula ok True
+p=43 (p mod 4 = 3): degree ok True, common-neighbour formula ok True, line formula ok True
+failures: 0
+negative control (wrong formula) mismatches: 216
