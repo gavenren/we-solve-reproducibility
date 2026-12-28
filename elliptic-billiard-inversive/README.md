@@ -53,3 +53,10 @@ pole at Q+ is double and is not handled by this script).
 ## k603 (all N)
 `k603_check.py`: sum q*_1 = mu sum t_{i+1}/(h_i h_{i+1}), h_i = -(l/2dr)(p_i + q), and the identity
 D = sum t_{i+1}(t_i t_{i+2} - q)/((p_i+q)(p_{i+1}+q)) = 0, which is equivalent to sum q*_1 = sum q*_2.
+
+## k817 (N = 0 mod 4) and k818 (N = 2 mod 4)
+`k817_k818_check.py` (output `k817_k818_out.txt`): the antipedal area at f_1 equals (1/(4 r H^2)) sum F_i in the
+tangent lengths of the bicentric polar polygon (H = -l/(2dr)); t_i t_{i+N/2} = q for even N; A^dagger/S is constant;
+A_ant/S is constant for N = 2 mod 4 and A_ant*S for N = 0 mod 4 (N = 4..16); the 1/(p+q)^2 coefficient, after pairing
+index j with j+N/2, is divisible by p+q (sympy); and near Q+ (t_0 -> infinity) sum F grows like t_0 for N = 2 mod 4
+and decays like 1/t_0 for N = 0 mod 4.
