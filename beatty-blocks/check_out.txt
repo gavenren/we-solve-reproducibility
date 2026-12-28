@@ -1,0 +1,4 @@
+all words up to length 14 x q in {1,2,3}: 98301 cases, criterion == balance; realisation exact
+smallest k with a two-gap-value non-block: 5 word (0, 0, 1, 1)
+{0,1,2,4,6} interval: None
+balanced words to length 30 : 25005 all realised; Mignosi count formula matches: True
