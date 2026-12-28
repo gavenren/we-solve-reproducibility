@@ -1,0 +1,5 @@
+k=5: no witness (exhaustive, 2 search nodes)
+k=6: no witness (exhaustive, 6 search nodes)
+k=7: no witness (exhaustive, 127 search nodes)
+k=8: no witness (exhaustive, 4552 search nodes)
+k=9: WITNESS E=[(0, 1, 2), (2, 5, 7), (1, 5, 8), (1, 2, 4), (2, 4, 6), (1, 4, 7), (0, 4, 8), (2, 6, 8), (1, 3, 6), (2, 3, 4), (4, 5, 6)], realisation [-0.  2.  4.  5.  6.  7.  8. 10. 12.]

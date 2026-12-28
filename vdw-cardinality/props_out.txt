@@ -1,0 +1,2 @@
+S=[0, 1, 2, 3, 4, 5, 6, 7, 8]: #3-APs=16, non-2-colourable=True, minimal=True, two APs meeting only at v for all v=True, >=4 APs=True
+S=[0, 2, 4, 5, 6, 7, 8, 10, 12]: #3-APs=16, non-2-colourable=True, minimal=True, two APs meeting only at v for all v=True, >=4 APs=True
