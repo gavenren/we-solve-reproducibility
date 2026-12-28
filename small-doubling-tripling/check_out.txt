@@ -1,0 +1,15 @@
+S3 (order 6), |A|<=6: strict-threshold sets 45 all OK; Petridis subsets 63 all OK (max |X^3|/(K^2|X|) = 1); |A^2|=2|A| with A^-1A != AA^-1: 18
+D4 (order 8), |A|<=6: strict-threshold sets 174 all OK; Petridis subsets 246 all OK (max |X^3|/(K^2|X|) = 1); |A^2|=2|A| with A^-1A != AA^-1: 56
+D5 (order 10), |A|<=6: strict-threshold sets 337 all OK; Petridis subsets 847 all OK (max |X^3|/(K^2|X|) = 1); |A^2|=2|A| with A^-1A != AA^-1: 200
+A4 (order 12), |A|<=6: strict-threshold sets 109 all OK; Petridis subsets 2509 all OK (max |X^3|/(K^2|X|) = 1); |A^2|=2|A| with A^-1A != AA^-1: 240
+D6 (order 12), |A|<=6: strict-threshold sets 427 all OK; Petridis subsets 2509 all OK (max |X^3|/(K^2|X|) = 1); |A^2|=2|A| with A^-1A != AA^-1: 498
+Q8 (order 8), |A|<=6: strict-threshold sets 174 all OK; Petridis subsets 246 all OK (max |X^3|/(K^2|X|) = 1); |A^2|=2|A| with A^-1A != AA^-1: 0
+S4 (order 24), |A|<=6: strict-threshold sets 714 all OK; Petridis subsets 190050 all OK (max |X^3|/(K^2|X|) = 1); |A^2|=2|A| with A^-1A != AA^-1: 792
+S3 nonabelian: True involutions: 3
+D4 nonabelian: True involutions: 5
+D5 nonabelian: True involutions: 5
+A4 nonabelian: True involutions: 3
+D6 nonabelian: True involutions: 7
+Q8 nonabelian: True involutions: 1
+S4 nonabelian: True involutions: 9
+S3 sharpness example (elements as permutations of 0,1,2): [(0, 2, 1), (1, 2, 0)]
