@@ -1,0 +1,8 @@
+n=1: 1 partitions; (a) True  (b) bijection True  (c) P=p iff interval blocks True
+n=2: 2 partitions; (a) True  (b) bijection True  (c) P=p iff interval blocks True
+n=3: 5 partitions; (a) True  (b) bijection True  (c) P=p iff interval blocks True
+n=4: 15 partitions; (a) True  (b) bijection True  (c) P=p iff interval blocks True
+n=5: 52 partitions; (a) True  (b) bijection True  (c) P=p iff interval blocks True
+n=6: 203 partitions; (a) True  (b) bijection True  (c) P=p iff interval blocks True
+n=7: 877 partitions; (a) True  (b) bijection True  (c) P=p iff interval blocks True
+n=8: 4140 partitions; (a) True  (b) bijection True  (c) P=p iff interval blocks True
