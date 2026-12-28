@@ -1,0 +1,4 @@
+exact basis on [0,4^10): OK; |A cap [0,4^10)| = 2047
+B(x)/sqrt(x) range on sampled x in [4,4^10): 1.9912 2.5948
+pairing bound B(x)(B(x)+1)/2 >= x+1: OK on base-4 basis and 2000 random bases
+thinning: |F| = 501 removed (first [2, 4, 6, 8, 10, 12] ...); A\F fails at no n in [2 f_1, 2e5)
