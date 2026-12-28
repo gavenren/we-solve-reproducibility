@@ -1,0 +1,14 @@
+1.5 4 sum cos 0.436729444398  spread 8.3e-01 | r=1 model err 3.8e-15
+1.5 6 sum cos -1.466666666667  spread 1.1e-15 | r=1 model err 4.0e-15
+1.5 8 sum cos -3.797912637840  spread 1.3e-15 | r=1 model err 1.6e-14
+1.5 10 sum cos -6.215657055362  spread 2.7e-15 | r=1 model err 1.8e-14
+1.5 12 sum cos -8.611646987301  spread 3.6e-15 | r=1 model err 3.7e-14
+1.5 14 sum cos -10.957939013910  spread 3.6e-15 | r=1 model err 6.0e-14
+1.5 16 sum cos -13.253132586993  spread 3.6e-15 | r=1 model err 4.8e-14
+2.3 4 sum cos 1.136480819373  spread 2.0e+00 | r=1 model err 2.4e-14
+2.3 6 sum cos -0.345191040843  spread 4.4e-15 | r=1 model err 1.0e-14
+2.3 8 sum cos -2.533638264505  spread 4.4e-15 | r=1 model err 2.2e-14
+2.3 10 sum cos -4.898696668441  spread 3.6e-15 | r=1 model err 4.1e-14
+2.3 12 sum cos -7.304899706891  spread 2.7e-15 | r=1 model err 9.7e-14
+2.3 14 sum cos -9.696680808108  spread 3.6e-15 | r=1 model err 1.1e-13
+2.3 16 sum cos -12.053599424498  spread 5.3e-15 | r=1 model err 1.6e-13

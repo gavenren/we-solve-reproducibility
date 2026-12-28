@@ -1,0 +1,1 @@
+F: nonzero principal powers at Q+: [] | precision K = 5
