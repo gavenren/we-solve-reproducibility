@@ -59,8 +59,10 @@ for P, m in tests:
     B = {1: 40, 2: 14, 3: 8}[m]
     bad, nz, nl = check(P, m, B); tot_bad += bad; tot_zero += nz; withsol += nz > 0
 print(f"{len(tests)} polynomials, box sizes 41 / 15^2 / 9^3: mismatches = {tot_bad}; zeros found by brute force = {tot_zero} (in {withsol} polynomials)")
-# negative control: drop the minimality constraints L_i = L_j <= L_k (keep only L_i = L_j); the test must catch it
+# (a) dropping the minimality inequalities L_i <= L_k keeps the answer exact: they only prune branches
 _holds = holds
 def holds(cons, n): return _holds([c for c in cons if c[0] == 'eq'], n)
-cb = sum(check(P, m, {1: 40, 2: 14, 3: 8}[m])[0] for P, m in tests)
-print("negative control (minimality constraints dropped): mismatches =", cb)
+print("variant without minimality inequalities: mismatches =", sum(check(P, m, {1: 40, 2: 14, 3: 8}[m])[0] for P, m in tests))
+# (b) negative control: also drop the pairing equalities L_i = L_j; the test must catch this
+def holds(cons, n): return True
+print("negative control (no constraints at all): mismatches =", sum(check(P, m, {1: 40, 2: 14, 3: 8}[m])[0] for P, m in tests))
