@@ -1,0 +1,16 @@
+d=6: |F|=b_d(k) for k=1..3; product-free verified
+d=7: |F|=b_d(k) for k=1..3; product-free verified
+d=8: |F|=b_d(k) for k=1..4; product-free verified for k<=2
+integer roots of R_d(k)=1 for 6<=d<=2000000 (window around sqrt(d/2) shown to contain rho_d): 0
+d=6..400: unique argmax of b_d over 1<=k<=d/2 equals ceil(rho_d) (exact integer comparison)
+d=1e2: rho=6.46000645522606, (rho-sqrt(d/2)+5/8)*sqrt(d)=0.13938643
+d=1e3: rho=21.7401871959717, (rho-sqrt(d/2)+5/8)*sqrt(d)=0.14253717
+d=1e4: rho=70.0871112004829, (rho-sqrt(d/2)+5/8)*sqrt(d)=0.14330818
+d=1e5: rho=222.982251635522, (rho-sqrt(d/2)+5/8)*sqrt(d)=0.14353121
+d=1e6: rho=706.481924786259, (rho-sqrt(d/2)+5/8)*sqrt(d)=0.14359971
+d=1e7: rho=2235.44302291679, (rho-sqrt(d/2)+5/8)*sqrt(d)=0.14362117
+d=1e8: rho=7070.44282622827, (rho-sqrt(d/2)+5/8)*sqrt(d)=0.14362794
+d=1e9: rho=22360.0547795399, (rho-sqrt(d/2)+5/8)*sqrt(d)=0.14363008
+d=1e10: rho=70710.0531200911, (rho-sqrt(d/2)+5/8)*sqrt(d)=0.14363075
+d=1e11: rho=223606.172750433, (rho-sqrt(d/2)+5/8)*sqrt(d)=0.14363097
+d=1e12: rho=707106.156186691, (rho-sqrt(d/2)+5/8)*sqrt(d)=0.14363103
