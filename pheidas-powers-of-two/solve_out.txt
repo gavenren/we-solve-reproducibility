@@ -1,0 +1,2 @@
+307 polynomials, box sizes 41 / 15^2 / 9^3: mismatches = 0; zeros found by brute force = 723 (in 44 polynomials)
+negative control (minimality constraints dropped): mismatches = 0
