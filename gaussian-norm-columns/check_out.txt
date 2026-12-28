@@ -1,0 +1,5 @@
+d=50: homogeneous=1.58, band w=3=1.28, block sqrt d=1.19, sparse p=log d/d=1.19, arrow=1.09, power-law=1.17 | non-centred J+G: 4.26 (sqrt(d)=7.1)
+d=100: homogeneous=1.68, band w=3=1.29, block sqrt d=1.30, sparse p=log d/d=1.21, arrow=1.07, power-law=1.15 | non-centred J+G: 6.19 (sqrt(d)=10.0)
+d=200: homogeneous=1.73, band w=3=1.29, block sqrt d=1.33, sparse p=log d/d=1.17, arrow=1.05, power-law=1.16 | non-centred J+G: 8.98 (sqrt(d)=14.1)
+d=400: homogeneous=1.80, band w=3=1.29, block sqrt d=1.41, sparse p=log d/d=1.20, arrow=1.03, power-law=1.15 | non-centred J+G: 12.93 (sqrt(d)=20.0)
+max centred ratio E||X|| / E max col norm over all patterns: 1.80
