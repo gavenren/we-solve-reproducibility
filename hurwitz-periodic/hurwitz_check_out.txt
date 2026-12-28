@@ -1,0 +1,11 @@
+gamma r=1: F - tangent = Matrix([[0, 0, 0]])
+gamma r=2: F - tangent = Matrix([[0, 0, 0]])
+real equilibria: [{x: 0, y: 0, z: 0}]
+a1: grid min 0.985903 at (x,z)=(1.410,0.000); refined min 0.985903 at [ 1.40859 -0.     ]
+a3: grid min 0.452293 at (x,z)=(0.000,-4.250); refined min 0.452272 at [ 0.      -4.27065]
+a1a2-a3: grid min 0.00282158 at (x,z)=(1.085,0.055); refined min 0.00282156 at [1.08475 0.05538]
+a1: total degree 4, min of top-degree part on the half circle 8.435e-68
+a3: total degree 8, min of top-degree part on the half circle 9.881e-136
+a1a2-a3: total degree 12, min of top-degree part on the half circle 8.335e-203
+gamma r=1: return error 9.9e-13; Floquet multipliers [0.001876+0.j 1.      +0.j 1.045938+0.j]
+gamma r=2: return error 1.5e-12; Floquet multipliers [0.002021+0.j 0.833767+0.j 1.      +0.j]
