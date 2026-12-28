@@ -1,0 +1,5 @@
+3 deg excess at oo: 2 coef of t0 at Q+ after sub: 0 | residue at zero after sub: 0
+5 deg excess at oo: 1 coef of t0 at Q+ after sub: 0 | residue at zero after sub: 0
+7 deg excess at oo: 1 coef of t0 at Q+ after sub: 0 | residue at zero after sub: 0
+9 deg excess at oo: 1 coef of t0 at Q+ after sub: 0 | residue at zero after sub: 0
+11 deg excess at oo: 1 coef of t0 at Q+ after sub: 0 | residue at zero after sub: 0

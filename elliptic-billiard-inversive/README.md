@@ -44,3 +44,8 @@ the same holds with S* (conjugate polygon = centrally reflected orbit).
 `k806_k904_check.py`: A'_1^dagger (inversion of the outer polygon at f_1) equals the pedal area at f_1 of the contact
 polygon of the bicentric polar polygon, (1/2) sum r (t_a+t_{a+1}) g(t_a) g(t_{a+1}); it is a constant multiple of S
 (as is A_1^dagger), so A'^dagger/A^dagger is constant for all N, and A'_1^dagger A'_2^dagger ~ S S* for odd N.
+
+## k803 (odd N >= 5)
+`k803_check.py`: tangent-length formula for the cosines of the angles of P^dagger and numerical constancy (N != 4).
+`k803_poles.py`: residues at the two kinds of special points on Tran's curve vanish (odd N = 5..11; for N = 3 the
+pole at Q+ is double and is not handled by this script).

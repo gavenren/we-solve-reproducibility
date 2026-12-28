@@ -1,0 +1,12 @@
+1.5 3 sum cos 1.074299899171 ±4.4e-16 | formula err 1.3e-14
+1.5 4 sum cos 0.332352609242 ±5.9e-01 | formula err 8.5e-15
+1.5 5 sum cos -0.422135747053 ±1.2e-15 | formula err 5.2e-15
+1.5 6 sum cos -1.466666666667 ±1.1e-15 | formula err 1.3e-14
+1.5 7 sum cos -2.608649141009 ±4.4e-16 | formula err 1.2e-14
+1.5 8 sum cos -3.797912637840 ±1.3e-15 | formula err 3.2e-14
+2.3 3 sum cos 1.010750333601 ±2.2e-16 | formula err 1.5e-13
+2.3 4 sum cos 0.913760398983 ±2.0e+00 | formula err 2.3e-14
+2.3 5 sum cos 0.578842059542 ±2.1e-15 | formula err 2.0e-14
+2.3 6 sum cos -0.345191040843 ±4.4e-15 | formula err 1.7e-14
+2.3 7 sum cos -1.403125489907 ±1.8e-15 | formula err 5.7e-14
+2.3 8 sum cos -2.533638264505 ±4.4e-15 | formula err 5.5e-14
