@@ -1,0 +1,5 @@
+n=2: digraphs 3, with delta+>=1 1, counterexamples 0 
+n=3: digraphs 16, with delta+>=1 7, counterexamples 0 
+n=4: digraphs 218, with delta+>=1 126, counterexamples 0 
+n=5: digraphs 9608, with delta+>=1 6874, counterexamples 0 
+n=6: digraphs 1540944, with delta+>=1 1269673, counterexamples 0 

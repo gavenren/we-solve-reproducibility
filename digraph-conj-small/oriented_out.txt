@@ -1,0 +1,5 @@
+n=2: oriented graphs 2; C6.4 failures 0; C6.6 failures 0; 3-free 2: non-neighbour failures 0, CSS failures 0; first examples {}
+n=3: oriented graphs 7; C6.4 failures 0; C6.6 failures 0; 3-free 6: non-neighbour failures 0, CSS failures 0; first examples {}
+n=4: oriented graphs 42; C6.4 failures 0; C6.6 failures 0; 3-free 32: non-neighbour failures 0, CSS failures 0; first examples {}
+n=5: oriented graphs 582; C6.4 failures 0; C6.6 failures 0; 3-free 317: non-neighbour failures 0, CSS failures 0; first examples {}
+n=6: oriented graphs 21480; C6.4 failures 0; C6.6 failures 0; 3-free 6583: non-neighbour failures 0, CSS failures 0; first examples {}
