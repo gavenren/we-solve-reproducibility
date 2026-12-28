@@ -60,3 +60,8 @@ tangent lengths of the bicentric polar polygon (H = -l/(2dr)); t_i t_{i+N/2} = q
 A_ant/S is constant for N = 2 mod 4 and A_ant*S for N = 0 mod 4 (N = 4..16); the 1/(p+q)^2 coefficient, after pairing
 index j with j+N/2, is divisible by p+q (sympy); and near Q+ (t_0 -> infinity) sum F grows like t_0 for N = 2 mod 4
 and decays like 1/t_0 for N = 0 mod 4.
+
+## k114 (N = 2 mod 4) and k115 (N = 0 mod 4)
+`k114_k115_check.py` (output `k114_k115_out.txt`): |P_i - f_1| = 1/(H(p_i+q)) and
+|P'_i - f_1| = 2 sqrt(t^2+r^2)/((mu^2-1)(t^2+q)) in tangent lengths of the polar polygon, the identity
+r^2 - l^2 = (mu^2-1) q (sympy), and the constancy of prod(p_i+q) (N = 2 mod 4) and prod(t_i^2+q) (N = 0 mod 4).

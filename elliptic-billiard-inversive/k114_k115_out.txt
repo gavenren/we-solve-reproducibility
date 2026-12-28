@@ -1,0 +1,21 @@
+sympy: r^2 - l^2 - (mu^2-1) q with mu^2 = |OL|/d, l = d - |OL|: 0
+1.5 3 formula errs 6.4e-15 7.9e-15 8.7e-15 | k114 prod|P-f| rel var 5.9e-01 | k115 prod|P'-f| rel var 5.9e-01 | prod(p+q) 6.9e-01 | prod(t^2+q) 6.9e-01 | prod(t^2+r^2) 8.6e-15
+1.5 4 formula errs 2.4e-14 2.7e-14 3.1e-14 | k114 prod|P-f| rel var 1.6e-01 | k115 prod|P'-f| rel var 7.9e-16 | prod(p+q) 1.5e-01 | prod(t^2+q) 7.7e-14 | prod(t^2+r^2) 2.0e-15
+1.5 5 formula errs 1.1e-14 1.0e-14 1.2e-14 | k114 prod|P-f| rel var 1.2e-02 | k115 prod|P'-f| rel var 1.2e-02 | prod(p+q) 1.2e-02 | prod(t^2+q) 1.2e-02 | prod(t^2+r^2) 4.0e-15
+1.5 6 formula errs 1.7e-14 1.9e-14 2.1e-14 | k114 prod|P-f| rel var 6.9e-16 | k115 prod|P'-f| rel var 2.8e-03 | prod(p+q) 1.1e-13 | prod(t^2+q) 2.8e-03 | prod(t^2+r^2) 4.4e-15
+1.5 7 formula errs 2.8e-14 3.3e-14 3.6e-14 | k114 prod|P-f| rel var 4.7e-04 | k115 prod|P'-f| rel var 4.7e-04 | prod(p+q) 4.7e-04 | prod(t^2+q) 4.7e-04 | prod(t^2+r^2) 5.2e-15
+1.5 8 formula errs 6.6e-14 6.6e-14 7.5e-14 | k114 prod|P-f| rel var 1.5e-04 | k115 prod|P'-f| rel var 1.3e-15 | prod(p+q) 1.5e-04 | prod(t^2+q) 3.0e-13 | prod(t^2+r^2) 2.4e-15
+1.5 10 formula errs 6.0e-14 6.2e-14 7.1e-14 | k114 prod|P-f| rel var 8.4e-16 | k115 prod|P'-f| rel var 3.6e-06 | prod(p+q) 5.8e-13 | prod(t^2+q) 3.6e-06 | prod(t^2+r^2) 4.3e-15
+1.5 12 formula errs 8.3e-14 8.8e-14 9.8e-14 | k114 prod|P-f| rel var 3.5e-07 | k115 prod|P'-f| rel var 4.1e-16 | prod(p+q) 3.5e-07 | prod(t^2+q) 1.1e-12 | prod(t^2+r^2) 4.7e-15
+1.5 14 formula errs 1.0e-13 1.2e-13 1.4e-13 | k114 prod|P-f| rel var 4.2e-16 | k115 prod|P'-f| rel var 1.6e-08 | prod(p+q) 1.6e-12 | prod(t^2+q) 1.6e-08 | prod(t^2+r^2) 5.3e-15
+1.5 16 formula errs 1.1e-13 1.2e-13 1.4e-13 | k114 prod|P-f| rel var 8.2e-10 | k115 prod|P'-f| rel var 1.2e-15 | prod(p+q) 8.2e-10 | prod(t^2+q) 1.4e-12 | prod(t^2+r^2) 6.4e-15
+2.3 3 formula errs 2.0e-12 2.1e-12 2.1e-12 | k114 prod|P-f| rel var 1.1e+00 | k115 prod|P'-f| rel var 1.1e+00 | prod(p+q) 1.6e+00 | prod(t^2+q) 1.6e+00 | prod(t^2+r^2) 1.1e-13
+2.3 4 formula errs 1.0e-13 1.1e-13 1.1e-13 | k114 prod|P-f| rel var 4.9e-01 | k115 prod|P'-f| rel var 6.7e-16 | prod(p+q) 4.5e-01 | prod(t^2+q) 2.8e-13 | prod(t^2+r^2) 1.4e-14
+2.3 5 formula errs 1.5e-13 1.6e-13 1.6e-13 | k114 prod|P-f| rel var 6.4e-02 | k115 prod|P'-f| rel var 6.4e-02 | prod(p+q) 6.5e-02 | prod(t^2+q) 6.5e-02 | prod(t^2+r^2) 1.3e-14
+2.3 6 formula errs 9.9e-14 1.0e-13 1.0e-13 | k114 prod|P-f| rel var 6.9e-16 | k115 prod|P'-f| rel var 2.7e-02 | prod(p+q) 3.4e-13 | prod(t^2+q) 2.7e-02 | prod(t^2+r^2) 1.2e-14
+2.3 7 formula errs 4.4e-13 4.5e-13 4.7e-13 | k114 prod|P-f| rel var 5.7e-03 | k115 prod|P'-f| rel var 5.7e-03 | prod(p+q) 5.7e-03 | prod(t^2+q) 5.7e-03 | prod(t^2+r^2) 7.9e-15
+2.3 8 formula errs 4.3e-13 4.5e-13 4.6e-13 | k114 prod|P-f| rel var 1.7e-03 | k115 prod|P'-f| rel var 2.0e-15 | prod(p+q) 1.7e-03 | prod(t^2+q) 3.1e-12 | prod(t^2+r^2) 1.1e-14
+2.3 10 formula errs 3.7e-13 3.7e-13 3.9e-13 | k114 prod|P-f| rel var 1.6e-15 | k115 prod|P'-f| rel var 2.3e-04 | prod(p+q) 3.8e-12 | prod(t^2+q) 2.3e-04 | prod(t^2+r^2) 2.3e-14
+2.3 12 formula errs 5.6e-13 5.7e-13 6.0e-13 | k114 prod|P-f| rel var 2.1e-05 | k115 prod|P'-f| rel var 1.8e-15 | prod(p+q) 2.1e-05 | prod(t^2+q) 5.5e-12 | prod(t^2+r^2) 1.9e-14
+2.3 14 formula errs 9.1e-13 9.1e-13 9.6e-13 | k114 prod|P-f| rel var 1.8e-15 | k115 prod|P'-f| rel var 7.9e-07 | prod(p+q) 1.0e-11 | prod(t^2+q) 7.9e-07 | prod(t^2+r^2) 1.6e-14
+2.3 16 formula errs 1.7e-12 1.7e-12 1.8e-12 | k114 prod|P-f| rel var 2.3e-07 | k115 prod|P'-f| rel var 2.4e-15 | prod(p+q) 2.3e-07 | prod(t^2+q) 2.1e-11 | prod(t^2+r^2) 1.9e-14
