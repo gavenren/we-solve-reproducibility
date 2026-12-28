@@ -1,0 +1,4 @@
+m=1: max disc over 0/1 type-multiplicities = 1, e.g. types [(1,)]; over multiplicities 0..3: 1
+m=2: max disc over 0/1 type-multiplicities = 1, e.g. types [(0, 1)]; over multiplicities 0..3: 1
+m=3: max disc over 0/1 type-multiplicities = 2, e.g. types [(0, 1, 1), (1, 0, 1), (1, 1, 0)]; over multiplicities 0..3: 2
+m=4: max disc over 0/1 type-multiplicities = 2, e.g. types [(0, 0, 1, 1), (0, 1, 0, 1), (0, 1, 1, 0)]
