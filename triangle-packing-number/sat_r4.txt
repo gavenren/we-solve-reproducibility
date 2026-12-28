@@ -1,0 +1,8 @@
+r=4, n=4: UNSAT (0.0s)
+r=4, n=5: UNSAT (0.0s)
+r=4, n=6: UNSAT (0.0s)
+r=4, n=7: UNSAT (0.0s)
+r=4, n=8: UNSAT (0.1s)
+r=4, n=9: UNSAT (0.6s)
+r=4, n=10: UNSAT (3.7s)
+r=4, n=11: not resolved within ~17 min (stopped)
