@@ -1,0 +1,2 @@
+n=7 oriented, underlying min degree >= 4
+digraphs read: 303453; with min in/out-degree >= 2: 7956; counterexamples (no arc with kappa(y,x)>=2): 0

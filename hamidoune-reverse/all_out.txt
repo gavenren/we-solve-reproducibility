@@ -1,0 +1,8 @@
+n=3 all simple digraphs
+digraphs read: 13; with min in/out-degree >= 2: 1; counterexamples (no arc with kappa(y,x)>=2): 0
+n=4 all simple digraphs
+digraphs read: 199; with min in/out-degree >= 2: 10; counterexamples (no arc with kappa(y,x)>=2): 0
+n=5 all simple digraphs
+digraphs read: 9364; with min in/out-degree >= 2: 644; counterexamples (no arc with kappa(y,x)>=2): 0
+n=6 all simple digraphs
+digraphs read: 1530843; with min in/out-degree >= 2: 213028; counterexamples (no arc with kappa(y,x)>=2): 0
