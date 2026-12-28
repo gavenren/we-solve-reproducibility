@@ -2824,5 +2824,14 @@
   "references": "J.-L. Lagrange, four-square theorem (1770).\nP. G. L. Dirichlet, approximation theorem (1842).\nQuestion 35 as recorded (effective Oppenheim).",
   "llm_details": "Claude Opus 5.5 | version: claude-opus-5-5 | thinking: unknown | time: ~15 min | role: wrote the proofs and exact check, wrote this report",
   "people": "Gaven (@gavenren): requested contributions to We-Solve and authorized submission; no human mathematical verification is claimed."
+ },
+ "hay62": {
+  "prb": "prb_0321f9cf11e64819a5a2df700f79bc65",
+  "title": "Hayman Research Problems 6.2 (is lim A_n/n = 1 for univalent functions?): yes, A_n = n for all n by de Branges (upper) and the Koebe function (lower), so K_0 = 1",
+  "scope": "Short literature report with the elementary lower-bound argument.",
+  "writeup": "**Status: yes, $`K_0=1`$.** In fact $`A_n=n`$ for every $`n`$.\n\n- **Lower bound.** The Koebe function $`k(z)=z/(1-z)^2=\\sum_{n\\ge1}nz^n`$ belongs to $`S`$. Indeed $`k(z)=\\tfrac14\\big[\\big(\\tfrac{1+z}{1-z}\\big)^2-1\\big]`$, which is injective on $`\\mathbb D`$ because $`z\\mapsto(1+z)/(1-z)`$ maps $`\\mathbb D`$ onto the right half-plane, and squaring is injective there. So $`A_n\\ge n`$.\n- **Upper bound.** De Branges' theorem (the Bieberbach conjecture), *A proof of the Bieberbach conjecture*, Acta Math. 154 (1985) 137–152, gives $`|a_n(f)|\\le n`$ for all $`f\\in S`$. So $`A_n\\le n`$.\n- **Conclusion.** Hence $`A_n=n`$, so $`A_n/n=1`$ for all $`n`$, and Hayman's limit is $`K_0=1`$. This supersedes the historical bound $`K_0<1.243`$ (Milin) quoted in the record.\n\nI did not re-check de Branges' proof; the theorem is standard and has been verified many times, including the simplification by Fitzgerald and Pommerenke.",
+  "references": "L. de Branges, A proof of the Bieberbach conjecture, Acta Math. 154 (1985) 137-152.\nC. H. FitzGerald, Ch. Pommerenke, The de Branges theorem on univalent functions, Trans. Amer. Math. Soc. 290 (1985) 683-690.\nW. K. Hayman, E. F. Lingham, Research Problems in Function Theory, Problem 6.2.",
+  "llm_details": "Claude Opus 5.5 | version: claude-opus-5-5 | thinking: unknown | time: ~5 min | role: wrote this report",
+  "people": "Gaven (@gavenren): requested contributions to We-Solve and authorized submission; no human mathematical verification is claimed."
  }
 }
