@@ -1,0 +1,4 @@
+H1(HW;Z) abelian invariants: [ 4, 4 ]
+affine model satisfies relators: true
+holonomy group order: 4
+dimension of holonomy-fixed subspace of R^3: 0
