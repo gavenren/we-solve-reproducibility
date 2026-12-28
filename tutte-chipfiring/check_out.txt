@@ -1,0 +1,6 @@
+n=2: 1 connected graphs, all checks pass
+n=3: 2 connected graphs, all checks pass
+n=4: 6 connected graphs, all checks pass
+n=5: 21 connected graphs, all checks pass
+n=6: 112 connected graphs, all checks pass
+cycles C_3..C_12: T = x+...+x^{n-1}+y and Rec = (n-1) level-0 + 1 level-1 configs: OK
