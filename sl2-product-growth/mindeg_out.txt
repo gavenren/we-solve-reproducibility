@@ -1,0 +1,13 @@
+p=5 min nontrivial degree=2 (p-1)/2=2
+p=7 min nontrivial degree=3 (p-1)/2=3
+p=11 min nontrivial degree=5 (p-1)/2=5
+p=13 min nontrivial degree=6 (p-1)/2=6
+p=17 min nontrivial degree=8 (p-1)/2=8
+p=19 min nontrivial degree=9 (p-1)/2=9
+p=23 min nontrivial degree=11 (p-1)/2=11
+p=29 min nontrivial degree=14 (p-1)/2=14
+p=31 min nontrivial degree=15 (p-1)/2=15
+p=37 min nontrivial degree=18 (p-1)/2=18
+p=41 min nontrivial degree=20 (p-1)/2=20
+p=43 min nontrivial degree=21 (p-1)/2=21
+p=47 min nontrivial degree=23 (p-1)/2=23

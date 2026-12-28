@@ -1,0 +1,3 @@
+p=5: N=120, D=2, 2058 pairs (A,B): second-moment inequality and |AB| bound hold; max lhs/rhs=0.400, max bound/|AB|=1.000
+p=7: N=336, D=3, 2058 pairs (A,B): second-moment inequality and |AB| bound hold; max lhs/rhs=0.184, max bound/|AB|=1.000
+p=11: N=1320, D=5, 2058 pairs (A,B): second-moment inequality and |AB| bound hold; max lhs/rhs=0.455, max bound/|AB|=1.000
