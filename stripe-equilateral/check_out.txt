@@ -1,0 +1,3 @@
+side lengths in the scan with no monochromatic equilateral copy: [np.float64(1.154701)]
+2h/sqrt3 = 1.1547005383792517
+control (phi=0 only) fails at s = 2.0, 2.2: [True, True]
