@@ -70,3 +70,9 @@ r^2 - l^2 = (mu^2-1) q (sympy), and the constancy of prod(p_i+q) (N = 2 mod 4) a
 `k805_check.py` (output `k805_out.txt`): the billiard area as a sum of kite terms in the tangent lengths of the polar
 polygon, A = sum (x+y)((x^2+y^2) - mu^2 (x-y)^2)/(4 mu^2 h_i x^2 y^2), and the constancy of A/S and A/A^dagger for
 N = 2 mod 4 (variation for other N).
+
+## Even N: k804,a, k403,b, k404, k607-k610
+`even_n_check.py` (output `even_n_out.txt`): the identity (1+mu^2) r^2 = (mu^2-1)(q+k) (sympy), A*S and A*A^dagger
+constant for N = 0 mod 4, the focal pedal area a constant multiple of S for even N, pedal*antipedal (N = 0 mod 4) and
+antipedal/pedal (N = 2 mod 4) constant, the billiard-area function tending to 0 at Q+ for N = 0 mod 4, and the
+f_1/f_2 ratios of k607-k610 equal to 1 for even N together with the central symmetry of P, P', P''.

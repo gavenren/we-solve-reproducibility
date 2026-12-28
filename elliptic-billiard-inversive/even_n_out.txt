@@ -1,0 +1,25 @@
+(i) sympy (1+mu^2) r^2 - (mu^2-1)(q+k) = 0
+1.5 4 (ii) A*S 1.8e-16 | k804a A*Ad 1.2e-15 | ped/S 4.4e-16 | k403b ped*ant 6.9e-16 | k404 ant/ped 1.6e-01 | (iv) k607-610 |ratio-1| 2.2e-16 1.1e-16 2.2e-16 2.2e-16 | sym 0.0e+00
+    (iii) near Q+: |sum K|(t0=30) = 0.878, (t0=300) = 0.09
+1.5 5 (ii) A*S 1.2e-02 | k804a A*Ad 1.2e-02 | ped/S 2.5e-02 | k403b ped*ant 1.1e-01 | k404 ant/ped 1.4e-01 | (iv) k607-610 |ratio-1| 1.3e-01 3.4e-02 1.1e-01 6.7e-01 | sym nan
+1.5 6 (ii) A*S 2.8e-03 | k804a A*Ad 2.8e-03 | ped/S 1.2e-15 | k403b ped*ant 2.8e-03 | k404 ant/ped 5.5e-16 | (iv) k607-610 |ratio-1| 2.2e-16 2.2e-16 2.2e-16 4.4e-16 | sym 0.0e+00
+1.5 8 (ii) A*S 8.4e-16 | k804a A*Ad 3.2e-16 | ped/S 5.4e-16 | k403b ped*ant 5.9e-16 | k404 ant/ped 1.5e-04 | (iv) k607-610 |ratio-1| 0.0e+00 0.0e+00 0.0e+00 0.0e+00 | sym 0.0e+00
+    (iii) near Q+: |sum K|(t0=30) = 0.744, (t0=300) = 0.0752
+1.5 10 (ii) A*S 3.6e-06 | k804a A*Ad 3.6e-06 | ped/S 7.5e-16 | k403b ped*ant 3.6e-06 | k404 ant/ped 4.4e-16 | (iv) k607-610 |ratio-1| 4.4e-16 2.2e-16 3.3e-16 2.2e-16 | sym 0.0e+00
+1.5 12 (ii) A*S 4.2e-16 | k804a A*Ad 4.5e-16 | ped/S 5.5e-16 | k403b ped*ant 2.9e-16 | k404 ant/ped 3.5e-07 | (iv) k607-610 |ratio-1| 2.2e-16 2.2e-16 2.2e-16 2.2e-16 | sym 0.0e+00
+    (iii) near Q+: |sum K|(t0=30) = 0.737, (t0=300) = 0.0744
+1.5 14 (ii) A*S 1.6e-08 | k804a A*Ad 1.6e-08 | ped/S 2.6e-16 | k403b ped*ant 1.6e-08 | k404 ant/ped 5.4e-16 | (iv) k607-610 |ratio-1| 2.2e-16 3.3e-16 2.2e-16 2.2e-16 | sym 0.0e+00
+1.5 16 (ii) A*S 4.3e-16 | k804a A*Ad 4.0e-16 | ped/S 2.5e-16 | k403b ped*ant 5.7e-16 | k404 ant/ped 8.2e-10 | (iv) k607-610 |ratio-1| 0.0e+00 0.0e+00 0.0e+00 0.0e+00 | sym 0.0e+00
+    (iii) near Q+: |sum K|(t0=30) = 0.736, (t0=300) = 0.0742
+2.3 4 (ii) A*S 4.6e-15 | k804a A*Ad 3.2e-15 | ped/S 4.5e-15 | k403b ped*ant 1.9e-15 | k404 ant/ped 4.9e-01 | (iv) k607-610 |ratio-1| 2.2e-16 2.2e-16 8.9e-16 2.2e-16 | sym 0.0e+00
+    (iii) near Q+: |sum K|(t0=30) = 2.87, (t0=300) = 0.324
+2.3 5 (ii) A*S 6.5e-02 | k804a A*Ad 6.5e-02 | ped/S 1.3e-01 | k403b ped*ant 4.8e+00 | k404 ant/ped 5.2e+00 | (iv) k607-610 |ratio-1| 7.0e+00 3.0e-01 5.6e-01 5.0e-01 | sym nan
+2.3 6 (ii) A*S 2.7e-02 | k804a A*Ad 2.7e-02 | ped/S 2.3e-15 | k403b ped*ant 2.7e-02 | k404 ant/ped 1.4e-15 | (iv) k607-610 |ratio-1| 2.2e-16 1.1e-16 2.2e-16 0.0e+00 | sym 0.0e+00
+2.3 8 (ii) A*S 1.5e-15 | k804a A*Ad 5.2e-16 | ped/S 1.7e-15 | k403b ped*ant 3.7e-16 | k404 ant/ped 1.7e-03 | (iv) k607-610 |ratio-1| 0.0e+00 0.0e+00 0.0e+00 0.0e+00 | sym 0.0e+00
+    (iii) near Q+: |sum K|(t0=30) = 1.84, (t0=300) = 0.189
+2.3 10 (ii) A*S 2.3e-04 | k804a A*Ad 2.3e-04 | ped/S 2.2e-15 | k403b ped*ant 2.3e-04 | k404 ant/ped 2.1e-16 | (iv) k607-610 |ratio-1| 2.2e-16 4.4e-16 2.2e-16 2.2e-16 | sym 0.0e+00
+2.3 12 (ii) A*S 1.7e-15 | k804a A*Ad 1.1e-15 | ped/S 1.9e-15 | k403b ped*ant 1.5e-16 | k404 ant/ped 2.1e-05 | (iv) k607-610 |ratio-1| 4.4e-16 2.2e-16 2.2e-16 0.0e+00 | sym 0.0e+00
+    (iii) near Q+: |sum K|(t0=30) = 1.76, (t0=300) = 0.18
+2.3 14 (ii) A*S 7.9e-07 | k804a A*Ad 7.9e-07 | ped/S 9.7e-16 | k403b ped*ant 7.9e-07 | k404 ant/ped 4.3e-16 | (iv) k607-610 |ratio-1| 3.3e-16 2.2e-16 2.2e-16 2.2e-16 | sym 0.0e+00
+2.3 16 (ii) A*S 1.0e-15 | k804a A*Ad 8.0e-16 | ped/S 1.2e-15 | k403b ped*ant 7.5e-16 | k404 ant/ped 2.3e-07 | (iv) k607-610 |ratio-1| 0.0e+00 0.0e+00 0.0e+00 0.0e+00 | sym 0.0e+00
+    (iii) near Q+: |sum K|(t0=30) = 1.74, (t0=300) = 0.177
