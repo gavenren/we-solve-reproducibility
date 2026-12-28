@@ -1,0 +1,2 @@
+Freiman/Lev-Smeliansky form on all 65243 reduced sets with max <= 16: violations 0
+Beatty floor(sqrt2 n), n <= 2000: q_n <= 2a_n - 1 violations 0; q_2000/2000 = 2.8275; max of (a_n-a_1)/(dn) - (q_n/n - 1) over n>=10 with q_n<3n-3: 0.0000 (<= 0 expected)
