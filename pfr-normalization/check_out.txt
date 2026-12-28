@@ -1,0 +1,9 @@
+q=4: |A|=3, |A+A|=4, K=4/3; min|V| with |A cap V|>=t: t=1:2, t=2:4, t=3:8
+q=8: |A|=7, |A+A|=8, K=8/7; min|V| with |A cap V|>=t: t=1:2, t=2:4, t=3:8, t=4:8, t=5:16, t=6:16, t=7:16
+q=16: |A|=15, |A+A|=16, K=16/15; min|V| with |A cap V|>=t: t=1:2, t=2:4, t=3:8, t=4:8, t=5:16, t=6:16, t=7:16, t=8:16, t=9:32, t=10:32, t=11:32, t=12:32, t=13:32, t=14:32, t=15:32
+q=32: |A|=31, |A+A|=32, K=32/31; min|V| with |A cap V|>=t: t=1:2, t=2:4, t=3:8, t=4:8, t=5:16, t=6:16, t=7:16, t=8:16, t=9:32, t=10:32, t=11:32, t=12:32, t=13:32, t=14:32, t=15:32, t=16:32, t=17:64, t=18:64, t=19:64, t=20:64, t=21:64, t=22:64, t=23:64, t=24:64, t=25:64, t=26:64, t=27:64, t=28:64, t=29:64, t=30:64, t=31:64
+c=1: literal inequalities impossible for this family once q>=2^2 (checked: K^-c|A|>q/2 and K^c|A|<2q)
+c=2: literal inequalities impossible for this family once q>=2^3 (checked: K^-c|A|>q/2 and K^c|A|<2q)
+c=5: literal inequalities impossible for this family once q>=2^4 (checked: K^-c|A|>q/2 and K^c|A|<2q)
+c=10: literal inequalities impossible for this family once q>=2^5 (checked: K^-c|A|>q/2 and K^c|A|<2q)
+K>=2 deduction: 2|H|<=2|A|<K^10|A| and |A|/(2K^9)>=K^-10|A| hold for all K>=2: True
