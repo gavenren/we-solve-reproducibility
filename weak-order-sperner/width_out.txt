@@ -1,0 +1,8 @@
+control (non-Sperner toy poset): width, max rank = (3, 2)
+n=1: |S_n|=1, comparable pairs=0, width=1, largest rank=1, Sperner=True
+n=2: |S_n|=2, comparable pairs=1, width=1, largest rank=1, Sperner=True
+n=3: |S_n|=6, comparable pairs=11, width=2, largest rank=2, Sperner=True
+n=4: |S_n|=24, comparable pairs=127, width=6, largest rank=6, Sperner=True
+n=5: |S_n|=120, comparable pairs=1779, width=22, largest rank=22, Sperner=True
+n=6: |S_n|=720, comparable pairs=30991, width=101, largest rank=101, Sperner=True
+n=7: |S_n|=5040, comparable pairs=667657, width=573, largest rank=573, Sperner=True
