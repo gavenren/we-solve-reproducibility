@@ -1,0 +1,1 @@
+tournaments on 7 vertices with min outdegree >= 3: 3; (delta+, longest path in best minimal FAS, lemma ok) = [(3, 3, True), (3, 3, True), (3, 3, True)]

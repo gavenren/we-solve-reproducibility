@@ -1,0 +1,1 @@
+tournaments on 5 vertices with min outdegree >= 2: 1; (delta+, longest path in best minimal FAS, lemma ok) = [(2, 2, True)]

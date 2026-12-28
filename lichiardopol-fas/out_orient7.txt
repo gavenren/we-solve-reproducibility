@@ -1,0 +1,1 @@
+oriented graphs on 7 vertices with delta+ >= 2: 25275; histogram (delta+, best path length) {(2, 2): 3996, (2, 3): 21276, (3, 3): 3}; counterexamples 0; lemma violations 0; first counterexample [] (8m17s)

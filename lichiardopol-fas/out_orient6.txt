@@ -1,0 +1,1 @@
+oriented graphs on 6 vertices with delta+ >= 2: 66; histogram (delta+, best path length) {(2, 2): 66}; counterexamples 0; lemma violations 0; first counterexample []

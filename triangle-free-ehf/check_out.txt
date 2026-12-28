@@ -1,0 +1,2 @@
+n <= 11: 119722 triangle-free graphs, 2399 even-hole-free; chi distribution {1: 11, 2: 1336, 3: 1052}; failures 0
+control C6: even hole True | bipartite True | forest False
