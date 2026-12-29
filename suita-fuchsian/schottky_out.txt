@@ -1,0 +1,4 @@
+classical Schottky (disjoint isometric circles): True
+gens=[(0.0, (0.9+0j))] L=12: S=(1.4032692064 + 0.0j)  P=0.640930705155  S-P=0.7623385  last shell |dS|=3.61e-15 ratio=0.0526  sum|g'(0)| >= 1 trivially
+classical Schottky (disjoint isometric circles): True
+gens=[(0.7, (0.97+0j)), (2.0, (-0.5+0.8j)), (4.0, (0.1-0.95j))] L=6: S=(0.836182427106 - 3.72560088691e-30j)  P=0.462952853149  S-P=0.37322957  last shell |dS|=0.000114 ratio=0.364  sum|g'(0)| >= 1 trivially
