@@ -1,0 +1,12 @@
+(1) |B+aB| = h^2(2h-1)^(m-1) for 2<=h<=5, 1<=m<=4: True
+(2) N=10^6: best m=5, log(|A+aA|/N) <= 5.47, ratio to sqrt(log N) = 1.4705
+(2) N=10^12: best m=6, log(|A+aA|/N) <= 8.05, ratio to sqrt(log N) = 1.5306
+(2) N=10^24: best m=9, log(|A+aA|/N) <= 11.69, ratio to sqrt(log N) = 1.5732
+(2) N=10^48: best m=13, log(|A+aA|/N) <= 16.82, ratio to sqrt(log N) = 1.5998
+(2) N=10^96: best m=18, log(|A+aA|/N) <= 24.06, ratio to sqrt(log N) = 1.6185
+(2) N=10^200: best m=26, log(|A+aA|/N) <= 35.04, ratio to sqrt(log N) = 1.6329
+(2) N=10^400: best m=36, log(|A+aA|/N) <= 49.84, ratio to sqrt(log N) = 1.6424
+(2) N=10^1000: best m=58, log(|A+aA|/N) <= 79.21, ratio to sqrt(log N) = 1.6507
+(2) N=10^4000: best m=115, log(|A+aA|/N) <= 159.11, ratio to sqrt(log N) = 1.6579
+(2) N=10^20000: best m=258, log(|A+aA|/N) <= 356.63, ratio to sqrt(log N) = 1.6619
+record's constant 2*sqrt(log 2) = 1.6651092223153954
