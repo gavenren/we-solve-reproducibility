@@ -1,4 +1,4 @@
-**Follow-up: the small cases N = 4, 6 and 8 are now proved exactly.** With these, k407 holds for every even N ≥ 4 (winding number one).
+**Follow-up: the small cases N = 4, 6 and 8 are now proved exactly.** With these, k407 holds for every even N ≥ 4 (winding number one). The focus f_2 follows by the reflection symmetry, as in the original write-up.
 
 In the original write-up, N = 4, 6 and 8 were only checked numerically. The reason was that on the N-periodic locus some factors of the terms vanish exactly at the expansion point Q+, so the generic two-parameter expansion does not specialise to the locus.
 
