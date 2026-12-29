@@ -1,0 +1,4 @@
+N=9, k=51: SAT (r(N) >= k)  (34.1s)
+N=9, k=52: UNSAT (r(N) < k)  (49.5s)
+N=10, k=61: SAT (r(N) >= k)  (32.8s)
+N=10, k=62: not decided (cadical run stopped by its 25-minute timeout)

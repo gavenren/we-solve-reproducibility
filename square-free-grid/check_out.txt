@@ -1,0 +1,9 @@
+N=1: r(N)=1, density r/N^2=1.0000 (0.0s); optimum: #
+N=2: r(N)=3, density r/N^2=0.7500 (0.0s); optimum: ##/#.
+N=3: r(N)=7, density r/N^2=0.7778 (0.0s); optimum: .##/#.#/###
+N=4: r(N)=12, density r/N^2=0.7500 (0.0s); optimum: ###./#.##/##.#/.###
+N=5: r(N)=17, density r/N^2=0.6800 (0.0s); optimum: ####./.#.##/..##./###.#/#.###
+N=6: r(N)=24, density r/N^2=0.6667 (0.0s); optimum: ##.##./#..#.#/###..#/#.#.##/.###.#/##.###
+N=7: r(N)=32, density r/N^2=0.6531 (0.3s); optimum: .#.####/####.#./#.#.##./.##..##/##..#.#/#..####/####..#
+N=8: r(N)=41, density r/N^2=0.6406 (3.4s); optimum: #######./#.#.#.##/##..##.#/#....###/####...#/#..#..##/#..#.#.#/.#######
+(MaxSAT run stopped by me during N=9; N=9,10 are in card_out.txt)
