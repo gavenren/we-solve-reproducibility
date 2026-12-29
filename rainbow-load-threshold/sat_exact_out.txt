@@ -1,1 +1,2 @@
 n=6, k=4, mode=any: undecided (3000 s)
+n=6, k=5, mode=any: undecided (3000 s)
