@@ -1,0 +1,5 @@
+group 3x9x1 n=27 subgroups=10 qualifying=11844352 counterexamples=0
+
+real	0m20.808s
+user	0m17.888s
+sys	0m0.004s

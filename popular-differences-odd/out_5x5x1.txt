@@ -1,0 +1,5 @@
+group 5x5x1 n=25 subgroups=8 qualifying=2766025 counterexamples=0
+
+real	0m11.168s
+user	0m8.268s
+sys	0m0.000s

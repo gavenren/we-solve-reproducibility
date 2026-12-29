@@ -1,0 +1,5 @@
+group 29x1x1 n=29 subgroups=2 qualifying=40902868 counterexamples=0
+
+real	1m9.258s
+user	1m5.780s
+sys	0m0.000s

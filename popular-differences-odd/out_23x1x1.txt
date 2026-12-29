@@ -1,0 +1,5 @@
+group 23x1x1 n=23 subgroups=2 qualifying=815500 counterexamples=0
+
+real	0m1.735s
+user	0m0.967s
+sys	0m0.000s

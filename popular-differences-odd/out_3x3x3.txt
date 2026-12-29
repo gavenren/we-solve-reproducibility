@@ -1,0 +1,5 @@
+group 3x3x3 n=27 subgroups=28 qualifying=13481056 counterexamples=0
+
+real	0m50.688s
+user	0m47.647s
+sys	0m0.000s

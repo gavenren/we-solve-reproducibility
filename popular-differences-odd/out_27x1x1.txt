@@ -1,0 +1,5 @@
+group 27x1x1 n=27 subgroups=4 qualifying=11375041 counterexamples=0
+
+real	0m18.834s
+user	0m15.471s
+sys	0m0.000s
