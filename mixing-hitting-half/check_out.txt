@@ -1,0 +1,9 @@
+(1) two-state sup tau(1/2)/T(1/2) on grid: (np.float64(0.9966561872909702), (np.float64(0.0001), np.float64(0.49832809364548497), 2, np.float64(2.0067100626106957)))
+   e=0.1: tau=2, T=2.5000, ratio=0.8000
+   e=0.03: tau=2, T=2.1277, ratio=0.9400
+   e=0.01: tau=2, T=2.0408, ratio=0.9800
+   e=0.003: tau=2, T=2.0121, ratio=0.9940
+(2) 979 random lazy reversible chains (n=2..9): T/2<=t_prod<=T always: True; max tau(1/2)/T(1/2)=0.937; max tau(1/4)/T(1/2)=1.378
+(3) symmetric two-state e=0.1: tau(1/4)=4, T(beta)=0 for every beta>1/2 (only A=Omega qualifies)
+(3) symmetric two-state e=0.01: tau(1/4)=35, T(beta)=0 for every beta>1/2 (only A=Omega qualifies)
+(3) symmetric two-state e=0.001: tau(1/4)=347, T(beta)=0 for every beta>1/2 (only A=Omega qualifies)
