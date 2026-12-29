@@ -1,0 +1,6 @@
+U_3(F_2): |U|=8, 5 superclasses, 3 single-box chars; (i) irreducible True; (ii) fibres = superclasses True; (iii) product formula on 1 rook placements True
+U_3(F_3): |U|=27, 11 superclasses, 6 single-box chars; (i) irreducible True; (ii) fibres = superclasses True; (iii) product formula on 4 rook placements True
+U_4(F_2): |U|=64, 15 superclasses, 6 single-box chars; (i) irreducible True; (ii) fibres = superclasses True; (iii) product formula on 8 rook placements True
+U_3(F_5): |U|=125, 29 superclasses, 12 single-box chars; (i) irreducible True; (ii) fibres = superclasses True; (iii) product formula on 16 rook placements True
+U_4(F_3): |U|=729, 49 superclasses, 12 single-box chars; (i) irreducible True; (ii) fibres = superclasses True; (iii) product formula on 36 rook placements True
+U_5(F_2): |U|=1024, 52 superclasses, 10 single-box chars; (i) irreducible True; (ii) fibres = superclasses True; (iii) product formula on 41 rook placements True
