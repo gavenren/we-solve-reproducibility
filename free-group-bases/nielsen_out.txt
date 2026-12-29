@@ -1,0 +1,3 @@
+after Nielsen-move phase: {'basis_ok': 3000, 'nonbasis_ok': 0, 'fail': 0}
+after random-pair phase: {'basis_ok': 4334, 'nonbasis_ok': 18666, 'fail': 0}
+{'basis_ok': 4334, 'nonbasis_ok': 18666, 'fail': 0} exhaustive pairs (length<=4): 25600 of which bases: 1032
