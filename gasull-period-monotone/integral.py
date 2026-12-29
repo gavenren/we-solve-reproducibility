@@ -26,7 +26,5 @@ if __name__=="__main__":
       u=y[0]; den=1+u*np.sin(th); return [a*u*u*np.cos(th)/den, 1/den]
   sol=solve_ivp(f,[0,2*np.pi],[2.0,0.0],rtol=1e-12,atol=1e-14)
   print("ODE T(u0=2, a=3) =",sol.y[1,-1]," first-integral T =",T(2.0,s))
-  for a in [1.2,1.5,5/3,2,3,5,7,9,21]:
-      s=1/a; eps=np.logspace(-3,6,80); Ts=np.array([T(e,s) for e in eps])
-      d=np.diff(Ts)
-      print(f"a={a:.4f}: T(1e-3)={Ts[0]:.6f}  T(1e6)={Ts[-1]:.6e}  monotone decreasing on grid: {bool((d<0).all())}  max diff {d.max():.2e}",flush=True)
+  # NOTE: a fixed 4000-point midpoint rule is NOT accurate enough near the limit (errors ~1e-4 for eps>1e2);
+  # it produced spurious non-monotonicity. Use precise.py (adaptive mpmath quadrature) for period values.

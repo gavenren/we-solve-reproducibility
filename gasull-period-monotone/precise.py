@@ -5,11 +5,11 @@ def w_of(phi,eps,s):
     c=(1+s)/s*eps*mp.sin(phi)
     g=lambda w: w**(s+1)+c*w**s-1
     lo=max(mp.mpf(0),-c); hi=max(mp.mpf(1),1+abs(c))
-    for _ in range(120):
+    for _ in range(160):
         m=(lo+hi)/2
         if g(m)>0: hi=m
         else: lo=m
-    return mp.findroot(g,(lo+hi)/2) if c>=0 else mp.findroot(g,(lo+hi)/2)
+    return (lo+hi)/2
 def T(eps,s):
     f=lambda p: (lambda w: w/(w+eps*mp.sin(p)))(w_of(p,eps,s))
     return mp.quad(f,mp.linspace(0,2*mp.pi,17))
