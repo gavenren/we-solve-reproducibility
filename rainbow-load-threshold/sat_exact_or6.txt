@@ -1,0 +1,1 @@
+n=6, k=6, mode=oriented: undecided (3000 s)
