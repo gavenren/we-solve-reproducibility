@@ -1,0 +1,5 @@
+ITEMS = [
+("7.46","universal Phragmén-Lindelöf theorem under f(z)=o(|z|) in arbitrary unbounded domains","answered YES (Fuchs 1981)",
+ r"Yes. Fuchs proved Newman's conjecture in full. Let $`D`$ be any unbounded plane domain, and let $`f`$ be analytic in $`D`$ and continuous on its closure, with $`|f|\le1`$ on $`\partial D`$ and $`f(z)=o(|z|)`$ as $`z\to\infty`$. Then $`|f|\le1`$ throughout $`D`$. The growth condition is sharp, as the problem text notes: for $`D=\{|z|>1\}`$ the function $`f(z)=z`$ has $`|f|=1`$ on the boundary and is unbounded. Gehring, Hayman and Hinkkanen later proved a slightly more general version, in which only $`z^\alpha f(z)`$ is required to be single-valued for some real $`\alpha`$. They applied it to moduli of continuity of analytic functions.",
+ ["W. H. J. Fuchs, A Phragmén-Lindelöf theorem conjectured by D. J. Newman, Trans. Amer. Math. Soc. 267 (1981) 285–293.","F. W. Gehring, W. K. Hayman, A. Hinkkanen, Analytic functions satisfying Hölder conditions on the boundary, J. Approx. Theory 35(3) (1982) 243–249."]),
+]

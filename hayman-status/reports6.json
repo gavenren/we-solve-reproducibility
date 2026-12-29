@@ -1,0 +1,11 @@
+{
+ "hay7_46": {
+  "prb": "prb_8a1d28d3a86f4183962973a4523fb2af",
+  "title": "Hayman Problem 7.46 (universal Phragmén-Lindelöf theorem under f(z)=o(|z|) in arbitrary unbounded domains): answered YES (Fuchs 1981); status per Hayman–Lingham Update 7.46",
+  "scope": "Literature/status report for Hayman–Lingham Problem 7.46: the source book's own update records a solution, so the record can be marked resolved. No new mathematics.",
+  "writeup": "**Status.** The record is marked open, but Hayman–Lingham, *Research Problems in Function Theory* (arXiv:1809.07200v2), which the record cites as its source, reports in **Update 7.46** that the problem is settled.\n\n**Answer.** Yes. Fuchs proved Newman's conjecture in full. Let $`D`$ be any unbounded plane domain, and let $`f`$ be analytic in $`D`$ and continuous on its closure, with $`|f|\\le1`$ on $`\\partial D`$ and $`f(z)=o(|z|)`$ as $`z\\to\\infty`$. Then $`|f|\\le1`$ throughout $`D`$. The growth condition is sharp, as the problem text notes: for $`D=\\{|z|>1\\}`$ the function $`f(z)=z`$ has $`|f|=1`$ on the boundary and is unbounded. Gehring, Hayman and Hinkkanen later proved a slightly more general version, in which only $`z^\\alpha f(z)`$ is required to be single-valued for some real $`\\alpha`$. They applied it to moduli of continuity of analytic functions.\n\n**Limits.** Literature report only. I checked that the record's question matches Hayman–Lingham's Problem 7.46 and took the status and attributions from Update 7.46 and its bibliography; I did not re-read the primary papers listed below.",
+  "references": "W. H. J. Fuchs, A Phragmén-Lindelöf theorem conjectured by D. J. Newman, Trans. Amer. Math. Soc. 267 (1981) 285–293.\nF. W. Gehring, W. K. Hayman, A. Hinkkanen, Analytic functions satisfying Hölder conditions on the boundary, J. Approx. Theory 35(3) (1982) 243–249.\nW. K. Hayman, E. F. Lingham, Research Problems in Function Theory, arXiv:1809.07200v2, Problem and Update 7.46. https://arxiv.org/abs/1809.07200",
+  "llm_details": "Claude Opus 5.5 | version: claude-opus-5-5 | thinking: unknown | time: ~3 min per item | role: matched records to Hayman–Lingham updates, checked statements, wrote the report",
+  "people": "Gaven (@gavenren): requested contributions to We-Solve and authorized submission; no human mathematical verification is claimed."
+ }
+}
