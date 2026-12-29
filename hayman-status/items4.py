@@ -1,0 +1,8 @@
+ITEMS = [
+("7.59","interchanging P and Q in bijective operators f -> P(D)(Qf) on entire functions","answered NO (Meril-Struppa 1985)",
+ r"No. Meril and Struppa showed that, in general, the bijectivity of $`f\mapsto P(D)(Qf)`$ on the space of all entire functions does not imply that the interchanged operator $`f\mapsto Q(D)(Pf)`$ is bijective there. Their paper concerns the equivalence of Cauchy problems for entire functions and for functions of exponential type. The positive statement on the exponential-type class, noted in the problem text, is unaffected.",
+ ["A. Meril, D. C. Struppa, Equivalence of Cauchy problems for entire and exponential type functions, Bull. London Math. Soc. 17(5) (1985) 469–473."]),
+("2.37","uniform constant K in Edrei's minimum-modulus estimate near Pólya peaks","answered: YES for Pólya peaks of N(r,0,f), NO for Pólya peaks of log M(r,f) or T(r,f) (Eremenko-Shea-Sodin 1986)",
+ r"It depends on which function the Pólya peaks belong to. Eremenko, Shea and Sodin proved the desired uniform statement when $`r_n`$ are Pólya peaks of the zero-counting function $`N(r,0,f)`$. They also gave an example showing that the answer is negative when $`r_n`$ are Pólya peaks of $`\log M(r,f)`$ or of $`T(r,f)`$. So both readings of the question that the record leaves open, namely which growth function carries the peaks, are settled, with opposite answers.",
+ ["A. Eremenko, M. L. Sodin, D. F. Shea, The minimum of the modulus of an entire function on a sequence of Pólya peaks, Teor. Funktsiĭ Funktsional. Anal. i Prilozhen. 45 (1986) 26–40.","A. Edrei, Sums of deficiencies of meromorphic functions, J. Analyse Math. 14 (1965) (origin of Pólya peaks; from memory)."]),
+]
