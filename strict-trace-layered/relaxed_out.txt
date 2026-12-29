@@ -1,0 +1,7 @@
+n=2: trace-equality instance with load>=n-1 other than M1=M2=tournament: none (UNSAT)
+n=3: trace-equality instance with load>=n-1 other than M1=M2=tournament: none (UNSAT)
+n=4: trace-equality instance with load>=n-1 other than M1=M2=tournament: none (UNSAT)
+n=5: trace-equality instance with load>=n-1 other than M1=M2=tournament: none (UNSAT)
+n=6: trace-equality instance with load>=n-1 other than M1=M2=tournament: none (UNSAT)
+n=7: trace-equality instance with load>=n-1 other than M1=M2=tournament: none (UNSAT)
+n=8: trace-equality instance with load>=n-1 other than M1=M2=tournament: none (UNSAT)

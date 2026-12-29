@@ -1,0 +1,2 @@
+ce55.json: t=5, n=5, each M_i oriented, zero diagonal; loads [5, 5, 5, 5, 5]; tr(prod(I+M_i))=5; union oriented True; sum max(m(e)-2,0)=9 (record's necessary condition >= n)
+ce46.json: t=4, n=6, each M_i oriented, zero diagonal; loads [6, 6, 6, 6, 6, 6]; tr(prod(I+M_i))=6; union oriented True; sum max(m(e)-2,0)=9 (record's necessary condition >= n)
