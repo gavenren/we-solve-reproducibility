@@ -1,0 +1,6 @@
+ellipsoid n=3: product range [0.362358976724, 0.362358976724], rel spread 9.2e-16
+ellipsoid n=4: product range [0.074527674052, 0.074527674052], rel spread 1.5e-15
+ellipsoid n=5: product range [0.019215737519, 0.019215737519], rel spread 2.2e-15
+ellipsoid n=6: product range [0.002849242800, 0.002849242800], rel spread 2.9e-15
+l^4 ball n=3: products along e1, (1,1,0), (1,1,1): ['3.708149', '5.244115', '5.847163']
+hexagon n=2: product range [1.732050807569, 1.732050807569]
