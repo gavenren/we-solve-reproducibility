@@ -1,0 +1,11 @@
+t_4 at Q+: lowest powers [1] | K = 8
+term 0 done
+term 1 done
+term 2 done
+term 3 done
+term 4 done
+term 5 done
+term 6 done
+term 7 done
+x Q+ principal powers: [] K = 3
+y Q+ principal powers: [] K = 3
