@@ -1,0 +1,2 @@
+delta = {1: 2, 2: 1}  |R(v)| = [3, 4, 4, 4, 4]  sum = 19  target n(1+sum delta) = 20
+increasing 2-cycles: []  rainbow 2-cycles: []  pairs carrying both labels: [(0, 4)]
