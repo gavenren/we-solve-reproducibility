@@ -1,0 +1,3 @@
+theta-dot on I=0: [0, 0, 0]
+I-dot on I=0: [0, 0, 0]
+div(rho*X) with rho=1/phi: 0
