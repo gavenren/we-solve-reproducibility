@@ -1,0 +1,5 @@
+n=6: convex position T=3; 30 uniform random sets: min T=2, max T=3 (floor(n/2)=3)
+n=8: convex position T=4; 30 uniform random sets: min T=2, max T=4 (floor(n/2)=4)
+n=10: convex position T=5; 30 uniform random sets: min T=4, max T=5 (floor(n/2)=5)
+n=12: convex position T=6; 30 uniform random sets: min T=4, max T=6 (floor(n/2)=6)
+n=14: convex position T=7; 30 uniform random sets: min T=5, max T=7 (floor(n/2)=7)
