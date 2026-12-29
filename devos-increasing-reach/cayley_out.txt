@@ -1,0 +1,17 @@
+Z3 (order 3), k=2: 2 cycle-free label tuples, violations 0
+Z3 (order 3), k=3: 0 cycle-free label tuples, violations 0
+Z4 (order 4), k=2: 12 cycle-free label tuples, violations 0
+Z4 (order 4), k=3: 2 cycle-free label tuples, violations 0
+Z5 (order 5), k=2: 50 cycle-free label tuples, violations 0
+Z5 (order 5), k=3: 28 cycle-free label tuples, violations 0
+Z6 (order 6), k=2: 180 cycle-free label tuples, violations 0
+Z6 (order 6), k=3: 152 cycle-free label tuples, violations 0
+Z7 (order 7), k=2: 602 cycle-free label tuples, violations 0
+Z8 (order 8), k=2: 1932 cycle-free label tuples, violations 0
+D3 (order 6), k=2: 180 cycle-free label tuples, violations 0
+D3 (order 6), k=3: 138 cycle-free label tuples, violations 0
+D4 (order 8), k=2: 1932 cycle-free label tuples, violations 0
+Z2xZ2 (order 4), k=2: 12 cycle-free label tuples, violations 0
+Z2xZ2 (order 4), k=3: 0 cycle-free label tuples, violations 0
+Z2xZ4 (order 8), k=2: 1932 cycle-free label tuples, violations 0
+Z2^3 (order 8), k=2: 1932 cycle-free label tuples, violations 0
