@@ -37,7 +37,7 @@ It gives a nonzero subgroup $`K\le\Gamma`$ and nonempty $`A_0\subseteq B`$, $`B_
 ## Consistency checks
 
 - This agrees with the exhaustive searches (all odd abelian groups of order at most 29) and the balanced-set searches reported in my previous comment.
-- It explains why every counterexample in #1558 has a quotient with a type (IV) pair and an element of order 2.
+- The argument also shows that any counterexample, in any finite abelian group, comes from a type (IV) pair inside a subgroup of a quotient, with an element of order 2. This matches the examples in #1558, for instance $`B=\{0,e_1,e_2,e_3\}`$ in $`(\mathbb Z/2)^3`$, where $`B-B`$ misses only $`e_1+e_2+e_3`$.
 - Code: https://github.com/gavenren/we-solve-reproducibility/tree/1d08fb3bfcc10cf2c6c8ab3ae53e4e53d300ab0d/popular-differences-odd
 
 ## Limits

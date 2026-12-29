@@ -42,3 +42,11 @@ group 1x1x87 M=14 found=0
 group 1x1x89 M=14 found=0
 group 1x1x91 M=14 found=0
 group 1x1x93 M=14 found=0
+group 1x1x95 M=14 found=0
+group 1x1x97 M=14 found=0
+group 1x1x99 M=14 found=0
+group 1x1x101 M=14 found=0
+
+real	4m9.316s
+user	4m9.229s
+sys	0m0.086s
