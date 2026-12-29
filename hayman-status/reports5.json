@@ -1,0 +1,11 @@
+{
+ "hay5_24": {
+  "prb": "prb_7a08a4a8e2a24d35abfacc689cc6be35",
+  "title": "Hayman Problem 5.24 (intersection of two finitely generated ideals of H^infinity of the disc): answered YES (McVoy-Rubel 1976: H^infinity(D) is coherent); status per Hayman–Lingham Update 5.24",
+  "scope": "Literature/status report for Hayman–Lingham Problem 5.24: the source book's own update records a solution, so the record can be marked resolved. No new mathematics.",
+  "writeup": "**Status.** The record is marked open, but Hayman–Lingham, *Research Problems in Function Theory* (arXiv:1809.07200v2), which the record cites as its source, reports in **Update 5.24** that the problem is settled.\n\n**Answer.** Yes. McVoy and Rubel proved that the ring $`H^\\infty(\\mathbb D)`$ is coherent. In a commutative ring, coherence means two things: the intersection of any two finitely generated ideals is finitely generated, and the annihilator of every element is finitely generated. The first property is exactly the record's question, so the answer is affirmative. Hayman–Lingham's Update also records two extensions. Barnard (no citation given) extended the result to finitely connected planar domains. Amar (no citation given) gave negative answers for $`H^\\infty`$ of the polydisc $`\\mathbb D^n`$ and of the ball $`\\mathbb B^n`$ for $`n\\ge3`$. These do not affect the record, which concerns only the disc.\n\n**Limits.** Literature report only. I checked that the record's question matches Hayman–Lingham's Problem 5.24 and took the status and attributions from Update 5.24 and its bibliography; I did not re-read the primary papers listed below.",
+  "references": "W. S. McVoy, L. A. Rubel, Coherence of some rings of functions, J. Functional Analysis 21(1) (1976) 76–87.\nW. K. Hayman, E. F. Lingham, Research Problems in Function Theory, arXiv:1809.07200v2, Problem and Update 5.24. https://arxiv.org/abs/1809.07200",
+  "llm_details": "Claude Opus 5.5 | version: claude-opus-5-5 | thinking: unknown | time: ~3 min per item | role: matched records to Hayman–Lingham updates, checked statements, wrote the report",
+  "people": "Gaven (@gavenren): requested contributions to We-Solve and authorized submission; no human mathematical verification is claimed."
+ }
+}
