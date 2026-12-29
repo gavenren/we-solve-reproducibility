@@ -1,0 +1,3 @@
+N = 8 rec 407 Q+ | locus factors: ['d^8*nu^8 - 4*d^6*nu^7 - 4*d^6*nu^6 - 10*d^4*nu^6 - 4*d^4*nu^5 + 6*d^4*nu^4 - 4*d^2*nu^5 + 4*d^2*nu^4 + 4*d^2*nu^3 - 4*d^2*nu^2 + nu^4 + 4*nu^3 + 6*nu^2 + 4*nu + 1', 'd^8*nu^8 + 4*d^6*nu^7 - 4*d^6*nu^6 + 6*d^4*nu^6 + 4*d^4*nu^5 + 6*d^4*nu^4 + 4*d^2*nu^5 + 4*d^2*nu^4 - 4*d^2*nu^3 - 4*d^2*nu^2 + nu^4 - 4*nu^3 - 10*nu^2 - 4*nu + 1']
+x principal powers: [] K = 5
+y principal powers: [] K = 5
