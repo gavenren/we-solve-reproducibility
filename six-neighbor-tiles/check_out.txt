@@ -1,0 +1,6 @@
+area 1: tile [(0, 0)]  lattice basis ((1, 0), (0, 1)): edge-neighbours 4, footprint-neighbours 8
+area 4: tile [(0, 0), (0, 1), (1, 0), (1, 1)]  lattice basis ((2, 0), (0, 2)): edge-neighbours 4, footprint-neighbours 8
+area 4: tile [(0, 0), (0, 1), (1, 0), (1, 1)]  lattice basis ((2, 0), (1, 2)): edge-neighbours 6, footprint-neighbours 6
+area 4: tile [(0, 0), (0, 1), (1, 0), (1, 1)]  lattice basis ((4, 0), (2, 1)): edge-neighbours 6, footprint-neighbours 6
+area 5: tile [(0, 1), (1, 0), (1, 1), (1, 2), (2, 1)]  lattice basis ((5, 0), (2, 1)): edge-neighbours 4, footprint-neighbours 8
+area 5: tile [(0, 1), (1, 0), (1, 1), (1, 2), (2, 1)]  lattice basis ((5, 0), (3, 1)): edge-neighbours 4, footprint-neighbours 8
