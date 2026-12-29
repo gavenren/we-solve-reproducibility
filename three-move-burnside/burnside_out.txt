@@ -1,0 +1,10 @@
+own Q_i equal DP formula (as free-group words): true
+own Q_i lengths: [ 21, 21, 21, 21, 19 ]
+number of cube relators: 457
+|class-3 quotient| = 3^[ [ 3, 14 ] ]
+exponent of that quotient: 3
+nilpotency class: 3
+|class-4 quotient| = [ [ 3, 17 ] ]
+|B_L(3)| = |B(4,3)|/|N| = 3^[ [ 3, 10 ] ]
+relators lie in gamma_3: true
+abelianisation of pi_1(M^(2)) presentation: [ 0, 0, 0, 0 ]
