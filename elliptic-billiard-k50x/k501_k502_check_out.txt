@@ -1,0 +1,27 @@
+k501 at u0 = alpha + eps: points at alpha + j delta = iK'+K+(2j-1) delta/2, j=-1..2
+  k501 alpha sw  valuation -1 (known to e^1)
+  k501 alpha Lx  valuation -1 (known to e^1)
+  k501 alpha Ly  valuation -1 (known to e^1)
+  k501 alpha AO  valuation -1 (known to e^1)
+  k501 alpha: all simple poles; residues nonzero: {'sw': True, 'Lx': True, 'Ly': True, 'AO': True}  e^-2 coeff of G: ZERO
+k501 at u0 = iK' + eps (sn pole of P_0):
+  k501 snpole sw  valuation 1 (known to e^8)
+  k501 snpole Lx  valuation 0 (known to e^7)
+  k501 snpole Ly  valuation 0 (known to e^7)
+  k501 snpole AO  valuation 1 (known to e^7)
+k502 at u0 = alpha + eps: v_j = iK'+K + j delta, j=-2..2 (isotropic sides (-1,0),(0,1))
+  k502 alpha sw  valuation -1 (known to e^5)
+  k502 alpha Lx  valuation -1 (known to e^5)
+  k502 alpha Ly  valuation -1 (known to e^5)
+  k502 alpha AO  valuation -1 (known to e^6)
+  k502 alpha: all simple poles; residues nonzero: {'sw': True, 'Lx': True, 'Ly': True, 'AO': True}  e^-2 coeff of G: ZERO
+k502 at u0 = alpha + eps, far terms: coincident (degenerate) side v = alpha, alpha+delta  (index (N-1)/2, up to the sign of 2K)
+  k502 coinc sw  valuation 1 (known to e^5)
+  k502 coinc Lx  valuation 1 (known to e^5)
+  k502 coinc Ly  valuation 1 (known to e^5)
+  k502 coinc AO  valuation 1 (known to e^5)
+k502 at the sn-pole class: v_0 = iK' + eps
+  k502 snpole sw  valuation 1 (known to e^8)
+  k502 snpole Lx  valuation 0 (known to e^7)
+  k502 snpole Ly  valuation 0 (known to e^7)
+  k502 snpole AO  valuation 1 (known to e^7)
