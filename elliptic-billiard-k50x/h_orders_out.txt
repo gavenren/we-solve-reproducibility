@@ -1,0 +1,4 @@
+P  at v=alpha        : (4, 7)
+P' at v=alpha        : (2, 7)
+P' at v=alpha-delta/2: (1, 7)
+P' at v=alpha+delta/2: (1, 7)
