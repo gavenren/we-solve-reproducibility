@@ -1,0 +1,13 @@
+W: n=21 m=60   H: m=150
+W odd hole: None  W odd antihole (odd hole in H): None
+edges of W not middle of an induced P4: []
+even pairs of H: []
+number of even pairs of W: 15
+nonempty cliques of H: 3228
+clique cutsets of H (any size): []
+H connected: True
+bipartite W/H: False False
+line graph of bipartite? (Berge + claw/diamond test) W: claw  H: claw
+double split impossible: n=21 is odd
+2-joins of W: []
+2-joins of H (= complement 2-joins of W): []
