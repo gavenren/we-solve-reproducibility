@@ -1,0 +1,308 @@
+root OAI.Analysis.InterpolatedFactors.Interpolation
+files 77 lines 26804 non-OAI imports ['Mathlib']
+flagged tokens: []
+---- comparator statement file ----
+import Mathlib
+
+namespace OAI
+
+noncomputable section
+
+namespace FreeGroupFactorMain
+
+universe u uG
+
+open scoped ENNReal
+
+abbrev GroupHilbert (G : Type u) := lp (fun _ : G => ℂ) 2
+abbrev GroupOperator (G : Type u) := GroupHilbert G →L[ℂ] GroupHilbert G
+
+def leftTranslations (G : Type u) [Group G] : Set (GroupOperator G) :=
+  {T | ∃ g : G, ∀ (ξ : GroupHilbert G) (h : G), (T ξ) h = ξ (g⁻¹ * h)}
+
+def groupVonNeumann (G : Type u) [Group G] : StarSubalgebra ℂ (GroupOperator G) :=
+  StarSubalgebra.centralizer ℂ
+    (StarSubalgebra.centralizer ℂ (leftTranslations G) : Set (GroupOperator G))
+
+def canonicalTrace {G : Type u} [Group G] (T : groupVonNeumann G) : ℂ := by
+  classical
+  exact ((T : GroupOperator G) (lp.single 2 (1 : G) (1 : ℂ))) 1
+
+@[instance_reducible] def ultraweakOperatorTopology (G : Type u) : TopologicalSpace (GroupOperator G) :=
+  ⨅ (ξ : lp (fun _ : ℕ => GroupHilbert G) 2)
+    (η : lp (fun _ : ℕ => GroupHilbert G) 2),
+    TopologicalSpace.induced
+      (fun T : GroupOperator G => ∑' k : ℕ, inner ℂ (η k) (T (ξ k)))
+      inferInstance
+
+@[instance_reducible] def groupUltraweakTopology (G : Type u) [Group G] :
+    TopologicalSpace (groupVonNeumann G) :=
+  TopologicalSpace.induced (fun T : groupVonNeumann G => (T : GroupOperator G))
+    (ultraweakOperatorTopology G)
+
+abbrev FreeGroupRank (n : ℕ) := FreeGroup (Fin n)
+
+instance groupVN_isClosed (G : Type uG) [Group G] :
+    IsClosed (groupVonNeumann G : Set (GroupOperator G)) := by
+  unfold groupVonNeumann
+  rw [StarSubalgebra.coe_centralizer]
+  exact Set.isClosed_centralizer _
+
+instance groupVN_CStarAlgebra (G : Type uG) [Group G] :
+    CStarAlgebra (groupVonNeumann G) := inferInstance
+
+end FreeGroupFactorMain
+
+universe u_1 u_2 u_3 u_4 u_5 u_6 u_7 u_8 u_9 u_10 u_11 u_42 u_43
+
+namespace FreeGroupFactorMain.Amplification
+
+open scoped ENNReal
+
+section
+variable {A : Type u_1} {B : Type u_2} [CStarAlgebra A] [CStarAlgebra B]
+
+def cornerSubalgebra (p : A) (hp : IsStarProjection p) : NonUnitalStarSubalgebra ℂ A where
+  carrier := {x | p*x=x ∧ x*p=x}
+  zero_mem' := by simp
+  add_mem' hx hy := by constructor <;> simp [mul_add,add_mul,hx.1,hx.2,hy.1,hy.2]
+  mul_mem' hx hy := by
+    constructor
+    · rw [← mul_assoc,hx.1]
+    · rw [mul_assoc,hy.2]
+  smul_mem' c x hx := by
+    constructor
+    · rw [mul_smul_comm,hx.1]
+    · rw [smul_mul_assoc,hx.2]
+  star_mem' hx := by
+    constructor
+    · simpa only [star_mul,hp.isSelfAdjoint.star_eq] using congrArg star hx.2
+    · simpa only [star_mul,hp.isSelfAdjoint.star_eq] using congrArg star hx.1
+
+abbrev Corner (p : A) (hp : IsStarProjection p) := ↥(cornerSubalgebra p hp)
+
+instance cornerClosed (p : A) (hp : IsStarProjection p) :
+    IsClosed (cornerSubalgebra p hp : Set A) :=
+  (isClosed_eq (continuous_const.mul continuous_id) continuous_id).inter
+    (isClosed_eq (continuous_id.mul continuous_const) continuous_id)
+
+instance cornerSemiring (p : A) (hp : IsStarProjection p) : Semiring (Corner p hp) where
+  __ : NonUnitalSemiring (Corner p hp) := inferInstance
+  one := ⟨p,hp.isIdempotentElem.eq,hp.isIdempotentElem.eq⟩
+  one_mul x := Subtype.ext x.property.1
+  mul_one x := Subtype.ext x.property.2
+
+instance cornerRing (p : A) (hp : IsStarProjection p) : Ring (Corner p hp) where
+  __ : Semiring (Corner p hp) := inferInstance
+  __ : NonUnitalRing (Corner p hp) := inferInstance
+
+instance cornerAlgebra (p : A) (hp : IsStarProjection p) : Algebra ℂ (Corner p hp) :=
+  Algebra.ofModule smul_mul_assoc mul_smul_comm
+
+instance cornerNormedRing (p : A) (hp : IsStarProjection p) : NormedRing (Corner p hp) where
+  __ : Ring (Corner p hp) := inferInstance
+  __ : NonUnitalNormedRing (Corner p hp) := inferInstance
+
+instance cornerCStarAlgebra (p : A) (hp : IsStarProjection p) : CStarAlgebra (Corner p hp) where
+  __ : NonUnitalCStarAlgebra (Corner p hp) := inferInstance
+  __ : NormedRing (Corner p hp) := inferInstance
+  __ : Algebra ℂ (Corner p hp) := inferInstance
+  norm_smul_le := norm_smul_le
+
+end
+
+section
+variable {A : Type u_3} {B : Type u_4} [CStarAlgebra A] [CStarAlgebra B]
+
+@[instance_reducible] def cornerTopology (𝒯 : TopologicalSpace A)
+    (p : A) (hp : IsStarProjection p) : TopologicalSpace (Corner p hp) :=
+  TopologicalSpace.induced (fun x : Corner p hp => (x : A)) 𝒯
+
+def normalizedCornerTrace (τ : A → ℂ) (t : ℝ) (p : A) (hp : IsStarProjection p)
+    (x : Corner p hp) : ℂ := (t : ℂ)⁻¹ * τ x
+
+end
+
+def stabilizedRightTranslations (G : Type u_5) [Group G] : Set (GroupOperator (ℕ × G)) :=
+  {T | ∃ g : G, ∀ (ξ : GroupHilbert (ℕ × G)) (x : ℕ × G),
+    T ξ x = ξ (x.1,x.2*g)}
+
+def stabilization (G : Type u_6) [Group G] : StarSubalgebra ℂ (GroupOperator (ℕ × G)) :=
+  StarSubalgebra.centralizer ℂ (stabilizedRightTranslations G)
+
+instance stabilization_isClosed (G : Type u_7) [Group G] :
+    IsClosed (stabilization G : Set (GroupOperator (ℕ × G))) := by
+  rw [stabilization,StarSubalgebra.coe_centralizer]
+  exact Set.isClosed_centralizer _
+
+instance stabilization_CStarAlgebra (G : Type u_8) [Group G] : CStarAlgebra (stabilization G) :=
+  inferInstance
+
+def stabilizedProjectionTrace {G : Type u_9} [Group G] (p : stabilization G) : ℝ≥0∞ := by
+  classical
+  exact ∑' k : ℕ, ENNReal.ofReal (‖(p : GroupOperator (ℕ × G))
+    (lp.single 2 (k,1) (1 : ℂ))‖ ^ 2)
+
+def stabilizedTrace {G : Type u_10} [Group G] (T : stabilization G) : ℂ := by
+  classical
+  exact ∑' k : ℕ, inner ℂ (lp.single 2 (k,1) (1 : ℂ))
+    ((T : GroupOperator (ℕ × G)) (lp.single 2 (k,1) (1 : ℂ)))
+
+@[instance_reducible] def stabilizationTopology (G : Type u_11) [Group G] :
+    TopologicalSpace (stabilization G) :=
+  TopologicalSpace.induced (fun T : stabilization G => (T : GroupOperator (ℕ × G)))
+    (ultraweakOperatorTopology (ℕ × G))
+
+section
+variable {A : Type u_42} {B : Type u_43} [CStarAlgebra A] [CStarAlgebra B]
+
+structure NormalTracialEquiv (τA : A → ℂ) (τB : B → ℂ)
+    (𝒯A : TopologicalSpace A) (𝒯B : TopologicalSpace B) where
+  equiv : A ≃⋆ₐ[ℂ] B
+  trace_eq : ∀x,τB (equiv x)=τA x
+  normal : @Continuous _ _ 𝒯A 𝒯B equiv
+  inverse_normal : @Continuous _ _ 𝒯B 𝒯A equiv.symm
+
+end
+
+end FreeGroupFactorMain.Amplification
+
+namespace FreeGroupFactorMain.Interpolation
+
+open Amplification
+open scoped ENNReal
+
+abbrev RankTwoProjection := {p : stabilization (FreeGroupRank 2) // IsStarProjection p}
+
+instance rankTwoProjectionInhabited : Inhabited RankTwoProjection :=
+  ⟨⟨0,IsStarProjection.zero _⟩⟩
+
+def selectedProjection (a : ℝ) : RankTwoProjection :=
+  Classical.epsilon (fun p : RankTwoProjection => stabilizedProjectionTrace p.val=ENNReal.ofReal a)
+
+def interpolationScale (r : ℝ) : ℝ := (Real.sqrt (r-1))⁻¹
+
+inductive Model where
+  | integer (n : ℕ)
+  | continuous (r : ℝ)
+  | infinity
+
+def Model.Algebra : Model → Type
+  | .integer n => groupVonNeumann (FreeGroupRank n)
+  | .continuous r => Corner (selectedProjection (interpolationScale r)).val
+      (selectedProjection (interpolationScale r)).property
+  | .infinity => groupVonNeumann (FreeGroup ℕ)
+
+instance modelCStarAlgebra (m : Model) : CStarAlgebra m.Algebra := by
+  cases m <;> dsimp only [Model.Algebra] <;> infer_instance
+
+def Model.trace : (m : Model) → m.Algebra → ℂ
+  | .integer _ => canonicalTrace
+  | .continuous r => normalizedCornerTrace stabilizedTrace (interpolationScale r)
+      (selectedProjection (interpolationScale r)).val (selectedProjection (interpolationScale r)).property
+  | .infinity => canonicalTrace
+
+@[instance_reducible] def Model.topology : (m : Model) → TopologicalSpace m.Algebra
+  | .integer n => groupUltraweakTopology (FreeGroupRank n)
+  | .continuous r => cornerTopology (stabilizationTopology (FreeGroupRank 2))
+      (selectedProjection (interpolationScale r)).val (selectedProjection (interpolationScale r)).property
+  | .infinity => groupUltraweakTopology (FreeGroup ℕ)
+
+def parameterModel (r : ℝ≥0∞) : Model := by
+  classical
+  exact if r=⊤ then .infinity else
+    if h : ∃n : ℕ,r=(n:ℝ≥0∞) then .integer h.choose else .continuous r.toReal
+
+abbrev InterpolatedFactor (r : ℝ≥0∞) := (parameterModel r).Algebra
+abbrev interpolatedTrace (r : ℝ≥0∞) := (parameterModel r).trace
+abbrev interpolatedTopology (r : ℝ≥0∞) := (parameterModel r).topology
+
+theorem allInterpolatedIsomorphic (r s : ℝ≥0∞) (hr : 1<r) (hs : 1<s) :
+    Nonempty (NormalTracialEquiv (interpolatedTrace r) (interpolatedTrace s)
+      (interpolatedTopology r) (interpolatedTopology s)) := by
+  sorry
+
+end FreeGroupFactorMain.Interpolation
+
+end
+
+end OAI
+
+---- comparator definitions found verbatim in proof files: [('GroupHilbert', True), ('leftTranslations', True), ('groupVonNeumann', True), ('canonicalTrace', True), ('FreeGroupRank', True), ('cornerSubalgebra', True), ('Corner', True), ('normalizedCornerTrace', True), ('stabilizedRightTranslations', True), ('stabilization', True), ('stabilizedProjectionTrace', True), ('stabilizedTrace', True), ('NormalTracialEquiv', True), ('RankTwoProjection', True), ('selectedProjection', True), ('interpolationScale', True), ('Model', True), ('Model.Algebra', True), ('Model.trace', True), ('parameterModel', True), ('InterpolatedFactor', True)]
+2b54043fa1b45df5 OAI.Analysis.FreeGroupFactor.Cocycles
+ec8966b88edee4d9 OAI.Analysis.FreeGroupFactor.FiniteActive
+4af0d0f6504a1437 OAI.Analysis.FreeGroupFactor.FiniteMoments
+76fc0d5d5a664e98 OAI.Analysis.FreeGroupFactor.FiniteRank
+dafe2ed1a9e8c09a OAI.Analysis.FreeGroupFactor.FreeSum
+88f911d747ce5774 OAI.Analysis.FreeGroupFactor.Generation
+135153da93444e1a OAI.Analysis.FreeGroupFactor.GlobalODE
+232c007cb2a7fc03 OAI.Analysis.FreeGroupFactor.InfiniteGeneration
+c34683b12c33c3b5 OAI.Analysis.FreeGroupFactor.LaurentApproximation
+6d19092dd20204da OAI.Analysis.FreeGroupFactor.LocalAutomorphism
+aa4a6a770abda225 OAI.Analysis.FreeGroupFactor.Main
+5aa845e0145b1c9a OAI.Analysis.FreeGroupFactor.Model
+84c321f7796759c9 OAI.Analysis.FreeGroupFactor.MomentFlow
+1d85fa2caa404c30 OAI.Analysis.FreeGroupFactor.NCPolynomial
+219e22c5e9d0050c OAI.Analysis.FreeGroupFactor.Nielsen
+65463bf5eb31556e OAI.Analysis.FreeGroupFactor.NormalExtension
+40778a821b873110 OAI.Analysis.FreeGroupFactor.Operators
+262832066a33ef3e OAI.Analysis.FreeGroupFactor.PolynomialFlow
+363fdcfb973ac8bf OAI.Analysis.FreeGroupFactor.RadialCoefficients
+5f6cf36c7ad8a87d OAI.Analysis.FreeGroupFactor.RankTwoCoefficients
+2b654d531c74f4f8 OAI.Analysis.FreeGroupFactor.RankTwoCounting
+842bf2e6f40ffeda OAI.Analysis.FreeGroupFactor.RankTwoWords
+b570b84eec9fb2d5 OAI.Analysis.FreeGroupFactor.Reducing
+309cf6ace1458eab OAI.Analysis.FreeGroupFactor.SmallCocycle
+6c991d50de0def36 OAI.Analysis.FreeGroupFactor.Taylor
+fc07a15a1c0cd968 OAI.Analysis.FreeGroupFactor.TraceCocycle
+d4bf2c7af4bb7ad9 OAI.Analysis.FreeGroupFactor.UnitaryEvaluation
+519f18063107dc4a OAI.Analysis.InterpolatedFactors.Absorption
+aebd6e7cc8360af8 OAI.Analysis.InterpolatedFactors.Ambient
+fabde9f01627784d OAI.Analysis.InterpolatedFactors.AmbientSystem
+eabaf9b0cd4e9fa5 OAI.Analysis.InterpolatedFactors.Basic
+4d2f923a9d3ac25e OAI.Analysis.InterpolatedFactors.CornerGaussian
+ae59e5bb039da171 OAI.Analysis.InterpolatedFactors.CornerGeneration
+cbc545d8feb8fc11 OAI.Analysis.InterpolatedFactors.CornerIndex
+57ab3929e8ceecef OAI.Analysis.InterpolatedFactors.CornerRange
+5570791075919032 OAI.Analysis.InterpolatedFactors.CornerRepresentation
+777946c443c9f2e8 OAI.Analysis.InterpolatedFactors.CornerStabilization
+c98d6e7156cf3dc0 OAI.Analysis.InterpolatedFactors.Cyclic
+4d15fd01ae50c8fc OAI.Analysis.InterpolatedFactors.Diagonal
+bd41a4ca602c40bd OAI.Analysis.InterpolatedFactors.Diffuse
+d96f15906c8627d8 OAI.Analysis.InterpolatedFactors.DoubleTrace
+25a3cd68c85bfd96 OAI.Analysis.InterpolatedFactors.FiniteCorners
+70e7c921ac561d40 OAI.Analysis.InterpolatedFactors.Fock
+32af90f2a6406267 OAI.Analysis.InterpolatedFactors.Fresh
+f32eebedd07f8f27 OAI.Analysis.InterpolatedFactors.Gaussian
+b94c533085e65dab OAI.Analysis.InterpolatedFactors.GaussianAlgebra
+0f03640b6059146e OAI.Analysis.InterpolatedFactors.GroupBridge
+0fa12f7a42dc3e81 OAI.Analysis.InterpolatedFactors.Haar
+41bd2aaf493094d6 OAI.Analysis.InterpolatedFactors.Interpolation
+16c243fdb37f9958 OAI.Analysis.InterpolatedFactors.InverseRecognition
+81d27fc42610aa28 OAI.Analysis.InterpolatedFactors.Jacobi
+2154244d7671079d OAI.Analysis.InterpolatedFactors.Matrices
+55fac63df3d9fa7e OAI.Analysis.InterpolatedFactors.MatrixNormal
+69bbb394dd74b4f4 OAI.Analysis.InterpolatedFactors.Mixed
+fd12534c0fddee91 OAI.Analysis.InterpolatedFactors.NormalEquiv
+dd43c571833a9cc4 OAI.Analysis.InterpolatedFactors.NormalTransport
+8bbe56e7ade7de43 OAI.Analysis.InterpolatedFactors.OperatorSums
+d7878f9db94cb957 OAI.Analysis.InterpolatedFactors.PairedAbsorption
+6df9f98e25bac421 OAI.Analysis.InterpolatedFactors.Polar
+8b4c28cd282d645e OAI.Analysis.InterpolatedFactors.Positive
+c9caee7e0b95ab98 OAI.Analysis.InterpolatedFactors.Recognition
+db74b7e59fce016f OAI.Analysis.InterpolatedFactors.RelativeClosure
+083d46d8f53b4b8c OAI.Analysis.InterpolatedFactors.Rerouting
+5caed0188b33da47 OAI.Analysis.InterpolatedFactors.Restriction
+307f82ec66eedaf9 OAI.Analysis.InterpolatedFactors.Rotations
+830e42ebfa364453 OAI.Analysis.InterpolatedFactors.ScalarGeneration
+b075346c1b4502b7 OAI.Analysis.InterpolatedFactors.ScalarSystem
+735aaefa2e73970b OAI.Analysis.InterpolatedFactors.Scaling
+3233d86d2aa48d13 OAI.Analysis.InterpolatedFactors.Spatial
+d6617613f1977f2b OAI.Analysis.InterpolatedFactors.Spectral
+159db77da8274277 OAI.Analysis.InterpolatedFactors.Splitting
+784c2c1b48ecef89 OAI.Analysis.InterpolatedFactors.Stabilization
+d471b349d176a173 OAI.Analysis.InterpolatedFactors.StabilizationIso
+7846a813c4d35f9a OAI.Analysis.InterpolatedFactors.Subalgebras
+7efede22e2b811f8 OAI.Analysis.InterpolatedFactors.Ultraweak
+736802e822f815b3 OAI.Analysis.InterpolatedFactors.UniformSpectral
+dc223f067c5caa34 OAI.Analysis.InterpolatedFactors.WeightedCorner

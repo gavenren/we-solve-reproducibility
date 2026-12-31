@@ -1,0 +1,3 @@
+MISSING def interpolationScale (r : ℝ) : ℝ := (Real.sqrt (r-2))⁻¹
+STATEMENT FOUND theorem allInterpolatedIsomorphic (r s : ℝ≥0∞) (hr : 1<r) (hs : 1<s) :
+files 77 blocks found verbatim 40 missing 1
