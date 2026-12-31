@@ -1,0 +1,8 @@
+H: 7 vertices, 22 arcs, 56 simple cycles; LP optimum s* = 1.050000000000
+H rational weights: {(0, 2): '1/4', (0, 5): '4/5', (1, 2): '1/4', (1, 5): '4/5', (2, 4): '1/4', (2, 5): '11/20', (2, 6): '1/4', (3, 2): '1/4', (3, 5): '4/5', (4, 2): '3/4', (4, 5): '3/10', (5, 0): '1/5', (5, 1): '1/5', (5, 2): '9/20', (5, 3): '1/5', (6, 2): '3/4', (6, 5): '3/10'}
+H exact: min outdegree = 21/20  max simple-cycle weight = 1  all weights in [0,1]: True
+scaled by 40/41 : min outdegree 42/41  max cycle 40/41
+G: 14 vertices, 51 arcs, 112 simple cycles
+G exact: min indegree = 42/41  min outdegree = 42/41  max simple-cycle weight = 40/41
+G is simple loopless, no multi-arcs: True
+control: simple cycles of K_4^* = 20
