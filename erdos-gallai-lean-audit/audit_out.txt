@@ -1,0 +1,38 @@
+files 34 lines 21451 non-OAI imports ['Mathlib']
+flagged tokens: []
+b9f508fa150ee418 OAI.Combinatorics.CycleDecomposition.BatchEndpoints
+5dd10ea708404173 OAI.Combinatorics.CycleDecomposition.BatchIndexing
+8b88880e74a76430 OAI.Combinatorics.CycleDecomposition.BatchLovasz
+6345ea5cd484dd5c OAI.Combinatorics.CycleDecomposition.BatchPathDeletion
+f9c3bf8e297602d9 OAI.Combinatorics.CycleDecomposition.BatchPreparation
+a3a7fb57b6aee2ce OAI.Combinatorics.CycleDecomposition.BatchResolution
+b59516c44bec94e1 OAI.Combinatorics.CycleDecomposition.BatchRouting
+164e10dff3d9b722 OAI.Combinatorics.CycleDecomposition.CollisionEstimates
+290d0a17dba2d030 OAI.Combinatorics.CycleDecomposition.CostRegrouping
+6f4e75dd021691bd OAI.Combinatorics.CycleDecomposition.CoupledResolution
+1faf8d15cd44a3ff OAI.Combinatorics.CycleDecomposition.CycleLifting
+4f742482cd903447 OAI.Combinatorics.CycleDecomposition.Decomposition
+5a25eaad1f55ccee OAI.Combinatorics.CycleDecomposition.DepthFirstSearch
+267f9f00cb7f4f43 OAI.Combinatorics.CycleDecomposition.EdgeSplitting
+c4d7364ac829d520 OAI.Combinatorics.CycleDecomposition.EndpointPartition
+08474a1cae35c28c OAI.Combinatorics.CycleDecomposition.ExpansionBoxes
+7ddbf378c4883c08 OAI.Combinatorics.CycleDecomposition.LayerCosts
+1fa567a0ccd24344 OAI.Combinatorics.CycleDecomposition.Lovasz
+03edc7620d991daa OAI.Combinatorics.CycleDecomposition.Main
+7e8bbecd35e0fc9e OAI.Combinatorics.CycleDecomposition.Pairing
+70408e8d6e913219 OAI.Combinatorics.CycleDecomposition.PathDeletion
+2ace7017770a5c95 OAI.Combinatorics.CycleDecomposition.PrefixSelection
+4bc9e049246588a1 OAI.Combinatorics.CycleDecomposition.Representatives
+03b4280fec516953 OAI.Combinatorics.CycleDecomposition.ReservoirCycles
+e66d9790fbf61772 OAI.Combinatorics.CycleDecomposition.ReservoirRemainder
+296d2e743613f033 OAI.Combinatorics.CycleDecomposition.ReservoirSampling
+bda59fcac1565efb OAI.Combinatorics.CycleDecomposition.Routing
+0da57bc89c09bab5 OAI.Combinatorics.CycleDecomposition.Sampling
+eb67aed05e2269fc OAI.Combinatorics.CycleDecomposition.SamplingCuts
+305492ed8166f07a OAI.Combinatorics.CycleDecomposition.ScaleDecomposition
+86e67577ca500858 OAI.Combinatorics.CycleDecomposition.ScaleExtraction
+d0164e09f11e039d OAI.Combinatorics.CycleDecomposition.ScaleHierarchy
+c8e63c3241a52502 OAI.Combinatorics.CycleDecomposition.Templates
+30c59f4a7cdcbf9f OAI.Combinatorics.CycleDecomposition.UniformLayers
+comparator definitions found in the proof files verbatim (modulo whitespace): True 3
+comparator statement ends with sorry (challenge form): True
