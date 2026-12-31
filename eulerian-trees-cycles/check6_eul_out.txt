@@ -1,0 +1,2 @@
+n=6: digraphs 1073741824, tree-containment checks 135479998, antidirected violations 0; eulerian digraphs 1375952, oriented-tree violations 0, path<ceil(m/n) violations 0, min longest-cycle/(m/n) = 1.2000 (at m=10)
+negative control: digraphs with m>n lacking the directed path 0->1->2 (non-antidirected, expected >0): 0
